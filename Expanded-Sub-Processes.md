@@ -174,7 +174,7 @@ Feature Artifacts Updated
 
 ## Edit Features
 
-This activity is performed if problems are found and they are related with features names, categories or grouping choices. Here, features are edited to fix those problems. After the end of this phase Check Feature Artifacts is performed again.
+This activity is performed if problems are found and they are related with features names, categories or grouping choices. Here, features are edited to fix those problems. After the end of this phase [Check Feature Artifacts](https://github.com/HestiaProject/abstract-spl-reengineering/wiki/Expanded-Sub-Processes#check-feature-artifacts) is performed again.
 
 ### Actor
 
@@ -205,7 +205,7 @@ Feature Retriever
 
 ## Create Features
 
-This activity is performed  if problems are found and they are related with missing features. New features will be created manually. This new features will be categorized and grouped. After the end of this phase Check Feature Artifacts is performed again.
+This activity is performed  if problems are found and they are related with missing features. New features will be created manually. This new features will be categorized and grouped. After the end of this phase [Check Feature Artifacts](https://github.com/HestiaProject/abstract-spl-reengineering/wiki/Expanded-Sub-Processes#check-feature-artifacts) is performed again.
 
 ### Actor
 
