@@ -14,12 +14,12 @@ Any
 
 ### Optional  Inputs
 
-Project Plan
-Business organization chart
+* Project Plan
+* Business organization chart
 
 ### Outputs
 
-Team Information Report
+* Team Information Report
 
 
 ## Define Roles and Tasks
@@ -31,16 +31,16 @@ All
 
 ### Mandatory Inputs
 
-Team Information Report
+* Team Information Report
 
 ### Optional Inputs
 
-Project Plan
-Business organization chart
+* Project Plan
+* Business organization chart
 
 ### Outputs
 
-Team Information Report Updated
+* Team Information Report Updated
 
  
 # Detection 
@@ -57,24 +57,24 @@ Feature Retriever
 
 ### Alternative Inputs
 
-Source Code
-Requirements List
-Use Cases
-Business Rules
-Class Diagram
-State Machines Diagrams
-Feature Models
-Activity diagrams
-High level descriptions
-Abstract Class Diagrams
-Reference Architecture
-Reference Requirements
+* Source Code
+* Requirements List
+* Use Cases
+* Business Rules
+* Class Diagram
+* State Machines Diagrams
+* Feature Models
+* Activity diagrams
+* High level descriptions
+* Abstract Class Diagrams
+* Reference Architecture
+* Reference Requirements
 
 ### Outputs
 
-Feature Artifacts
-Modified Product Artifacts
-Variability Reports
+* Feature Artifacts
+* Modified Product Artifacts
+* Variability Reports
 
 
 ## Categorize Features
@@ -87,27 +87,27 @@ Feature Retriever
 
 ### Mandatory Inputs
 
-Feature Artifacts
-Modified Product Artifacts
+* Feature Artifacts
+* Modified Product Artifacts
 
 ### Optional Inputs
 
-Source Code
-Requirements List
-Use Cases
-Business Rules
-Class Diagram
-State Machines Diagrams
-Feature Models
-Activity diagrams
-High level descriptions
-Abstract Class Diagrams
-Reference Architecture
-Reference Requirements
+* Source Code
+* Requirements List
+* Use Cases
+* Business Rules
+* Class Diagram
+* State Machines Diagrams
+* Feature Models
+* Activity diagrams
+* High level descriptions
+* Abstract Class Diagrams
+* Reference Architecture
+* Reference Requirements
 
 ### Outputs
 
-Feature Artifacts Updated
+* Feature Artifacts Updated
 
 ## Group Features
 
@@ -119,23 +119,23 @@ Feature Retriever
 
 ### Mandatory Inputs
 
-Feature Artifacts
-Modified Product Artifacts
+* Feature Artifacts
+* Modified Product Artifacts
 
 ### Optional Inputs
 
-Source Code
-Requirements List
-Use Cases
-Business Rules
-Class Diagram
-State Machines Diagrams
-Feature Models
-Activity diagrams
-High level descriptions
-Abstract Class Diagrams
-Reference Architecture
-Reference Requirements
+* Source Code
+* Requirements List
+* Use Cases
+* Business Rules
+* Class Diagram
+* State Machines Diagrams
+* Feature Models
+* Activity diagrams
+* High level descriptions
+* Abstract Class Diagrams
+* Reference Architecture
+* Reference Requirements
 
 ### Outputs
 
@@ -151,22 +151,22 @@ Feature Checker
 
 ### Mandatory Inputs
 
-Feature Artifacts
+* Feature Artifacts
 
 ### Alternative Inputs
 
-Source Code
-Requirements List
-Use Cases
-Business Rules
-Class Diagram
-State Machines Diagrams
-Feature Models
-Activity diagrams
-High level descriptions
-Abstract Class Diagrams
-Reference Architecture
-Reference Requirements
+* Source Code
+* Requirements List
+* Use Cases
+* Business Rules
+* Class Diagram
+* State Machines Diagrams
+* Feature Models
+* Activity diagrams
+* High level descriptions
+* Abstract Class Diagrams
+* Reference Architecture
+* Reference Requirements
 
 ### Outputs
 
@@ -182,26 +182,26 @@ Feature Retriever
 
 ### Mandatory Inputs
 
-Feature Artifacts
+* Feature Artifacts
 
 ### Optional Inputs
 
-Source Code
-Requirements List
-Use Cases
-Business Rules
-Class Diagram
-State Machines Diagrams
-Feature Models
-Activity diagrams
-High level descriptions
-Abstract Class Diagrams
-Reference Architecture
-Reference Requirements
+* Source Code
+* Requirements List
+* Use Cases
+* Business Rules
+* Class Diagram
+* State Machines Diagrams
+* Feature Models
+* Activity diagrams
+* High level descriptions
+* Abstract Class Diagrams
+* Reference Architecture
+* Reference Requirements
 
 ### Outputs
 
-Feature Artifacts updated
+* Feature Artifacts updated
 
 ## Create Features
 
@@ -213,24 +213,24 @@ Feature Retriever
 
 ### Mandatory Inputs
 
-Feature Artifacts 
+* Feature Artifacts 
 
 ### Optional Inputs
 
-Source Code
-Requirements List
-Use Cases
-Business Rules
-Class Diagram
-State Machines Diagrams
-Feature Models
-Activity diagrams
-High level descriptions
-Abstract Class Diagrams
-Reference Architecture
-Reference Requirements
+* Source Code
+* Requirements List
+* Use Cases
+* Business Rules
+* Class Diagram
+* State Machines Diagrams
+* Feature Models
+* Activity diagrams
+* High level descriptions
+* Abstract Class Diagrams
+* Reference Architecture
+* Reference Requirements
 
 ### Outputs
 
-Feature Artifacts updated
+* Feature Artifacts updated
 
