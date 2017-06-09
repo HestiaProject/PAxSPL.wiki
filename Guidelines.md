@@ -17,7 +17,7 @@ Divisive Hierarchical Clustering (DHC): a "top down" approach where all observat
 
 **Examples**:
 
-**Related Techniques**: Formal Concept Analysis
+**Related Techniques**: [Formal Concept Analysis](https://github.com/HestiaProject/abstract-spl-reengineering/wiki/Guidelines#formal-concept-analysis)
 
 **Recommended situations:**
 
