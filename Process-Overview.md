@@ -8,17 +8,17 @@ Luciano Marchezan, Elder de Macedo Rodrigues, Marcelo Laser, Maicon Bernardino d
 
 # Actors/Roles
 
-Domain Engineer: possesses valid knowledge related to an area of human endeavour, an autonomous computer activity, or other specialized discipline.
+**Domain Engineer:** possesses valid knowledge related to an area of human endeavour, an autonomous computer activity, or other specialized discipline.
  
-Architect: has valid knowledge related to software architecture, design and architectural patterns 
+**Architect:** has valid knowledge related to software architecture, design and architectural patterns 
  
-Analyst: requirements specialist. Must know functional and nonfunctional requirements.
+**Analyst:** requirements specialist. Must know functional and nonfunctional requirements.
  
-Developer: possesses programming languages and technologies knowledge.
+**Developer:** possesses programming languages and technologies knowledge.
  
-Feature Tester: must know domain glossary, domain constraints, and requirements information.
+**Feature Tester:** must know domain glossary, domain constraints, and requirements information.
  
-Feature Retriever: must have knowledge about feature extraction strategies and techniques.
+**Feature Retriever:** must have knowledge about feature extraction strategies and techniques.
  
 # I/O Artifacts
 
