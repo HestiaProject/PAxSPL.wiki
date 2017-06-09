@@ -1,7 +1,7 @@
 In this section the sub-processes and activities will be full detailed. 
 
  
-# [Planning](https://github.com/HestiaProject/abstract-spl-reengineering/wiki/Diagrams#planning) 
+# Planning ([figure 1](https://github.com/HestiaProject/abstract-spl-reengineering/wiki/Diagrams#planning))
 
 During this sub-process team information is gathered. This information will be used during Documentation Analysis to make choices about artifacts collection. 
   
@@ -43,7 +43,7 @@ All
 * Team Information Report Updated
 
  
-# [Detection](https://github.com/HestiaProject/abstract-spl-reengineering/wiki/Diagrams#detection) 
+# Detection ([figure 2](https://github.com/HestiaProject/abstract-spl-reengineering/wiki/Diagrams#detection))
 
 During this sub-process the features are extracted, categorized and grouped. The extraction is made based on the techniques which are also chosen during this sub-process. 
 
