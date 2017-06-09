@@ -3,7 +3,12 @@ The process structure was created with the goal of generating an abstract proces
 
 # Structure
 
-The process structure can be divided in: sub-processes, activities performed during the process which contain other activities inside; activities, actions performed that use and generate different artifacts; actors/roles, define the actors that will perform an activity; artifacts, define the artifacts used in each activity; and techniques, which are the possible techniques used to extract features from the product artifacts.
+The process structure can be divided in: 
+* sub-processes, activities performed during the process which contain other activities inside; 
+* activities, actions performed that use and generate different artifacts;
+* actors/roles, define the actors that will perform an activity;
+* artifacts, define the artifacts used in each activity; 
+* techniques, which are the possible techniques used to extract features from the product artifacts.
 
 # Roles
 
