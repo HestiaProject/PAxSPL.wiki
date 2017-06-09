@@ -7,28 +7,9 @@ The process structure can be divided in: sub-processes, activities performed dur
 
 # Roles
 
-The roles are: 
+You can see the roles [here](https://github.com/HestiaProject/abstract-spl-reengineering/wiki/Process-Overview#actorsroles)
 
-### Domain Engineer: 
-possesses valid knowledge related to an area of human endeavour, an autonomous computer activity, or other specialized discipline.
- 
-### Architect: 
-has valid knowledge related to software architecture, design and architectural patterns 
- 
-### Analyst: 
-requirements specialist. Must know functional and nonfunctional requirements.
- 
-### Developer: 
-possesses programming languages and technologies knowledge.
- 
-### Feature Tester:
-must know domain glossary, domain constraints, and requirements information.
- 
-### Feature Retriever:
-must have knowledge about feature extraction strategies and techniques.
-
-
-All these roles must be assigned to at least one team members and a team member can have more than one role. However, a person cannot be Feature Retriever and Feature Tester. Also, a role can be performed by more than one person.  
+All those roles must be assigned to at least one team member and a team member can have more than one role. However, a person cannot be Feature Retriever and Feature Tester. Also, one role can be performed by more than one person.  
 
 # Artifacts
 
