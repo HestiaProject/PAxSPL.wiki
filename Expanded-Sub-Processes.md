@@ -43,7 +43,7 @@ All
 * Team Information Report Updated
 
  
-# Detection 
+# [Detection](https://github.com/HestiaProject/abstract-spl-reengineering/wiki/Diagrams#detection) 
 
 During this sub-process the features are extracted, categorized and grouped. The extraction is made based on the techniques which are also chosen during this sub-process. 
 
