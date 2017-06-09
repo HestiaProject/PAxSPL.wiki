@@ -20,4 +20,9 @@
     * [Check Feature Artifacts](https://github.com/HestiaProject/abstract-spl-reengineering/wiki/Expanded-Sub-Processes#check-feature-artifacts)
     * [Edit Features](https://github.com/HestiaProject/abstract-spl-reengineering/wiki/Expanded-Sub-Processes#edit-features)
     * [Create Features](https://github.com/HestiaProject/abstract-spl-reengineering/wiki/Expanded-Sub-Processes#create-features)
-   
+* [Diagrams](https://github.com/HestiaProject/abstract-spl-reengineering/wiki/Diagrams)
+  * [Process Overview](https://github.com/HestiaProject/abstract-spl-reengineering/wiki/Diagrams#process-overview)
+  * [Planning](https://github.com/HestiaProject/abstract-spl-reengineering/wiki/Diagrams#planning)
+  * [Detection](https://github.com/HestiaProject/abstract-spl-reengineering/wiki/Diagrams#detection)
+    * [Feature Search](https://github.com/HestiaProject/abstract-spl-reengineering/wiki/Diagrams#feature-search)
+  * [Documentation Analysis](https://github.com/HestiaProject/abstract-spl-reengineering/wiki/Diagrams#documentation-analysis)
