@@ -157,7 +157,7 @@ similar documents are located at nearby addresses.
 
 **Examples:**
 
-**Related Techniques:** [[Formal Concept Analysis](https://github.com/HestiaProject/abstract-spl-reengineering/wiki/Guidelines#formal-concept-analysis)Clustering](https://github.com/HestiaProject/abstract-spl-reengineering/wiki/Guidelines#clustering), [Formal Concept Analysis](https://github.com/HestiaProject/abstract-spl-reengineering/wiki/Guidelines#formal-concept-analysis)
+**Related Techniques:** [Clustering](https://github.com/HestiaProject/abstract-spl-reengineering/wiki/Guidelines#clustering), [Formal Concept Analysis](https://github.com/HestiaProject/abstract-spl-reengineering/wiki/Guidelines#formal-concept-analysis)
 
 **Recommended situations**
 
