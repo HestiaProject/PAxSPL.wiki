@@ -117,7 +117,7 @@ context columns can be expressed as intersection of other columns. The lattice o
 
 **Examples:**
 
-**Related Techniques:** Clustering, Latent Semantic Indexing
+**Related Techniques:** [Clustering](https://github.com/HestiaProject/abstract-spl-reengineering/wiki/Guidelines#clustering), [Latent Semantic Indexing](https://github.com/HestiaProject/abstract-spl-reengineering/wiki/Guidelines#latent-semantic-indexing)
 
 **Recommended situations**
 
@@ -139,7 +139,7 @@ similar documents are located at nearby addresses.
 
 **Examples:**
 
-**Related Techniques:** Clustering, Formal Concept Analysis
+**Related Techniques:**  [Clustering](https://github.com/HestiaProject/abstract-spl-reengineering/wiki/Guidelines#clustering), [Formal Concept Analysis](https://github.com/HestiaProject/abstract-spl-reengineering/wiki/Guidelines#formal-concept-analysis)
 
 **Recommended situations**
 
@@ -157,7 +157,7 @@ similar documents are located at nearby addresses.
 
 **Examples:**
 
-**Related Techniques:** Clustering, Formal Concept Analysis
+**Related Techniques:** [[Formal Concept Analysis](https://github.com/HestiaProject/abstract-spl-reengineering/wiki/Guidelines#formal-concept-analysis)Clustering](https://github.com/HestiaProject/abstract-spl-reengineering/wiki/Guidelines#clustering), [Formal Concept Analysis](https://github.com/HestiaProject/abstract-spl-reengineering/wiki/Guidelines#formal-concept-analysis)
 
 **Recommended situations**
 
