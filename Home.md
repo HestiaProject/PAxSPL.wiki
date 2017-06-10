@@ -1,1 +1,1 @@
-This is the initial page for the generic process!
+Navigate using the sub menu on the right. 
