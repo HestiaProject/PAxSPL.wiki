@@ -1,0 +1,26 @@
+# **Definition:** 
+
+An indexing and retrieval method that uses a mathematical technique to identify patterns in the relationships 
+between the terms and concepts contained in an unstructured collection of text. 
+
+# **Variations:**
+
+## Latent semantic analysis (LSA):
+Different name for the same technique;
+
+## Semantic hashing:  
+Documents are mapped to memory addresses by means of a neural network in such a way that semantically 
+similar documents are located at nearby addresses.
+
+# **Inputs:** 
+Source code, requirements specifications.
+
+# **Outputs:** 
+Occurrence matrix, Rank lowering.
+
+# **Examples:**
+
+# **Related Techniques:** 
+[Clustering](https://github.com/HestiaProject/abstract-spl-reengineering/wiki/Clustering), [Formal Concept Analysis](https://github.com/HestiaProject/abstract-spl-reengineering/wiki/Formal-Concept-Analysis)
+
+# **Recommended situations**
