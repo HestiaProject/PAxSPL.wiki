@@ -1,3 +1,5 @@
+![Process Overview](https://raw.githubusercontent.com/HestiaProject/abstract-spl-reengineering/master/process/Process/1%20-%20Process.png)
+
 # Description
 
 This is a software product line re-engineering process. The main goal of this process is to extract features from a set/family of individual products. 
@@ -61,3 +63,10 @@ For each activity/sub-process the inputs are classified as: mandatory (required)
   * Latent Semantic Indexing
   * Vector Space Model
 * Expert Driven
+
+# Sub-Processes
+
+* [Planning](https://github.com/HestiaProject/abstract-spl-reengineering/wiki/Planning)
+* [Detection](https://github.com/HestiaProject/abstract-spl-reengineering/wiki/Detection)
+  * [Feature Search](https://github.com/HestiaProject/abstract-spl-reengineering/wiki/Feature-Search)
+* [Documentation Analysis](https://github.com/HestiaProject/abstract-spl-reengineering/wiki/Documentation-Analysis)
