@@ -5,7 +5,7 @@ During this sub-process the features are extracted, categorized and grouped. The
 
 # Feature Search
 
-During this sub-process, techniques and strategies are applied to extract features. This sub-process will be more explained [below](https://github.com/HestiaProject/abstract-spl-reengineering/wiki/Expanded-Sub-Processes#feature-search-1).
+During this sub-process, techniques and strategies are applied to extract features. This sub-process will be more explained [here](https://github.com/HestiaProject/abstract-spl-reengineering/wiki/Feature-Search).
 
 ## Actor
 
