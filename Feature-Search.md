@@ -9,23 +9,22 @@ This activity is chosen or not based on Artifacts from Documentation Analysis an
 
 ## Actor
 
-Feature Retriever
+[Feature Retriever](https://github.com/HestiaProject/Generic-SPL-Re-engineering-Process/wiki/Process-Overview/_edit#actorsroles)
 
 ## Alternative Inputs
 
-Team Information Report
-Domain Artifacts
-Domain Glossary
-Domain Constraints List
-Requirements Specification
-Artifact Type Specification
-Development Information
+* [Domain Artifacts](https://github.com/HestiaProject/Generic-SPL-Re-engineering-Process/wiki/Artifacts-Description#domain-artifacts)
+* [Domain Glossary](https://github.com/HestiaProject/Generic-SPL-Re-engineering-Process/wiki/Artifacts-Description#domain-glossary)
+* [Domain Constraints List](https://github.com/HestiaProject/Generic-SPL-Re-engineering-Process/wiki/Artifacts-Description#domain-constraints-list)
+* [Requirements Specification](https://github.com/HestiaProject/Generic-SPL-Re-engineering-Process/wiki/Artifacts-Description#requirements-specification)
+* [Artifacts Type Specification](https://github.com/HestiaProject/Generic-SPL-Re-engineering-Process/wiki/Artifacts-Description#artifacts-type-specification)
+* [Development Information](https://github.com/HestiaProject/Generic-SPL-Re-engineering-Process/wiki/Artifacts-Description#development-information)  
 
 ## Outputs
 
-Feature Artifacts
-Variability Reports
-Modified Product Artifacts
+* [Feature Artifacts](https://github.com/HestiaProject/Generic-SPL-Re-engineering-Process/wiki/Artifacts-Description#feature-artifacts)
+* [Reports](https://github.com/HestiaProject/Generic-SPL-Re-engineering-Process/wiki/Artifacts-Description#reports)
+* [Modified Product Artifacts](https://github.com/HestiaProject/Generic-SPL-Re-engineering-Process/wiki/Artifacts-Description#modified-product-artifacts)
 
 # Use Expert Driven Strategy (Apply Feature Retrieval Techniques Group)
 
@@ -33,22 +32,22 @@ This activity is chosen or not based on Artifacts from Documentation Analysis, t
 
 ## Actor
 
-Feature Retriever
+[Feature Retriever](https://github.com/HestiaProject/Generic-SPL-Re-engineering-Process/wiki/Process-Overview/_edit#actorsroles)
 
-## Alternative Inputs Artifacts
+## Alternative Inputs
 
-Domain Artifacts
-Domain Glossary
-Domain Constraints List
-Requirements Specification
-Artifact Type Specification
-Development Information
+* [Domain Artifacts](https://github.com/HestiaProject/Generic-SPL-Re-engineering-Process/wiki/Artifacts-Description#domain-artifacts)
+* [Domain Glossary](https://github.com/HestiaProject/Generic-SPL-Re-engineering-Process/wiki/Artifacts-Description#domain-glossary)
+* [Domain Constraints List](https://github.com/HestiaProject/Generic-SPL-Re-engineering-Process/wiki/Artifacts-Description#domain-constraints-list)
+* [Requirements Specification](https://github.com/HestiaProject/Generic-SPL-Re-engineering-Process/wiki/Artifacts-Description#requirements-specification)
+* [Artifacts Type Specification](https://github.com/HestiaProject/Generic-SPL-Re-engineering-Process/wiki/Artifacts-Description#artifacts-type-specification)
+* [Development Information](https://github.com/HestiaProject/Generic-SPL-Re-engineering-Process/wiki/Artifacts-Description#development-information)  
 
 ## Outputs
 
-Feature Artifacts
-Variability Reports
-Modified Product Artifacts
+* [Feature Artifacts](https://github.com/HestiaProject/Generic-SPL-Re-engineering-Process/wiki/Artifacts-Description#feature-artifacts)
+* [Reports](https://github.com/HestiaProject/Generic-SPL-Re-engineering-Process/wiki/Artifacts-Description#reports)
+* [Modified Product Artifacts](https://github.com/HestiaProject/Generic-SPL-Re-engineering-Process/wiki/Artifacts-Description#modified-product-artifacts)
 
 # Apply Information Retrieval Techniques (Apply Feature Retrieval Techniques Group)
 
@@ -56,19 +55,19 @@ This activity is chosen or not based on Artifacts from Documentation Analysis. H
 
 ## Actor
 
-Feature Retriever
+[Feature Retriever](https://github.com/HestiaProject/Generic-SPL-Re-engineering-Process/wiki/Process-Overview/_edit#actorsroles)
 
 ## Alternative Inputs
 
-Domain Artifacts
-Domain Glossary
-Domain Constraints List
-Requirements Specification
-Artifact Type Specification
-Development Information
+* [Domain Artifacts](https://github.com/HestiaProject/Generic-SPL-Re-engineering-Process/wiki/Artifacts-Description#domain-artifacts)
+* [Domain Glossary](https://github.com/HestiaProject/Generic-SPL-Re-engineering-Process/wiki/Artifacts-Description#domain-glossary)
+* [Domain Constraints List](https://github.com/HestiaProject/Generic-SPL-Re-engineering-Process/wiki/Artifacts-Description#domain-constraints-list)
+* [Requirements Specification](https://github.com/HestiaProject/Generic-SPL-Re-engineering-Process/wiki/Artifacts-Description#requirements-specification)
+* [Artifacts Type Specification](https://github.com/HestiaProject/Generic-SPL-Re-engineering-Process/wiki/Artifacts-Description#artifacts-type-specification)
+* [Development Information](https://github.com/HestiaProject/Generic-SPL-Re-engineering-Process/wiki/Artifacts-Description#development-information)  
 
 ## Outputs
 
-Feature Artifacts
-Variability Reports
-Modified Product Artifacts
+* [Feature Artifacts](https://github.com/HestiaProject/Generic-SPL-Re-engineering-Process/wiki/Artifacts-Description#feature-artifacts)
+* [Reports](https://github.com/HestiaProject/Generic-SPL-Re-engineering-Process/wiki/Artifacts-Description#reports)
+* [Modified Product Artifacts](https://github.com/HestiaProject/Generic-SPL-Re-engineering-Process/wiki/Artifacts-Description#modified-product-artifacts)
