@@ -1,4 +1,5 @@
 # Input Artifacts:
+Input Artifacts are the artifacts collected from the products variants used in the re-engineering process. 
 
 ## Source Code
 Code that implements the software products used as input for the re-engineering process.
@@ -41,9 +42,26 @@ It is the product line architecture. It describes, in general, a solution for th
 They are the requirements created for the reference architecture and its implementation.
 
 ## Output Artifacts:
+Output artifacts are the artifacts generated during the process execution. They can also be used as input.
 
 ### Feature Artifacts
 Feature Artifacts are generated from the application of the [feature retrieval techniques](https://github.com/HestiaProject/Generic-SPL-Re-engineering-Process/wiki/Guidelines#feature-retrieval-techniques). Each technique can generated different artifacts such as graphs representation of features or feature descriptions.
 
 ### Reports
 Reports written in natural language containing information such as the variability among the systems.
+
+### Modified Product Artifacts
+
+### Team information Report
+
+### Domain Artifacts
+
+### Domain Glossary
+
+### Domain Constraints List
+
+### Requirements Specification
+
+### Artifacts Type Specification
+
+### Development Information
