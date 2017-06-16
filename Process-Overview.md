@@ -26,25 +26,25 @@ Luciano Marchezan, Elder de Macedo Rodrigues, Marcelo Laser, Maicon Bernardino d
 
 For each activity/sub-process the inputs are classified as: mandatory (required), optional (can be used or not) or alternative (at least one must be used). Outputs are always mandatory
 
-* ## Input Artifacts:
-  * Source Code
-  * Requirements
-    * Requirements List
-    * Use Cases
-    * Business Rules
-  * Design Models
-    * Class Diagram
-    * State Machines Diagrams
-    * Feature Models
-    * Activity diagrams
-  * Domain Information
-    * High level descriptions
-    * Abstract Class Diagrams
-    * Reference Architecture
-    * Reference Requirements
-* ## Output Artifacts:
-  * Feature Artifacts
-  * Reports
+* ## [Input Artifacts](https://github.com/HestiaProject/Generic-SPL-Re-engineering-Process/wiki/Artifacts-Description#input-artifacts):
+
+  * [Source Code](https://github.com/HestiaProject/Generic-SPL-Re-engineering-Process/wiki/Artifacts-Description#source-code)
+  * [Requirements](https://github.com/HestiaProject/Generic-SPL-Re-engineering-Process/wiki/Artifacts-Description#requirements)
+    * [Requirements List](https://github.com/HestiaProject/Generic-SPL-Re-engineering-Process/wiki/Artifacts-Description#requirements-list)
+    * [Use Cases](https://github.com/HestiaProject/Generic-SPL-Re-engineering-Process/wiki/Artifacts-Description#use-cases)
+    * [Business Rules](https://github.com/HestiaProject/Generic-SPL-Re-engineering-Process/wiki/Artifacts-Description#business-rules)
+  * [Design Models](https://github.com/HestiaProject/Generic-SPL-Re-engineering-Process/wiki/Artifacts-Description#design-models)
+    * [Class Diagrams](https://github.com/HestiaProject/Generic-SPL-Re-engineering-Process/wiki/Artifacts-Description#class-diagram)
+    * [State Machine Diagrams](https://github.com/HestiaProject/Generic-SPL-Re-engineering-Process/wiki/Artifacts-Description#state-machines-diagrams)
+    * [Feature Models](https://github.com/HestiaProject/Generic-SPL-Re-engineering-Process/wiki/Artifacts-Description#feature-models)
+    * [Activity Diagrams](https://github.com/HestiaProject/Generic-SPL-Re-engineering-Process/wiki/Artifacts-Description#activity-diagrams)
+  * [Domain Information](https://github.com/HestiaProject/Generic-SPL-Re-engineering-Process/wiki/Artifacts-Description#domain-information)
+    * [Reference Architecture](https://github.com/HestiaProject/Generic-SPL-Re-engineering-Process/wiki/Artifacts-Description#reference-architecture)
+    * [Reference Requirements](https://github.com/HestiaProject/Generic-SPL-Re-engineering-Process/wiki/Artifacts-Description#reference-requirements)
+
+* ## [Output Artifacts](https://github.com/HestiaProject/Generic-SPL-Re-engineering-Process/wiki/Artifacts-Description#output-artifacts):
+  * [Feature Artifacts](https://github.com/HestiaProject/Generic-SPL-Re-engineering-Process/wiki/Artifacts-Description#feature-artifacts)
+  * 
 
 # Utilized Resources
 
