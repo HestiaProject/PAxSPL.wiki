@@ -9,28 +9,26 @@ During this sub-process, techniques and strategies are applied to extract featur
 
 ## Actor
 
-Feature Retriever
+[Feature Retriever](https://github.com/HestiaProject/Generic-SPL-Re-engineering-Process/wiki/Process-Overview/_edit#actorsroles)
 
 ## Alternative Inputs
 
-* Source Code
-* Requirements List
-* Use Cases
-* Business Rules
-* Class Diagram
-* State Machines Diagrams
-* Feature Models
-* Activity diagrams
-* High level descriptions
-* Abstract Class Diagrams
-* Reference Architecture
-* Reference Requirements
+* [Source Code](https://github.com/HestiaProject/Generic-SPL-Re-engineering-Process/wiki/Artifacts-Description#source-code)
+* [Requirements List](https://github.com/HestiaProject/Generic-SPL-Re-engineering-Process/wiki/Artifacts-Description#requirements-list)
+* [Use Cases](https://github.com/HestiaProject/Generic-SPL-Re-engineering-Process/wiki/Artifacts-Description#use-cases)
+* [Business Rules](https://github.com/HestiaProject/Generic-SPL-Re-engineering-Process/wiki/Artifacts-Description#business-rules)
+* [Class Diagrams](https://github.com/HestiaProject/Generic-SPL-Re-engineering-Process/wiki/Artifacts-Description#class-diagram)
+* [State Machine Diagrams](https://github.com/HestiaProject/Generic-SPL-Re-engineering-Process/wiki/Artifacts-Description#state-machines-diagrams)
+* [Feature Models](https://github.com/HestiaProject/Generic-SPL-Re-engineering-Process/wiki/Artifacts-Description#feature-models)
+* [Activity Diagrams](https://github.com/HestiaProject/Generic-SPL-Re-engineering-Process/wiki/Artifacts-Description#activity-diagrams)
+* [Reference Architecture](https://github.com/HestiaProject/Generic-SPL-Re-engineering-Process/wiki/Artifacts-Description#reference-architecture)
+* [Reference Requirements](https://github.com/HestiaProject/Generic-SPL-Re-engineering-Process/wiki/Artifacts-Description#reference-requirements)
 
 ## Outputs
 
-* Feature Artifacts
-* Modified Product Artifacts
-* Variability Reports
+* [Feature Artifacts](https://github.com/HestiaProject/Generic-SPL-Re-engineering-Process/wiki/Artifacts-Description#feature-artifacts)
+* [Reports](https://github.com/HestiaProject/Generic-SPL-Re-engineering-Process/wiki/Artifacts-Description#reports)
+* [Modified Product Artifacts](https://github.com/HestiaProject/Generic-SPL-Re-engineering-Process/wiki/Artifacts-Description#modified-product-artifacts)
 
 
 # Categorize Features
@@ -39,31 +37,29 @@ Once the features were retrieve, they must be categorize. The categories can be:
 
 ## Actor
 
-Feature Retriever
+* [Feature Retriever](https://github.com/HestiaProject/Generic-SPL-Re-engineering-Process/wiki/Process-Overview/_edit#actorsroles)
 
 ## Mandatory Inputs
 
-* Feature Artifacts
-* Modified Product Artifacts
+* [Feature Artifacts](https://github.com/HestiaProject/Generic-SPL-Re-engineering-Process/wiki/Artifacts-Description#feature-artifacts)
+* [Modified Product Artifacts](https://github.com/HestiaProject/Generic-SPL-Re-engineering-Process/wiki/Artifacts-Description#modified-product-artifacts)
 
 ## Optional Inputs
 
-* Source Code
-* Requirements List
-* Use Cases
-* Business Rules
-* Class Diagram
-* State Machines Diagrams
-* Feature Models
-* Activity diagrams
-* High level descriptions
-* Abstract Class Diagrams
-* Reference Architecture
-* Reference Requirements
+* [Source Code](https://github.com/HestiaProject/Generic-SPL-Re-engineering-Process/wiki/Artifacts-Description#source-code)
+* [Requirements List](https://github.com/HestiaProject/Generic-SPL-Re-engineering-Process/wiki/Artifacts-Description#requirements-list)
+* [Use Cases](https://github.com/HestiaProject/Generic-SPL-Re-engineering-Process/wiki/Artifacts-Description#use-cases)
+* [Business Rules](https://github.com/HestiaProject/Generic-SPL-Re-engineering-Process/wiki/Artifacts-Description#business-rules)
+* [Class Diagrams](https://github.com/HestiaProject/Generic-SPL-Re-engineering-Process/wiki/Artifacts-Description#class-diagram)
+* [State Machine Diagrams](https://github.com/HestiaProject/Generic-SPL-Re-engineering-Process/wiki/Artifacts-Description#state-machines-diagrams)
+* [Feature Models](https://github.com/HestiaProject/Generic-SPL-Re-engineering-Process/wiki/Artifacts-Description#feature-models)
+* [Activity Diagrams](https://github.com/HestiaProject/Generic-SPL-Re-engineering-Process/wiki/Artifacts-Description#activity-diagrams)
+* [Reference Architecture](https://github.com/HestiaProject/Generic-SPL-Re-engineering-Process/wiki/Artifacts-Description#reference-architecture)
+* [Reference Requirements](https://github.com/HestiaProject/Generic-SPL-Re-engineering-Process/wiki/Artifacts-Description#reference-requirements)
 
 ## Outputs
 
-* Feature Artifacts Updated
+* [Feature Artifacts](https://github.com/HestiaProject/Generic-SPL-Re-engineering-Process/wiki/Artifacts-Description#feature-artifacts) Updated
 
 # Group Features
 
@@ -71,31 +67,29 @@ Feature are grouped based on their dependencies in product artifacts. Feature mo
 
 ## Actor
 
-Feature Retriever
+* [Feature Retriever](https://github.com/HestiaProject/Generic-SPL-Re-engineering-Process/wiki/Process-Overview/_edit#actorsroles)
 
 ## Mandatory Inputs
 
-* Feature Artifacts
-* Modified Product Artifacts
+* [Feature Artifacts](https://github.com/HestiaProject/Generic-SPL-Re-engineering-Process/wiki/Artifacts-Description#feature-artifacts)
+* [Modified Product Artifacts](https://github.com/HestiaProject/Generic-SPL-Re-engineering-Process/wiki/Artifacts-Description#modified-product-artifacts)
 
 ## Optional Inputs
 
-* Source Code
-* Requirements List
-* Use Cases
-* Business Rules
-* Class Diagram
-* State Machines Diagrams
-* Feature Models
-* Activity diagrams
-* High level descriptions
-* Abstract Class Diagrams
-* Reference Architecture
-* Reference Requirements
+* [Source Code](https://github.com/HestiaProject/Generic-SPL-Re-engineering-Process/wiki/Artifacts-Description#source-code)
+* [Requirements List](https://github.com/HestiaProject/Generic-SPL-Re-engineering-Process/wiki/Artifacts-Description#requirements-list)
+* [Use Cases](https://github.com/HestiaProject/Generic-SPL-Re-engineering-Process/wiki/Artifacts-Description#use-cases)
+* [Business Rules](https://github.com/HestiaProject/Generic-SPL-Re-engineering-Process/wiki/Artifacts-Description#business-rules)
+* [Class Diagrams](https://github.com/HestiaProject/Generic-SPL-Re-engineering-Process/wiki/Artifacts-Description#class-diagram)
+* [State Machine Diagrams](https://github.com/HestiaProject/Generic-SPL-Re-engineering-Process/wiki/Artifacts-Description#state-machines-diagrams)
+* [Feature Models](https://github.com/HestiaProject/Generic-SPL-Re-engineering-Process/wiki/Artifacts-Description#feature-models)
+* [Activity Diagrams](https://github.com/HestiaProject/Generic-SPL-Re-engineering-Process/wiki/Artifacts-Description#activity-diagrams)
+* [Reference Architecture](https://github.com/HestiaProject/Generic-SPL-Re-engineering-Process/wiki/Artifacts-Description#reference-architecture)
+* [Reference Requirements](https://github.com/HestiaProject/Generic-SPL-Re-engineering-Process/wiki/Artifacts-Description#reference-requirements)
 
 ## Outputs
 
-Feature Artifacts Updated
+* [Feature Artifacts](https://github.com/HestiaProject/Generic-SPL-Re-engineering-Process/wiki/Artifacts-Description#feature-artifacts) Updated
 
 # Check Feature Artifacts
 
@@ -103,30 +97,28 @@ Feature artifacts are checked to find missing features or problems with some fea
 
 ## Actor
 
-Feature Checker
+* [Feature Checker](https://github.com/HestiaProject/Generic-SPL-Re-engineering-Process/wiki/Process-Overview/_edit#actorsroles)
 
 ## Mandatory Inputs
 
-* Feature Artifacts
+* [Feature Artifacts](https://github.com/HestiaProject/Generic-SPL-Re-engineering-Process/wiki/Artifacts-Description#feature-artifacts)
 
 ## Alternative Inputs
 
-* Source Code
-* Requirements List
-* Use Cases
-* Business Rules
-* Class Diagram
-* State Machines Diagrams
-* Feature Models
-* Activity diagrams
-* High level descriptions
-* Abstract Class Diagrams
-* Reference Architecture
-* Reference Requirements
+* [Source Code](https://github.com/HestiaProject/Generic-SPL-Re-engineering-Process/wiki/Artifacts-Description#source-code)
+* [Requirements List](https://github.com/HestiaProject/Generic-SPL-Re-engineering-Process/wiki/Artifacts-Description#requirements-list)
+* [Use Cases](https://github.com/HestiaProject/Generic-SPL-Re-engineering-Process/wiki/Artifacts-Description#use-cases)
+* [Business Rules](https://github.com/HestiaProject/Generic-SPL-Re-engineering-Process/wiki/Artifacts-Description#business-rules)
+* [Class Diagrams](https://github.com/HestiaProject/Generic-SPL-Re-engineering-Process/wiki/Artifacts-Description#class-diagram)
+* [State Machine Diagrams](https://github.com/HestiaProject/Generic-SPL-Re-engineering-Process/wiki/Artifacts-Description#state-machines-diagrams)
+* [Feature Models](https://github.com/HestiaProject/Generic-SPL-Re-engineering-Process/wiki/Artifacts-Description#feature-models)
+* [Activity Diagrams](https://github.com/HestiaProject/Generic-SPL-Re-engineering-Process/wiki/Artifacts-Description#activity-diagrams)
+* [Reference Architecture](https://github.com/HestiaProject/Generic-SPL-Re-engineering-Process/wiki/Artifacts-Description#reference-architecture)
+* [Reference Requirements](https://github.com/HestiaProject/Generic-SPL-Re-engineering-Process/wiki/Artifacts-Description#reference-requirements)
 
 ## Outputs
 
-Feature Artifacts Updated
+* [Feature Artifacts](https://github.com/HestiaProject/Generic-SPL-Re-engineering-Process/wiki/Artifacts-Description#feature-artifacts) Updated
 
 # Edit Features
 
@@ -134,30 +126,28 @@ This activity is performed if problems are found and they are related with featu
 
 ## Actor
 
-Feature Retriever
+* [Feature Retriever](https://github.com/HestiaProject/Generic-SPL-Re-engineering-Process/wiki/Process-Overview/_edit#actorsroles)
 
 ## Mandatory Inputs
 
-* Feature Artifacts
+* [Feature Artifacts](https://github.com/HestiaProject/Generic-SPL-Re-engineering-Process/wiki/Artifacts-Description#feature-artifacts)
 
 ## Optional Inputs
 
-* Source Code
-* Requirements List
-* Use Cases
-* Business Rules
-* Class Diagram
-* State Machines Diagrams
-* Feature Models
-* Activity diagrams
-* High level descriptions
-* Abstract Class Diagrams
-* Reference Architecture
-* Reference Requirements
+* [Source Code](https://github.com/HestiaProject/Generic-SPL-Re-engineering-Process/wiki/Artifacts-Description#source-code)
+* [Requirements List](https://github.com/HestiaProject/Generic-SPL-Re-engineering-Process/wiki/Artifacts-Description#requirements-list)
+* [Use Cases](https://github.com/HestiaProject/Generic-SPL-Re-engineering-Process/wiki/Artifacts-Description#use-cases)
+* [Business Rules](https://github.com/HestiaProject/Generic-SPL-Re-engineering-Process/wiki/Artifacts-Description#business-rules)
+* [Class Diagrams](https://github.com/HestiaProject/Generic-SPL-Re-engineering-Process/wiki/Artifacts-Description#class-diagram)
+* [State Machine Diagrams](https://github.com/HestiaProject/Generic-SPL-Re-engineering-Process/wiki/Artifacts-Description#state-machines-diagrams)
+* [Feature Models](https://github.com/HestiaProject/Generic-SPL-Re-engineering-Process/wiki/Artifacts-Description#feature-models)
+* [Activity Diagrams](https://github.com/HestiaProject/Generic-SPL-Re-engineering-Process/wiki/Artifacts-Description#activity-diagrams)
+* [Reference Architecture](https://github.com/HestiaProject/Generic-SPL-Re-engineering-Process/wiki/Artifacts-Description#reference-architecture)
+* [Reference Requirements](https://github.com/HestiaProject/Generic-SPL-Re-engineering-Process/wiki/Artifacts-Description#reference-requirements)
 
 ## Outputs
 
-* Feature Artifacts updated
+* [Feature Artifacts](https://github.com/HestiaProject/Generic-SPL-Re-engineering-Process/wiki/Artifacts-Description#feature-artifacts) Updated
 
 # Create Features
 
@@ -165,27 +155,25 @@ This activity is performed  if problems are found and they are related with miss
 
 ## Actor
 
-Feature Retriever
+* [Feature Retriever](https://github.com/HestiaProject/Generic-SPL-Re-engineering-Process/wiki/Process-Overview/_edit#actorsroles)
 
 ## Mandatory Inputs
 
-* Feature Artifacts 
+* [Feature Artifacts](https://github.com/HestiaProject/Generic-SPL-Re-engineering-Process/wiki/Artifacts-Description#feature-artifacts)
 
 ## Optional Inputs
 
-* Source Code
-* Requirements List
-* Use Cases
-* Business Rules
-* Class Diagram
-* State Machines Diagrams
-* Feature Models
-* Activity diagrams
-* High level descriptions
-* Abstract Class Diagrams
-* Reference Architecture
-* Reference Requirements
+* [Source Code](https://github.com/HestiaProject/Generic-SPL-Re-engineering-Process/wiki/Artifacts-Description#source-code)
+* [Requirements List](https://github.com/HestiaProject/Generic-SPL-Re-engineering-Process/wiki/Artifacts-Description#requirements-list)
+* [Use Cases](https://github.com/HestiaProject/Generic-SPL-Re-engineering-Process/wiki/Artifacts-Description#use-cases)
+* [Business Rules](https://github.com/HestiaProject/Generic-SPL-Re-engineering-Process/wiki/Artifacts-Description#business-rules)
+* [Class Diagrams](https://github.com/HestiaProject/Generic-SPL-Re-engineering-Process/wiki/Artifacts-Description#class-diagram)
+* [State Machine Diagrams](https://github.com/HestiaProject/Generic-SPL-Re-engineering-Process/wiki/Artifacts-Description#state-machines-diagrams)
+* [Feature Models](https://github.com/HestiaProject/Generic-SPL-Re-engineering-Process/wiki/Artifacts-Description#feature-models)
+* [Activity Diagrams](https://github.com/HestiaProject/Generic-SPL-Re-engineering-Process/wiki/Artifacts-Description#activity-diagrams)
+* [Reference Architecture](https://github.com/HestiaProject/Generic-SPL-Re-engineering-Process/wiki/Artifacts-Description#reference-architecture)
+* [Reference Requirements](https://github.com/HestiaProject/Generic-SPL-Re-engineering-Process/wiki/Artifacts-Description#reference-requirements)
 
 ## Outputs
 
-* Feature Artifacts updated
+* [Feature Artifacts](https://github.com/HestiaProject/Generic-SPL-Re-engineering-Process/wiki/Artifacts-Description#feature-artifacts) Updated
