@@ -9,18 +9,16 @@ This is an optional activity and will or will not be performed based on the need
 
 ## Actor
 
-Domain Engineering
+[Domain Engineering](https://github.com/HestiaProject/Generic-SPL-Re-engineering-Process/wiki/Process-Overview/#actorsroles)
 
 ## Alternative Inputs
 
-* High level descriptions
-* Abstract Class Diagrams
-* Reference Architecture
-* Reference Requirements
+* [Reference Architecture](https://github.com/HestiaProject/Generic-SPL-Re-engineering-Process/wiki/Artifacts-Description#reference-architecture)
+* [Reference Requirements](https://github.com/HestiaProject/Generic-SPL-Re-engineering-Process/wiki/Artifacts-Description#reference-requirements)
 
 ## Outputs
 
-* Domain Artifacts
+* [Domain Artifacts](https://github.com/HestiaProject/Generic-SPL-Re-engineering-Process/wiki/Artifacts-Description#domain-artifacts)
 
 # Create Vocabulary
 
@@ -28,18 +26,16 @@ This is an optional activity and will or will not be performed based on the need
 
 ## Actor
 
-Domain Engineering
+[Domain Engineering](https://github.com/HestiaProject/Generic-SPL-Re-engineering-Process/wiki/Process-Overview/#actorsroles)
 
 ## Alternative Inputs
 
-* High level descriptions
-* Abstract Class Diagrams
-* Reference Architecture
-* Reference Requirements
+* [Reference Architecture](https://github.com/HestiaProject/Generic-SPL-Re-engineering-Process/wiki/Artifacts-Description#reference-architecture)
+* [Reference Requirements](https://github.com/HestiaProject/Generic-SPL-Re-engineering-Process/wiki/Artifacts-Description#reference-requirements)
 
 ## Outputs
 
-* Domain Glossary
+* [Domain Glossary](https://github.com/HestiaProject/Generic-SPL-Re-engineering-Process/wiki/Artifacts-Description#domain-glossary)
 
 # Register Domain Constraints
 
@@ -47,19 +43,17 @@ This is an optional activity and will or will not be performed based on the need
 
 ## Actor
 
- Domain Engineering
+[Domain Engineering](https://github.com/HestiaProject/Generic-SPL-Re-engineering-Process/wiki/Process-Overview/#actorsroles)
 
 ## Alternative Inputs
 
-* High level descriptions
-* Abstract Class Diagrams
-* Reference Architecture
-* Reference Requirements
+* [Reference Architecture](https://github.com/HestiaProject/Generic-SPL-Re-engineering-Process/wiki/Artifacts-Description#reference-architecture)
+* [Reference Requirements](https://github.com/HestiaProject/Generic-SPL-Re-engineering-Process/wiki/Artifacts-Description#reference-requirements)
 
 ## Outputs
 
-* Domain Constraints List
-* Requirements Specification
+* [Domain Constraints List](https://github.com/HestiaProject/Generic-SPL-Re-engineering-Process/wiki/Artifacts-Description#domain-constraints-list)
+* [Requirements Specification](https://github.com/HestiaProject/Generic-SPL-Re-engineering-Process/wiki/Artifacts-Description#requirements-specification)
 
 # Collect Requirements Information
 
@@ -67,17 +61,17 @@ This is an optional activity and will or will not be performed based on the need
 
 ## Actor
 
-Analyst
+[Analyst](https://github.com/HestiaProject/Generic-SPL-Re-engineering-Process/wiki/Process-Overview/#actorsroles)
 
 ## Alternative Inputs
 
-* Requirements List
-* Use Cases
-* Business Rules
+* [Requirements List](https://github.com/HestiaProject/Generic-SPL-Re-engineering-Process/wiki/Artifacts-Description#requirements-list)
+* [Use Cases](https://github.com/HestiaProject/Generic-SPL-Re-engineering-Process/wiki/Artifacts-Description#use-cases)
+* [Business Rules](https://github.com/HestiaProject/Generic-SPL-Re-engineering-Process/wiki/Artifacts-Description#business-rules)
 
 ## Outputs
 
-* Requirements Specification
+* [Requirements Specification](https://github.com/HestiaProject/Generic-SPL-Re-engineering-Process/wiki/Artifacts-Description#requirements-specification)
 
 # Register Architectural Information
 
@@ -85,18 +79,19 @@ This is an optional activity and will or will not be performed based on the need
 
 ## Actor
 
-Architect 
+[Architect](https://github.com/HestiaProject/Generic-SPL-Re-engineering-Process/wiki/Process-Overview/#actorsroles)
+
 
 ## Alternative Inputs
 
-* Class Diagram
-* State Machines Diagrams
-* Feature Models
-* Activity diagrams
+* [Class Diagrams](https://github.com/HestiaProject/Generic-SPL-Re-engineering-Process/wiki/Artifacts-Description#class-diagram)
+* [State Machine Diagrams](https://github.com/HestiaProject/Generic-SPL-Re-engineering-Process/wiki/Artifacts-Description#state-machines-diagrams)
+* [Feature Models](https://github.com/HestiaProject/Generic-SPL-Re-engineering-Process/wiki/Artifacts-Description#feature-models)
+* [Activity Diagrams](https://github.com/HestiaProject/Generic-SPL-Re-engineering-Process/wiki/Artifacts-Description#activity-diagrams)
 
 ## Outputs
 
-* Development Information
+* [Development Information](https://github.com/HestiaProject/Generic-SPL-Re-engineering-Process/wiki/Artifacts-Description#development-information)  
 
 # Collect Artifact Information
 
@@ -104,26 +99,24 @@ This is an optional activity and will or will not be performed based on the need
 
 ## Actor
 
-Architect 
+[Architect](https://github.com/HestiaProject/Generic-SPL-Re-engineering-Process/wiki/Process-Overview/#actorsroles)
 
 ## Alternative Inputs
 
-* Source Code
-* Requirements List
-* Use Cases
-* Business Rules
-* Class Diagram
-* State Machines Diagrams
-* Feature Models
-* Activity diagrams
-* High level descriptions
-* Abstract Class Diagrams
-* Reference Architecture
-* Reference Requirements
+* [Source Code](https://github.com/HestiaProject/Generic-SPL-Re-engineering-Process/wiki/Artifacts-Description#source-code)
+* [Requirements List](https://github.com/HestiaProject/Generic-SPL-Re-engineering-Process/wiki/Artifacts-Description#requirements-list)
+* [Use Cases](https://github.com/HestiaProject/Generic-SPL-Re-engineering-Process/wiki/Artifacts-Description#use-cases)
+* [Business Rules](https://github.com/HestiaProject/Generic-SPL-Re-engineering-Process/wiki/Artifacts-Description#business-rules)
+* [Class Diagrams](https://github.com/HestiaProject/Generic-SPL-Re-engineering-Process/wiki/Artifacts-Description#class-diagram)
+* [State Machine Diagrams](https://github.com/HestiaProject/Generic-SPL-Re-engineering-Process/wiki/Artifacts-Description#state-machines-diagrams)
+* [Feature Models](https://github.com/HestiaProject/Generic-SPL-Re-engineering-Process/wiki/Artifacts-Description#feature-models)
+* [Activity Diagrams](https://github.com/HestiaProject/Generic-SPL-Re-engineering-Process/wiki/Artifacts-Description#activity-diagrams)
+* [Reference Architecture](https://github.com/HestiaProject/Generic-SPL-Re-engineering-Process/wiki/Artifacts-Description#reference-architecture)
+* [Reference Requirements](https://github.com/HestiaProject/Generic-SPL-Re-engineering-Process/wiki/Artifacts-Description#reference-requirements)
 
 ## Outputs
 
-* Artifact Type Specification
+* [Artifacts Type Specification](https://github.com/HestiaProject/Generic-SPL-Re-engineering-Process/wiki/Artifacts-Description#artifacts-type-specification)
 
 # Register Development Information
 
@@ -131,22 +124,22 @@ This is an optional activity and will or will not be performed based on the need
 
 ## Actor
 
-Developer
+[Developer](https://github.com/HestiaProject/Generic-SPL-Re-engineering-Process/wiki/Process-Overview/#actorsroles)
 
 ## Mandatory Inputs
 
-* Source Code
+* [Source Code](https://github.com/HestiaProject/Generic-SPL-Re-engineering-Process/wiki/Artifacts-Description#source-code)
 
 ## Optional Inputs
 
-* Class Diagram
-* State Machines Diagrams
-* Activity diagrams
+* [Class Diagrams](https://github.com/HestiaProject/Generic-SPL-Re-engineering-Process/wiki/Artifacts-Description#class-diagram)
+* [State Machine Diagrams](https://github.com/HestiaProject/Generic-SPL-Re-engineering-Process/wiki/Artifacts-Description#state-machines-diagrams)
+* [Activity Diagrams](https://github.com/HestiaProject/Generic-SPL-Re-engineering-Process/wiki/Artifacts-Description#activity-diagrams)
 
 ## Outputs
 
-* Artifact Type Specification
-* Development Information
+* [Artifacts Type Specification](https://github.com/HestiaProject/Generic-SPL-Re-engineering-Process/wiki/Artifacts-Description#artifacts-type-specification)
+* [Development Information](https://github.com/HestiaProject/Generic-SPL-Re-engineering-Process/wiki/Artifacts-Description#development-information)  
 
 # Register Technological Information
 
@@ -154,18 +147,16 @@ This is an optional activity and will or will not be performed based on the need
 
 ## Actor
 
-Developer
+[Developer](https://github.com/HestiaProject/Generic-SPL-Re-engineering-Process/wiki/Process-Overview/#actorsroles)
+
 
 ## Optional Inputs
 
-* Source Code
-* Outputs
-* Development Information
-
+* [Source Code](https://github.com/HestiaProject/Generic-SPL-Re-engineering-Process/wiki/Artifacts-Description#source-code)
  
-## Outputs 
+## Outputs
 
-* Development Information
+* [Development Information](https://github.com/HestiaProject/Generic-SPL-Re-engineering-Process/wiki/Artifacts-Description#development-information)  
 
 
 
