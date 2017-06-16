@@ -51,17 +51,26 @@ Feature Artifacts are generated from the application of the [feature retrieval t
 Reports written in natural language containing information such as the variability among the systems.
 
 ### Modified Product Artifacts
+Product artifacts modified to include feature entry points. Can include source code, requirements lists, etc.
 
 ### Team information Report
+Report containing information such as team experiences, skills, knowledge. This document must have one section for each interviewed team member and must contain identification information such as: Name, email, company role, etc.  
 
 ### Domain Artifacts
+Products description, user comments, documentation of systems in specific domain, and domain analysis. 
 
 ### Domain Glossary
+Contains names, terms, synonyms and any kind of terminology specific for the system domain.
 
 ### Domain Constraints List
+List of constraints related to the system domain. This constraints can be collected in the system business rules or even non-functional requirements.
 
 ### Requirements Specification
+Requirement information collected and registered during the execution of this process. Requirements artifacts may be Requirements List, Use Cases, User Stories or any kind of requirements specification.
+
 
 ### Artifacts Type Specification
+Information about artifacts types such as extensions, formats and templates used. 
 
 ### Development Information
+Design patterns, architectural patterns, programming patterns, programming and development paradigms and even  technological information can be included.
