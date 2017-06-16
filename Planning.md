@@ -16,7 +16,7 @@ Any
 
 ## Outputs
 
-* Team Information Report
+* [Team Information Reports](https://github.com/HestiaProject/Generic-SPL-Re-engineering-Process/wiki/Artifacts-Description#team-information-report)
 
 
 # Define Roles and Tasks
@@ -28,7 +28,7 @@ All
 
 ## Mandatory Inputs
 
-* Team Information Report
+* [Team Information Reports](https://github.com/HestiaProject/Generic-SPL-Re-engineering-Process/wiki/Artifacts-Description#team-information-report)
 
 ## Optional Inputs
 
@@ -37,4 +37,4 @@ All
 
 ## Outputs
 
-* Team Information Report Updated
+*  [Team Information Reports](https://github.com/HestiaProject/Generic-SPL-Re-engineering-Process/wiki/Artifacts-Description#team-information-report) Updated
