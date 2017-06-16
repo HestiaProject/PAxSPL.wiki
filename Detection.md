@@ -9,7 +9,7 @@ During this sub-process, techniques and strategies are applied to extract featur
 
 ## Actor
 
-[Feature Retriever](https://github.com/HestiaProject/Generic-SPL-Re-engineering-Process/wiki/Process-Overview/_edit#actorsroles)
+[Feature Retriever](https://github.com/HestiaProject/Generic-SPL-Re-engineering-Process/wiki/Process-Overview/#actorsroles)
 
 ## Alternative Inputs
 
@@ -37,7 +37,7 @@ Once the features were retrieve, they must be categorize. The categories can be:
 
 ## Actor
 
-* [Feature Retriever](https://github.com/HestiaProject/Generic-SPL-Re-engineering-Process/wiki/Process-Overview/_edit#actorsroles)
+* [Feature Retriever](https://github.com/HestiaProject/Generic-SPL-Re-engineering-Process/wiki/Process-Overview/#actorsroles)
 
 ## Mandatory Inputs
 
@@ -67,7 +67,7 @@ Feature are grouped based on their dependencies in product artifacts. Feature mo
 
 ## Actor
 
-* [Feature Retriever](https://github.com/HestiaProject/Generic-SPL-Re-engineering-Process/wiki/Process-Overview/_edit#actorsroles)
+* [Feature Retriever](https://github.com/HestiaProject/Generic-SPL-Re-engineering-Process/wiki/Process-Overview/#actorsroles)
 
 ## Mandatory Inputs
 
@@ -97,7 +97,7 @@ Feature artifacts are checked to find missing features or problems with some fea
 
 ## Actor
 
-* [Feature Checker](https://github.com/HestiaProject/Generic-SPL-Re-engineering-Process/wiki/Process-Overview/_edit#actorsroles)
+* [Feature Checker](https://github.com/HestiaProject/Generic-SPL-Re-engineering-Process/wiki/Process-Overview/#actorsroles)
 
 ## Mandatory Inputs
 
@@ -126,7 +126,7 @@ This activity is performed if problems are found and they are related with featu
 
 ## Actor
 
-* [Feature Retriever](https://github.com/HestiaProject/Generic-SPL-Re-engineering-Process/wiki/Process-Overview/_edit#actorsroles)
+* [Feature Retriever](https://github.com/HestiaProject/Generic-SPL-Re-engineering-Process/wiki/Process-Overview/#actorsroles)
 
 ## Mandatory Inputs
 
@@ -155,7 +155,7 @@ This activity is performed  if problems are found and they are related with miss
 
 ## Actor
 
-* [Feature Retriever](https://github.com/HestiaProject/Generic-SPL-Re-engineering-Process/wiki/Process-Overview/_edit#actorsroles)
+* [Feature Retriever](https://github.com/HestiaProject/Generic-SPL-Re-engineering-Process/wiki/Process-Overview/#actorsroles)
 
 ## Mandatory Inputs
 
