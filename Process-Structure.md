@@ -12,14 +12,13 @@ The process structure can be divided in:
 
 # Roles
 
-You can see the roles [here](https://github.com/HestiaProject/abstract-spl-reengineering/wiki/Process-Overview#actorsroles)
+Roles can be seen [here](https://github.com/HestiaProject/abstract-spl-reengineering/wiki/Process-Overview#actorsroles)
 
 All those roles must be assigned to at least one team member and a team member can have more than one role. However, a person cannot be Feature Retriever and Feature Tester. Also, one role can be performed by more than one person.  
 
 # Artifacts
 
+Artifacts descriptions can be see [here](https://github.com/HestiaProject/Generic-SPL-Re-engineering-Process/wiki/Artifacts-Description) 
+
 Regarding the artifacts, they can be of two types: input or output. Furthermore, input artifacts can be categorized as mandatory, optional or alternative. Similar to features, mandatory are artifacts that must be used in an activity, optional can be used or not and in an alternative group, at least one artifact must be used. This allows the process to be instantiated in many different options according to the needs of who is performing it.
 
-
-
-### Subprocesses and activities are described in detailed in the following sections.
