@@ -9,7 +9,7 @@ This activity is chosen or not based on Artifacts from Documentation Analysis an
 
 ## Actor
 
-[Feature Retriever](https://github.com/HestiaProject/Generic-SPL-Re-engineering-Process/wiki/Process-Overview/_edit#actorsroles)
+[Feature Retriever](https://github.com/HestiaProject/Generic-SPL-Re-engineering-Process/wiki/Process-Overview/#actorsroles)
 
 ## Alternative Inputs
 
@@ -32,7 +32,7 @@ This activity is chosen or not based on Artifacts from Documentation Analysis, t
 
 ## Actor
 
-[Feature Retriever](https://github.com/HestiaProject/Generic-SPL-Re-engineering-Process/wiki/Process-Overview/_edit#actorsroles)
+[Feature Retriever](https://github.com/HestiaProject/Generic-SPL-Re-engineering-Process/wiki/Process-Overview/#actorsroles)
 
 ## Alternative Inputs
 
@@ -55,7 +55,7 @@ This activity is chosen or not based on Artifacts from Documentation Analysis. H
 
 ## Actor
 
-[Feature Retriever](https://github.com/HestiaProject/Generic-SPL-Re-engineering-Process/wiki/Process-Overview/_edit#actorsroles)
+[Feature Retriever](https://github.com/HestiaProject/Generic-SPL-Re-engineering-Process/wiki/Process-Overview/#actorsroles)
 
 ## Alternative Inputs
 
