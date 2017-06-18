@@ -16,10 +16,6 @@ modification, rank these elements based on their lexical and syntactical propert
 
 * Match: uses empirical similarity thresholds and analyse a pair of model elements. returns those pairs that are considered similar in a match result. Unmatched elements are copied to the result without modification. (Rubin and Chechik, 2012a).
 
-Merge is a function that receives two models together with pairs of their matched elements
-and returns a merged model that contains all elements of the input, while matched
-elements are unified and appear in the resulting model only once.
-
 * Syntactical heuristics: utilizes metrics based on words' morphology to determine the similarity of two features in order to find parent-child dependencies (Bécan et al., 2013).
 
 * Semantical heuristics: utilizes general ontologies to semantically compare feature names (Bécan et al., 2013).
