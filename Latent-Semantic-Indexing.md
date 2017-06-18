@@ -28,5 +28,7 @@ similar documents are located at nearby addresses.
 
 # **Recommended situations**
 
+Latent Semantic Indexing is recommended when program elements (such as classes, methods, etc.) have meaningful names ("attribute" instead of "atr" or "home" instead of "hm"). Besides that, is highly recommended to use this technique in products well documented.
+
 # **Not Recommended situations**
 A Information Retrieval Technique cannot achieve quality results when applied to products with no documentation and no meaningful identifiers names. For that reason we don't recommend the use of Latent Semantic Indexing or any other Information Retrieval Technique in those situations.
