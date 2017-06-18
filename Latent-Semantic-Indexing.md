@@ -24,3 +24,6 @@ Occurrence matrix, Rank lowering.
 [Clustering](https://github.com/HestiaProject/abstract-spl-reengineering/wiki/Clustering), [Formal Concept Analysis](https://github.com/HestiaProject/abstract-spl-reengineering/wiki/Formal-Concept-Analysis)
 
 # **Recommended situations**
+
+# **Not Recommended situations**
+A Information Retrieval Technique cannot achieve quality results when applied to products with no documentation and no meaningful identifiers names. For that reason we don't recommend the use of Latent Semantic Indexing or any other Information Retrieval Technique in those situations.
