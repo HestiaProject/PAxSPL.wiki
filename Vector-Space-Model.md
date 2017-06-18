@@ -11,6 +11,7 @@ N/A
 * Requirements specifications
 
 # **Outputs:**
+* Vectors representing the objects retrieved;
 
 # **Examples:**
 
