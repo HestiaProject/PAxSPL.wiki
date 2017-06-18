@@ -10,10 +10,12 @@ A "bottom up" approach where each observation starts in its own cluster, and pai
 A "top down" approach where all observations start in one cluster, and splits are performed recursively as one moves down the hierarchy.
 
 # **Inputs**: 
-Source code
+* Source code
 
 # **Outputs**: 
-Feature tree, feature clusters, dendrogram tree.
+* Feature tree 
+* Feature clusters
+* Dendrogram tree.
 
 # **Examples**:
 
@@ -21,3 +23,7 @@ Feature tree, feature clusters, dendrogram tree.
 [Formal Concept Analysis](https://github.com/HestiaProject/abstract-spl-reengineering/wiki/Formal-Concept-Analysis)
 
 # **Recommended situations:**
+Clustering is highly recommended in products that possesses high level of dependencies between feature implementations. Besides that, a good documentation is not required when applying this technique.
+
+# **Not Recommended situations:**
+As an dependency analysis technique, clustering may be unable to find all elements related to the same feature when applied in source code where the implementation of a feature is spread across several modules.
