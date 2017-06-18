@@ -18,7 +18,7 @@ context columns can be expressed as intersection of other columns. The lattice o
 * [Source Code](https://github.com/HestiaProject/Generic-SPL-Re-engineering-Process/wiki/Artifacts-Description#source-code)
 
 # **Outputs:** 
-Concept lattice.
+* Concept lattice.
 
 # **Examples:**
 
@@ -27,6 +27,7 @@ Concept lattice.
 * [Latent Semantic Indexing](https://github.com/HestiaProject/abstract-spl-reengineering/wiki/Latent-Semantic-Indexing)
 
 # **Recommended situations**
+Formal Concept Analysis is recommended when program elements (such as classes, methods, etc.) have meaningful names ("attribute" instead of "atr" or "home" instead of "hm"). Besides that, is highly recommended to use these techniques in products well documented. 
 
 # **Not Recommended situations**
 
