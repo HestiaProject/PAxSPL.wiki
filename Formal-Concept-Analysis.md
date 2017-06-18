@@ -27,3 +27,7 @@ Concept lattice.
 
 # **Recommended situations**
 
+# **Not Recommended situations**
+
+Any Information Retrieval Techniques cannot achieve quality results when applied to products with no documentation and no meaningful identifiers names. For that reason we don't recommend the use of Formal Concept Analysis or an other Information Retrieval Techniques in those situations.
+
