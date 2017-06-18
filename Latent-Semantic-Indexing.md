@@ -21,7 +21,8 @@ Occurrence matrix, Rank lowering.
 # **Examples:**
 
 # **Related Techniques:** 
-[Clustering](https://github.com/HestiaProject/abstract-spl-reengineering/wiki/Clustering), [Formal Concept Analysis](https://github.com/HestiaProject/abstract-spl-reengineering/wiki/Formal-Concept-Analysis)
+* [Clustering](https://github.com/HestiaProject/abstract-spl-reengineering/wiki/Clustering)
+* [Formal Concept Analysis](https://github.com/HestiaProject/abstract-spl-reengineering/wiki/Formal-Concept-Analysis)
 
 # **Recommended situations**
 
