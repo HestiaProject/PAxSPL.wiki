@@ -23,7 +23,8 @@ Concept lattice.
 # **Examples:**
 
 # **Related Techniques:** 
-[Clustering](https://github.com/HestiaProject/abstract-spl-reengineering/wiki/Clustering), [Latent Semantic Indexing](https://github.com/HestiaProject/abstract-spl-reengineering/wiki/Latent-Semantic-Indexing)
+* [Clustering](https://github.com/HestiaProject/abstract-spl-reengineering/wiki/Clustering)
+* [Latent Semantic Indexing](https://github.com/HestiaProject/abstract-spl-reengineering/wiki/Latent-Semantic-Indexing)
 
 # **Recommended situations**
 
