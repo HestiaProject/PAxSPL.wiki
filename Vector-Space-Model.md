@@ -6,9 +6,9 @@ N/A
  
 
 # **Inputs:** 
-* Source code
-* Design models
-* Requirements specifications
+* [Source Code](https://github.com/HestiaProject/Generic-SPL-Re-engineering-Process/wiki/Artifacts-Description#source-code)
+* [Requirements](https://github.com/HestiaProject/Generic-SPL-Re-engineering-Process/wiki/Artifacts-Description#requirements) 
+* [Design Models](https://github.com/HestiaProject/Generic-SPL-Re-engineering-Process/wiki/Artifacts-Description#design-models)
 
 # **Outputs:**
 * Vectors representing the objects retrieved;
