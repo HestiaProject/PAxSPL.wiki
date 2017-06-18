@@ -15,7 +15,7 @@ No context rows can be expressed as intersection of other rows. The lattice of s
 context columns can be expressed as intersection of other columns. The lattice of such context is join-reduced
 
 # **Inputs:** 
-Source code.
+* [Source Code](https://github.com/HestiaProject/Generic-SPL-Re-engineering-Process/wiki/Artifacts-Description#source-code)
 
 # **Outputs:** 
 Concept lattice.
