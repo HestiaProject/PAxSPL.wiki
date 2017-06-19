@@ -31,6 +31,14 @@ N/A
 # Examples:
 
 # Related Techniques 
+* [Clustering](https://github.com/HestiaProject/abstract-spl-reengineering/wiki/Clustering)
+* [Dependency Analysis](https://github.com/HestiaProject/abstract-spl-reengineering/wiki/Dependency-Analysis)
+* [Rule-Based](https://github.com/HestiaProject/abstract-spl-reengineering/wiki/Rule-Based)
+* [Data Flow Analysis](https://github.com/HestiaProject/abstract-spl-reengineering/wiki/Data-Flow-Analysis)
+* [Formal Concept Analysis](https://github.com/HestiaProject/abstract-spl-reengineering/wiki/Formal-Concept-Analysis)
+* [Latent Semantic Indexing](https://github.com/HestiaProject/abstract-spl-reengineering/wiki/Latent-Semantic-Indexing)
+* [Vector Space Model](https://github.com/HestiaProject/abstract-spl-reengineering/wiki/Vector-Space-Model)
+
 
 # Recommended Situations: 
 Heuristics can be called "supporting techniques", so they can be used in different situations but always along other techniques such as clustering and information retrieval techniques.
