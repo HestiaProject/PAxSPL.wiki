@@ -2,9 +2,11 @@
 Gather information about possible values calculated at different points of an software system. This information is used to determine in which parts of that program a particular value might propagate.
 
 # Variations:
-## Forward Analysis: calculates for each program point the set of definitions that may potentially reach this program point.
+## Forward Analysis:
+Calculates for each program point the set of definitions that may potentially reach this program point.
 
-## Backward Analysis: calculates for each program point the variables that may be potentially read afterwards before their next write update. 
+## Backward Analysis: 
+Calculates for each program point the variables that may be potentially read afterwards before their next write update. 
 
 # Inputs:
 * [Source Code](https://github.com/HestiaProject/Generic-SPL-Re-engineering-Process/wiki/Artifacts-Description#source-code)
