@@ -26,4 +26,4 @@ A "top down" approach where all observations start in one cluster, and splits ar
 Clustering is highly recommended in products that possesses high level of dependencies between feature implementations. Besides that, a good documentation is not required when applying this technique.
 
 # **Not Recommended situations:**
-As an dependency analysis technique, clustering may be unable to find all elements related to the same feature when applied in source code where the implementation of a feature is spread across several modules.
+As an static analysis technique, clustering may be unable to find all elements related to the same feature when applied in source code where the implementation of a feature is spread across several modules.
