@@ -6,19 +6,19 @@ Some heuristics proposed by some authors will be introduced here. To obtain more
 
 
 
-* Filtering: filter elements that are not part of diff sets. In other words, elements that do not contribute directly to the feature retrieved. The filtering can be applied to any feature location approach, mainly on dynamic or static analysis (Rubin and Chechik, 2012).
+## Filtering: filter elements that are not part of diff sets. In other words, elements that do not contribute directly to the feature retrieved. The filtering can be applied to any feature location approach, mainly on dynamic or static analysis (Rubin and Chechik, 2012).
 
-* Score Modification: can be used in location algorithms that employ an iterative, multi-staged
+## Score Modification: can be used in location algorithms that employ an iterative, multi-staged
 program exploration approach. This algorithms return to the user a ranked list of relevant program elements. Score
 modification, rank these elements based on their lexical and syntactical properties. Scored is used to determine which elements should be analyzed in the next iteration (Rubin and Chechik, 2012).
 
-* Compare: calculates the similarity degree for each pair of input model elements (Rubin and Chechik, 2012a).
+## Compare: calculates the similarity degree for each pair of input model elements (Rubin and Chechik, 2012a).
 
-* Match: uses empirical similarity thresholds and analyse a pair of model elements. returns those pairs that are considered similar in a match result. Unmatched elements are copied to the result without modification. (Rubin and Chechik, 2012a).
+## Match: uses empirical similarity thresholds and analyse a pair of model elements. returns those pairs that are considered similar in a match result. Unmatched elements are copied to the result without modification. (Rubin and Chechik, 2012a).
 
-* Syntactical heuristics: utilizes metrics based on words' morphology to determine the similarity of two features in order to find parent-child dependencies (Bécan et al., 2013).
+## Syntactical heuristics: utilizes metrics based on words' morphology to determine the similarity of two features in order to find parent-child dependencies (Bécan et al., 2013).
 
-* Semantical heuristics: utilizes general ontologies to semantically compare feature names (Bécan et al., 2013).
+## Semantical heuristics: utilizes general ontologies to semantically compare feature names (Bécan et al., 2013).
 
 # Inputs:
 * [Source Code](https://github.com/HestiaProject/Generic-SPL-Re-engineering-Process/wiki/Artifacts-Description#source-code)
