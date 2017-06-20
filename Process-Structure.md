@@ -18,7 +18,7 @@ All those roles must be assigned to at least one team member and a team member c
 
 # Artifacts
 
-Artifacts descriptions can be see [here](https://github.com/HestiaProject/Generic-SPL-Re-engineering-Process/wiki/Artifacts-Description) 
+Artifacts descriptions can be seen [here](https://github.com/HestiaProject/Generic-SPL-Re-engineering-Process/wiki/Artifacts-Description) 
 
 Regarding the artifacts, they can be of two types: input or output. Furthermore, input artifacts can be categorized as mandatory, optional or alternative. Similar to features, mandatory are artifacts that must be used in an activity, optional can be used or not and in an alternative group, at least one artifact must be used. This allows the process to be instantiated in many different options according to the needs of who is performing it.
 
