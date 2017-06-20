@@ -11,6 +11,9 @@ We briefly describe each strategy and highlight recommended scenarios for them:
 ## Expert Driven 
 This strategy is based on knowledge and experiences of specialists, such as domain engineers, software engineers, stakeholders, etc.
 
+### Recommend Situations 
+To apply the expert driven strategy is highly recommended to have a team with skills and knowledge involving the re-engineering process of SPL. We also recommend to use Expert Driven as a support strategy along Static Analysis and Information Retrieval. 
+
 
 ## Static Analysis
 Static analysis is done by analyzing a program without its execution. Information analyze may include structural, static artifacts and so on.
