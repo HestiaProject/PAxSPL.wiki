@@ -1,3 +1,14 @@
+# Introduction
+
+The main goal of this section is to describe each technique which we recommended to apply during the [Feature Search](https://github.com/HestiaProject/Generic-SPL-Re-engineering-Process/wiki/Feature-Search) sub-process. Furthermore, we intend to help whoever is applying this process to choose the best combination of techniques for their needs.
+
+# How to choose a strategy?
+
+According to (Assunção et al., 2017), the possible strategies when performing a re-engineering process for SPL are: Static Analysis, Information Retrieval, Dynamic Analysis, Search-based and Expert Drive. However, we decided to not include search-based and dynamic analysis because not many works make use of these techniques, also they are generally used as a supporting technique. 
+
+ 
+
+
 # Feature Retrieval Techniques 
 ## Static Analysis Techniques
 
