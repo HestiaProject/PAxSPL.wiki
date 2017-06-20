@@ -33,7 +33,6 @@ Information retrieval techniques are generally used in [requirements](https://gi
 * [Clustering](https://github.com/HestiaProject/abstract-spl-reengineering/wiki/Clustering)
 * [Heuristics](https://github.com/HestiaProject/abstract-spl-reengineering/wiki/Heuristics)
 * [Overlaps](https://github.com/HestiaProject/abstract-spl-reengineering/wiki/Overlaps)
-* [Structural Similarity](https://github.com/HestiaProject/abstract-spl-reengineering/wiki/Structural-Similarity)
 * [Dependency Analysis](https://github.com/HestiaProject/abstract-spl-reengineering/wiki/Dependency-Analysis)
 * [Rule-Based](https://github.com/HestiaProject/abstract-spl-reengineering/wiki/Rule-Based)
 * [Data Flow Analysis](https://github.com/HestiaProject/abstract-spl-reengineering/wiki/Data-Flow-Analysis)
