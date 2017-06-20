@@ -11,20 +11,20 @@ We briefly describe each strategy and highlight recommended scenarios for them:
 ## Expert Driven 
 This strategy is based on knowledge and experiences of specialists, such as domain engineers, software engineers, stakeholders, etc.
 
-### Recommend Situations 
+### Recommended Situations 
 To apply the expert driven strategy is highly recommended to have a team with skills and knowledge involving the re-engineering process of SPL. We also recommend to use Expert Driven as a support strategy along Static Analysis and Information Retrieval. 
 
 
 ## Static Analysis
 Static analysis is done by analyzing a program without its execution. Information analyze may include structural, static artifacts and so on.
 
-### Recommend Situations 
+### Recommended Situations 
 Static analysis techniques are recommended when analyzing [source code](https://github.com/HestiaProject/Generic-SPL-Re-engineering-Process/wiki/Artifacts-Description#source-code). Furthermore, is recommended that the used code possesses low coupling and high cohesion. We also recommend to use static analysis techniques along at least one [information retrieval](https://github.com/HestiaProject/Generic-SPL-Re-engineering-Process/wiki/Guidelines#information-retrieval-techniques) technique such as [formal concept analysis](https://github.com/HestiaProject/Generic-SPL-Re-engineering-Process/wiki/Formal-Concept-Analysis).
 
 ## Information Retrieval
 This strategy collect and analyze information in artifacts considering text structure, similarity,etc. Information retrieval techniques commonly use documents written in natural language.
 
-### Recommend Situations 
+### Recommended Situations 
 Information retrieval techniques are generally used in [requirements](https://github.com/HestiaProject/Generic-SPL-Re-engineering-Process/wiki/Artifacts-Description#requirements) artifacts. However, they can also be used in [source code](https://github.com/HestiaProject/Generic-SPL-Re-engineering-Process/wiki/Artifacts-Description#source-code), but to do that the both the code and the requirements must have meaningful names. We also recommend to use information retrieval techniques along at least one [static analysis](https://github.com/HestiaProject/Generic-SPL-Re-engineering-Process/wiki/Guidelines#static-analysis-techniques) technique such as [clustering](https://github.com/HestiaProject/Generic-SPL-Re-engineering-Process/wiki/Clustering).
 
 # Feature Retrieval Techniques 
