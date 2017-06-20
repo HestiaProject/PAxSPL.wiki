@@ -22,6 +22,8 @@ Artifacts descriptions can be seen [here](https://github.com/HestiaProject/Gener
 
 Regarding the artifacts, they can be of two types: input or output. Furthermore, input artifacts can be categorized as mandatory, optional or alternative. Similar to features, mandatory are artifacts that must be used in an activity, optional can be used or not and in an alternative group, at least one artifact must be used. This allows the process to be instantiated in many different options according to the needs of who is performing it.
 
+# Process Navigability 
+
 * [Process Overview](https://github.com/HestiaProject/abstract-spl-reengineering/wiki/Process-Overview)
   * [Expanded Sub-Process](https://github.com/HestiaProject/abstract-spl-reengineering/wiki/Process-Overview#sub-processes)
     * [Planning](https://github.com/HestiaProject/abstract-spl-reengineering/wiki/Planning)
