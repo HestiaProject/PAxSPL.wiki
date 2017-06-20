@@ -9,10 +9,14 @@ According to (Assunção et al., 2017), the possible strategies when performing 
 We briefly describe each strategy and highlight recommended scenarios for them:
 
 ## Expert Driven 
+This strategy is based on knowledge and experiences of specialists, such as domain engineers, software engineers, stakeholders, etc.
+
 
 ## Static Analysis
+Static analysis is done by analyzing a program without its execution. Information analyze may include structural, static artifacts and so on.
 
 ## Information Retrieval
+This strategy collect and analyze information in artifacts considering text structure, similarity,etc. Information retrieval techniques commonly use documents written in natural language.
 
 
 
