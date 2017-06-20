@@ -22,4 +22,4 @@ Calculates for each program point the variables that may be potentially read aft
 To apply this technique in a satisfactory way, source code must be well written. Better results can be reached when source code possesses high level of dependencies between feature implementations.  Besides that, a good documentation is not required when applying this technique.
 
 # Not Recommended Situations: 
-Not recommended if the products source code does not have low coupling and high cohesion. Also, (fluxo variavel....)
+Not recommended if the products source code does not have low coupling and high cohesion. Also, if the source code possesses a high variable flow data flow analysis may have uncertain results.
