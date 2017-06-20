@@ -18,10 +18,12 @@ To apply the expert driven strategy is highly recommended to have a team with sk
 ## Static Analysis
 Static analysis is done by analyzing a program without its execution. Information analyze may include structural, static artifacts and so on.
 
+### Recommend Situations 
+
 ## Information Retrieval
 This strategy collect and analyze information in artifacts considering text structure, similarity,etc. Information retrieval techniques commonly use documents written in natural language.
 
-
+### Recommend Situations 
 
 
 # Feature Retrieval Techniques 
