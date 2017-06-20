@@ -54,9 +54,8 @@ For each activity/sub-process the inputs are classified as: mandatory (required)
   * [Artifacts Type Specification](https://github.com/HestiaProject/Generic-SPL-Re-engineering-Process/wiki/Artifacts-Description#artifacts-type-specification)
   * [Development Information](https://github.com/HestiaProject/Generic-SPL-Re-engineering-Process/wiki/Artifacts-Description#development-information)  
 
-## Techniques
-[Guidelines](https://github.com/HestiaProject/Generic-SPL-Re-engineering-Process/wiki/Guidelines)
-
+##[Guidelines](https://github.com/HestiaProject/Generic-SPL-Re-engineering-Process/wiki/Guidelines)
+### Techniques
  * Static Analysis Techniques 
 
     * [Clustering](https://github.com/HestiaProject/abstract-spl-reengineering/wiki/Clustering)
