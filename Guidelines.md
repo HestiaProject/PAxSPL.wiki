@@ -4,7 +4,7 @@ The main goal of this section is to describe each technique which we recommended
 
 # How to choose a strategy?
 
-According to (Assunção et al., 2017), the possible strategies when performing a re-engineering process for SPL are: Static Analysis, Information Retrieval, Dynamic Analysis, Search-based and Expert Drive. However, we decided to not include search-based and dynamic analysis because not many works make use of these techniques, also they are generally used as a supporting technique. 
+According to (Assunção et al., 2017), the possible strategies when performing a re-engineering process for SPL are: [Static Analysis](https://github.com/HestiaProject/Generic-SPL-Re-engineering-Process/wiki/Guidelines#expert-driven), [Information Retrieval](https://github.com/HestiaProject/Generic-SPL-Re-engineering-Process/wiki/Guidelines#information-retrieval), Dynamic Analysis, Search-based and [Expert Driven](https://github.com/HestiaProject/Generic-SPL-Re-engineering-Process/wiki/Guidelines#expert-driven). However, we decided to not include search-based and dynamic analysis because not many works make use of these techniques, also they are generally used as a supporting technique. 
 
 We briefly describe each strategy and highlight recommended scenarios for them:
 
