@@ -25,7 +25,9 @@ Regarding the artifacts, they can be of two types: input or output. Furthermore,
 # Process Navigability 
 
 * [Process Overview](https://github.com/HestiaProject/abstract-spl-reengineering/wiki/Process-Overview)
-[Expanded Sub-Process](https://github.com/HestiaProject/abstract-spl-reengineering/wiki/Process-Overview#sub-processes)
+
+Expanded Sub-Process
+
   * [Planning](https://github.com/HestiaProject/abstract-spl-reengineering/wiki/Planning)
   * [Detection](https://github.com/HestiaProject/abstract-spl-reengineering/wiki/Detection)
     * [Feature Search](https://github.com/HestiaProject/abstract-spl-reengineering/wiki/Feature-Search)
