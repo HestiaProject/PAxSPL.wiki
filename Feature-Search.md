@@ -5,7 +5,7 @@ During this subprocess strategies and techniques are chosen and applied in produ
  
 # Apply Static Analysis Techniques (Apply Feature Retrieval Techniques Group)
 
-This activity is chosen or not based on Artifacts from Documentation Analysis and Planning. Here static analysis techniques are selected. The selection is based on team member experiences, product and domain artifacts. According to [1], possible techniques are: Clustering, Heuristics, Overlaps, Structural Similarity, Model Transformation, Dependency Analysis, Rule-Based Techniques and Data Flow Analysis. At least one technique must be selected. The applying process will depend on techniques selected. More information can be seen in [Guidelines](https://github.com/HestiaProject/abstract-spl-reengineering/wiki/Guidelines).
+This activity is chosen or not based on Artifacts from Documentation Analysis and Planning. Here static analysis techniques are selected. The selection is based on team member experiences, product and domain artifacts. Recommended techniques can be seen in [Guidelines](https://github.com/HestiaProject/abstract-spl-reengineering/wiki/Guidelines).At least one technique must be selected. The applying process will depend on techniques selected. 
 
 ## Actor
 
@@ -51,7 +51,8 @@ This activity is chosen or not based on Artifacts from Documentation Analysis, t
 
 # Apply Information Retrieval Techniques (Apply Feature Retrieval Techniques Group)
 
-This activity is chosen or not based on Artifacts from Documentation Analysis. Here, information retrieval techniques are selected. The selection is based on team member experiences, product artifacts and domain artifacts. According to [1], possible techniques are: Formal Concept Analysis, Latent Semantic Indexing and Vector Space Model. At least one technique must be selected. The applying process will depend on techniques selected. More information can be seen in [Guidelines](https://github.com/HestiaProject/abstract-spl-reengineering/wiki/Guidelines).
+This activity is chosen or not based on Artifacts from Documentation Analysis. Here, information retrieval techniques are selected. The selection is based on team member experiences, product artifacts and domain artifacts. Recommended techniques can be seen in [Guidelines](https://github.com/HestiaProject/abstract-spl-reengineering/wiki/Guidelines).At least one technique must be selected. The applying process will depend on techniques selected. 
+
 
 ## Actor
 
