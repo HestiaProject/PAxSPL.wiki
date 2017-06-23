@@ -72,3 +72,10 @@ This activity is chosen or not based on Artifacts from Documentation Analysis. H
 * [Feature Artifacts](https://github.com/HestiaProject/Generic-SPL-Re-engineering-Process/wiki/Artifacts-Description#feature-artifacts)
 * [Reports](https://github.com/HestiaProject/Generic-SPL-Re-engineering-Process/wiki/Artifacts-Description#reports)
 * [Modified Product Artifacts](https://github.com/HestiaProject/Generic-SPL-Re-engineering-Process/wiki/Artifacts-Description#modified-product-artifacts)
+
+# Sub-Processes
+
+* [Planning](https://github.com/HestiaProject/abstract-spl-reengineering/wiki/Planning)
+* [Detection](https://github.com/HestiaProject/abstract-spl-reengineering/wiki/Detection)
+  * ### [Feature Search](https://github.com/HestiaProject/abstract-spl-reengineering/wiki/Feature-Search)
+* [Documentation Analysis](https://github.com/HestiaProject/abstract-spl-reengineering/wiki/Documentation-Analysis)
