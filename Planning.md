@@ -38,3 +38,10 @@ All
 ## Outputs
 
 *  [Team Information Reports](https://github.com/HestiaProject/Generic-SPL-Re-engineering-Process/wiki/Artifacts-Description#team-information-report) Updated
+
+# Sub-Processes
+
+* ### [Planning](https://github.com/HestiaProject/abstract-spl-reengineering/wiki/Planning)
+* [Detection](https://github.com/HestiaProject/abstract-spl-reengineering/wiki/Detection)
+  * [Feature Search](https://github.com/HestiaProject/abstract-spl-reengineering/wiki/Feature-Search)
+* [Documentation Analysis](https://github.com/HestiaProject/abstract-spl-reengineering/wiki/Documentation-Analysis)
