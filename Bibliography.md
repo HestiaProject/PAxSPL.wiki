@@ -1,6 +1,12 @@
+1. ### OL, A. & JØRGENSEN, B. N.: Remodularizing Java programs for improved locality of feature implementations in source code. In: Science of Computer Programming 77 (2012), Nr. 3, S. 131--151
+
 1. ### ACHER, M.; CLEVE, A.; PERROUIN, G.; HEYMANS, P.; VANBENEDEN, C.; COLLET, P. & LAHIRE, P.: On extracting feature models from product descriptions. In:: . : Proceedings of the Sixth International Workshop on Variability Modeling of Software-Intensive Systems., 2012, S. 45--54
 
 1. ### ALI, N.; WU, W.; ANTONIOL, G.; DI PENTA, M.; GUÉHÉNEUC, Y.-G. & HAYES, J. H.: Moms: Multi-objective miniaturization of software. In:: . : Software Maintenance (ICSM), 2011 27th IEEE International Conference on., 2011, S. 153--162
+
+1. ### AL-MSIE’DEEN, A.; SERIAI, D.; HUCHARD, M.; URTADO, C. & VAUTTIER, S.: Mining features from the object-oriented source code of software variants by combining lexical and structural similarity. In:: . : International Conference on Information Reuse and Integration., 2013, S. 586--593
+
+1. ### AL-MSIE’DEEN, R.; SERIAI, A. D.; HUCHARD, M.; URTADO, C.; VAUTTIER, S. & SALMAN, H. E.: An approach to recover feature models from object-oriented source code. In: Actes de la Journe9e Lignes de Produits (2012), S. 15--26
 
 1. ### DE ALMEIDA, E. S.; MASCENA, J. C. C. P.; CAVALCANTI, A. P. C.; ALVARO, A.; GARCIA, V. C.; DE LEMOS MEIRA, S. R. & LUCRÉDIO, D.: The domain analysis concept revisited: a practical approach. In:: . : International Conference on Software Reuse., 2006, S. 43--57
 
@@ -30,6 +36,8 @@
 
 1. ### CZARNECKI, K.; HELSEN, S. & EISENECKER, U.: Formalizing cardinality-based feature models and their specialization. In: Software process: Improvement and practice 10 (2005), Nr. 1, S. 7--29
 
+1. ### DAMASEVICIUS, R.; PASKEVICIUS, P.; KARCIAUSKAS, E. & MARCINKEVICIUS, R.: Automatic Extraction of Features and Generation of Feature Models from Java Programs. In: Information Technology And Control 41 (2012), Nr. 4, S. 376--384
+
 1. ### DAVIS, S. M.: From “future perfect”: Mass customizing. In: Planning review 17 (1989), Nr. 2, S. 16--21
 
 1. ### DUSZYNSKI, S.; KNODEL, J. & BECKER, M.: Analyzing the source code of multiple software variants for reuse potential. In:: . : Reverse Engineering (WCRE), 2011 18th Working Conference on., 2011, S. 303--307
@@ -37,6 +45,9 @@
 1. ### EISENBARTH, T.; KOSCHKE, R. & SIMON, D.: Derivation of feature component maps by means of concept analysis. In:: . : Software Maintenance and Reengineering, 2001. Fifth European Conference on., 2001, S. 176--179
 
 1. ### EYAL-SALMAN, H.; SERIAI, A.-D. & DONY, C.: Feature-to-code traceability in legacy software variants. In:: . : Software Engineering and Advanced Applications (SEAA), 2013 39th EUROMICRO Conference on., 2013, S. 57--61
+
+
+1. ### EYAL-SALMAN, H.; SERIAI, A.-D.; DONY, C. & AL-MSIE'DEEN, R.: Recovering traceability links between feature models and source code of product variants. In:: . : Proceedings of the VARiability for You Workshop: Variability Modeling Made Useful for Everyone., 2012, S. 21--25
 
 1. ### EYAL-SALMAN, H.; SERIAI, A.-D. & DONY, C.: Feature-to-code traceability in a collection of software variants: Combining formal concept analysis and information retrieval. In:: . : Information Reuse and Integration (IRI), 2013 IEEE 14th International Conference on., 2013, S. 209--216
 
@@ -83,6 +94,8 @@
 1. ### MAÂZOUN, J.; BOUASSIDA, N. & BEN-ABDALLAH, H.: Feature model recovery from product variants based on a cloning technique.. In:: . : SEKE., 2014, S. 431--436
 
 1. ### MAIA, M. D. A.; SOBREIRA, V.; PAIXÃO, K. R.; DE AMO, S. & SILVA, I.: Using a sequence alignment algorithm to identify specific and common code from execution traces. In: Proc. PCODA 8 (2008)
+
+1. ### MEFTEH, M.; BOUASSIDA, N. & BEN-ABDALLAH, H.: Feature model extraction from documented UML use case diagrams. In: ADA USER 35 (2014), Nr. 2, S. 107
 
 1. ### MU, Y.; WANG, Y. & GUO, J.: Extracting software functional requirements from free text documents. In:: . : Information and Multimedia Technology, 2009. ICIMT'09. International Conference on., 2009, S. 194--198
 
