@@ -13,7 +13,7 @@ N/A
 * Variability Model
 
 # Examples:
-* (Mu et al., 2009)
+* [(Mu et al. 2009)](https://github.com/HestiaProject/Generic-SPL-Re-engineering-Process/wiki/Bibliography#mu-y-wang-y--guo-j-extracting-software-functional-requirements-from-free-text-documents-in---information-and-multimedia-technology-2009-icimt09-international-conference-on-2009-s-194--198)
 
 # Related Techniques 
 
