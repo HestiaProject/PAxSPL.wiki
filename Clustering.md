@@ -25,7 +25,10 @@ A "top down" approach where all observations start in one cluster, and splits ar
 * [(Bécan 2013)](https://github.com/HestiaProject/Generic-SPL-Re-engineering-Process/wiki/Bibliography#b%C3%89can-g-acher-m-baudry-b--nasr-s-b-breathing-ontological-knowledge-into-feature-model-management-in--2013)
 * [(Nöbauer et al. 2014b)](https://github.com/HestiaProject/Generic-SPL-Re-engineering-Process/wiki/Bibliography#n%C3%96bauer-m-seyff-n--groher-i-similarity-analysis-within-product-line-scoping-an-evaluation-of-a-semi-automatic-approach-in---international-conference-on-advanced-information-systems-engineering-2014-s-165--179)
 * [(Rubin et al. 2012)](https://github.com/HestiaProject/Generic-SPL-Re-engineering-Process/wiki/Bibliography#rubin-j-kirshin-a-botterweck-g--chechik-m-managing-forked-product-variants-in---proceedings-of-the-16th-international-software-product-line-conference-volume-1-2012-s-156--160)
-* 
+* [(Damasevicius et al. 2012)](https://github.com/HestiaProject/Generic-SPL-Re-engineering-Process/wiki/Bibliography#damasevicius-r-paskevicius-p-karciauskas-e--marcinkevicius-r-automatic-extraction-of-features-and-generation-of-feature-models-from-java-programs-in-information-technology-and-control-41-2012-nr-4-s-376--384)
+* [(Eyal-Salman et al. 2014)](https://github.com/HestiaProject/Generic-SPL-Re-engineering-Process/wiki/Bibliography#eyal-salman-h-seriai-a-d--dony-c-feature-location-in-a-collection-of-product-variants-combining-information-retrieval-and-hierarchical-clustering-in---seke-software-engineering-and-knowledge-engineering-2014-s-426--430)
+* [(Alves et al. 2008)](https://github.com/HestiaProject/Generic-SPL-Re-engineering-Process/wiki/Bibliography#alves-v-schwanninger-c-barbosa-l-rashid-a-sawyer-p-rayson-p-pohl-c--rummler-a-an-exploratory-study-of-information-retrieval-techniques-in-domain-analysis-in---software-product-line-conference-2008-splc08-12th-international-2008-s-67--76)
+
 
 
 # **Related Techniques**:
