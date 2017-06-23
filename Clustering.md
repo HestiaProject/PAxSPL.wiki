@@ -19,6 +19,15 @@ A "top down" approach where all observations start in one cluster, and splits ar
 
 # **Examples**:
 
+* [(Weston et al. 2009)](https://github.com/HestiaProject/Generic-SPL-Re-engineering-Process/wiki/Bibliography#weston-n-chitchyan-r--rashid-a-a-framework-for-constructing-semantically-composable-feature-models-from-natural-language-requirements-in---proceedings-of-the-13th-international-software-product-line-conference-2009-s-211--220)
+* [(Kelly et al. 2011)](https://github.com/HestiaProject/Generic-SPL-Re-engineering-Process/wiki/Bibliography#kelly-m-b-alexander-j-s-adams-b--hassan-a-e-recovering-a-balanced-overview-of-topics-in-a-software-domain-in---source-code-analysis-and-manipulation-scam-2011-11th-ieee-international-working-conference-on-2011-s-135--144)
+* [(Chen et al. 2005)](https://github.com/HestiaProject/Generic-SPL-Re-engineering-Process/wiki/Bibliography#chen-k-zhang-w-zhao-h--mei-h-an-approach-to-constructing-feature-models-based-on-requirements-clustering-in---requirements-engineering-2005-proceedings-13th-ieee-international-conference-on-2005-s-31--40)
+* [(Bécan 2013)](https://github.com/HestiaProject/Generic-SPL-Re-engineering-Process/wiki/Bibliography#b%C3%89can-g-acher-m-baudry-b--nasr-s-b-breathing-ontological-knowledge-into-feature-model-management-in--2013)
+* [(Nöbauer et al. 2014b)](https://github.com/HestiaProject/Generic-SPL-Re-engineering-Process/wiki/Bibliography#n%C3%96bauer-m-seyff-n--groher-i-similarity-analysis-within-product-line-scoping-an-evaluation-of-a-semi-automatic-approach-in---international-conference-on-advanced-information-systems-engineering-2014-s-165--179)
+* [(Rubin et al. 2012)](https://github.com/HestiaProject/Generic-SPL-Re-engineering-Process/wiki/Bibliography#rubin-j-kirshin-a-botterweck-g--chechik-m-managing-forked-product-variants-in---proceedings-of-the-16th-international-software-product-line-conference-volume-1-2012-s-156--160)
+* 
+
+
 # **Related Techniques**:
 * [Formal Concept Analysis](https://github.com/HestiaProject/abstract-spl-reengineering/wiki/Formal-Concept-Analysis)
 
