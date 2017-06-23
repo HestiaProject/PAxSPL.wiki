@@ -60,7 +60,6 @@ For each activity/sub-process the inputs are classified as: mandatory (required)
 
     * [Clustering](https://github.com/HestiaProject/abstract-spl-reengineering/wiki/Clustering)
     * [Heuristics](https://github.com/HestiaProject/abstract-spl-reengineering/wiki/Heuristics)
-    * [Overlaps](https://github.com/HestiaProject/abstract-spl-reengineering/wiki/Overlaps)
     * [Dependency Analysis](https://github.com/HestiaProject/abstract-spl-reengineering/wiki/Dependency-Analysis)
     * [Rule-Based](https://github.com/HestiaProject/abstract-spl-reengineering/wiki/Rule-Based)
     * [Data Flow Analysis](https://github.com/HestiaProject/abstract-spl-reengineering/wiki/Data-Flow-Analysis)
