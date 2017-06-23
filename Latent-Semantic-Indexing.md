@@ -30,6 +30,7 @@ similar documents are located at nearby addresses.
 * [(Eyal-Salman et al. 2013c)](https://github.com/HestiaProject/Generic-SPL-Re-engineering-Process/wiki/Bibliography#eyal-salman-h-e-seriai-a-d-dony-c--others-identifying-traceability-links-between-product-variants-and-their-features-in---reve2013-1st-international-workshop-on-reverse-variability-engineering-2013-s-17--22)
 * [(Maazoun et al. 2014a)](https://github.com/HestiaProject/Generic-SPL-Re-engineering-Process/wiki/Bibliography#maazoun-j-bouassida-n--ben-abdallah-h-a-bottom-up-spl-design-method-in---model-driven-engineering-and-software-development-modelsward-2014-2nd-international-conference-on-2014-s-309--316)
 * [(Maazoun et al. 2014b)](https://github.com/HestiaProject/Generic-SPL-Re-engineering-Process/wiki/Bibliography#ma%C3%82zoun-j-bouassida-n--ben-abdallah-h-feature-model-recovery-from-product-variants-based-on-a-cloning-technique-in---seke-2014-s-431--436)
+* [(Alves et al. 2008)](https://github.com/HestiaProject/Generic-SPL-Re-engineering-Process/wiki/Bibliography#alves-v-schwanninger-c-barbosa-l-rashid-a-sawyer-p-rayson-p-pohl-c--rummler-a-an-exploratory-study-of-information-retrieval-techniques-in-domain-analysis-in---software-product-line-conference-2008-splc08-12th-international-2008-s-67--76)
 
 
 # **Related Techniques:** 
