@@ -177,3 +177,10 @@ This activity is performed  if problems are found and they are related with miss
 ## Outputs
 
 * [Feature Artifacts](https://github.com/HestiaProject/Generic-SPL-Re-engineering-Process/wiki/Artifacts-Description#feature-artifacts) Updated
+
+# Sub-Processes
+
+* [Planning](https://github.com/HestiaProject/abstract-spl-reengineering/wiki/Planning)
+* ### [Detection](https://github.com/HestiaProject/abstract-spl-reengineering/wiki/Detection)
+  * [Feature Search](https://github.com/HestiaProject/abstract-spl-reengineering/wiki/Feature-Search)
+* [Documentation Analysis](https://github.com/HestiaProject/abstract-spl-reengineering/wiki/Documentation-Analysis)
