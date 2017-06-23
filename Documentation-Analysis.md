@@ -5,7 +5,7 @@ During this sub-process the re-engineering documentation is collected and compil
 
 # Collect Domain Information
 
-This is an optional activity and will or will not be performed based on the need of its outputs artifacts. During this activity, domain information is collected and registered. This information can be used as an input for some extraction techniques. According to [1], domain artifacts may contain information such as products description, user comments, documentation of systems in specific domain, and domain analysis. 
+This is an optional activity and will or will not be performed based on the need of its outputs artifacts. During this activity, domain information is collected and registered. This information can be used as an input for some extraction techniques. According to [(Assunção et al., 2017)](https://github.com/HestiaProject/Generic-SPL-Re-engineering-Process/wiki/Bibliography#assunc%C3%83o-wesley-kg-lopez-herrejon-roberto-e-linsbauer-lukas-vergilio-silvia-r-egyed-alex-y-er-reengineering-legacy-applications-into-software-product-lines-a-systematic-mapping-empirical-software-engineering-2017-p-145), domain artifacts may contain information such as products description, user comments, documentation of systems in specific domain, and domain analysis. 
 
 ## Actor
 
@@ -158,6 +158,9 @@ This is an optional activity and will or will not be performed based on the need
 
 * [Development Information](https://github.com/HestiaProject/Generic-SPL-Re-engineering-Process/wiki/Artifacts-Description#development-information)  
 
+# Sub-Processes
 
-
-
+* [Planning](https://github.com/HestiaProject/abstract-spl-reengineering/wiki/Planning)
+* [Detection](https://github.com/HestiaProject/abstract-spl-reengineering/wiki/Detection)
+  * [Feature Search](https://github.com/HestiaProject/abstract-spl-reengineering/wiki/Feature-Search)
+* ### [Documentation Analysis](https://github.com/HestiaProject/abstract-spl-reengineering/wiki/Documentation-Analysis)
