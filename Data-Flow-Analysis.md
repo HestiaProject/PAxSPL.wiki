@@ -16,6 +16,9 @@ Calculates for each program point the variables that may be potentially read aft
 
 # Examples:
 
+* [(Bayer et al. 2014)](https://github.com/HestiaProject/Generic-SPL-Re-engineering-Process/wiki/Bibliography#bayer-j-forster-t-ganesan-d-girard-j-f-john-i-knodel-j-kolb-r--muthig-d-definition-of-reference-architectures-based-on-existing-systems-in-iese-report-2004)
+
+
 # Related Techniques 
 
 # Recommended Situations: 
