@@ -66,3 +66,5 @@
     * [Formal Concept Analysis](https://github.com/HestiaProject/abstract-spl-reengineering/wiki/Formal-Concept-Analysis)
     * [Latent Semantic Indexing](https://github.com/HestiaProject/abstract-spl-reengineering/wiki/Latent-Semantic-Indexing)
     * [Vector Space Model](https://github.com/HestiaProject/abstract-spl-reengineering/wiki/Vector-Space-Model)
+
+* [Bibliography](https://github.com/HestiaProject/Generic-SPL-Re-engineering-Process/wiki/Bibliography)
