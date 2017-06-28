@@ -20,7 +20,7 @@ Luciano Marchezan, Elder de Macedo Rodrigues, Marcelo Laser, Maicon Bernardino d
  
 **Feature Tester:** must know domain glossary, domain constraints, and requirements information.
  
-**Feature Retriever:** must have knowledge about feature extraction strategies and techniques.
+**Feature Retriever:** must have knowledge about feature retrieval strategies and techniques.
  
 # I/O Artifacts
 
