@@ -2,7 +2,7 @@ The diagrams were created using BPMN.
 
 # Process Overview
 
-![Process Overview](https://raw.githubusercontent.com/HestiaProject/abstract-spl-reengineering/master/process/Process/1%20-%20Process.png)
+![Process Overview](https://raw.githubusercontent.com/HestiaProject/Generic-SPL-Re-engineering-Process/master/process/Process/Process.png)
 
 ## Planning
 
