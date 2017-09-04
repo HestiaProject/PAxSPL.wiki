@@ -1,5 +1,5 @@
 # Introduction
-The process structure was created with the goal of generating an abstract process that can be instantiated when it is performed according to team experiences, techniques chosen or even available product artifacts. 
+The process structure was created with the goal of generating an generic process that can be instantiated when it is performed according to team experiences, techniques chosen or even available product artifacts. 
 
 # Structure
 
