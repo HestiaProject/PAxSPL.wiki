@@ -1,8 +1,8 @@
-![Process Overview](https://raw.githubusercontent.com/HestiaProject/abstract-spl-reengineering/master/process/Process/1%20-%20Process.png)
+![Process Overview](https://raw.githubusercontent.com/HestiaProject/Generic-SPL-Re-engineering-Process/master/process/Process/ProcessUpdate.png)
 
 # Description
 
-This is a software product line re-engineering process. The main goal of this process is to extract features from a set/family of individual products. 
+This is a software product line re-engineering process. The main goal of this process is to assemble and execute a feature retrieval process taking a set/family of individual products as input. 
 
  
 # Authors
@@ -71,9 +71,8 @@ For each activity/sub-process the inputs are classified as: mandatory (required)
     * [Vector Space Model](https://github.com/HestiaProject/abstract-spl-reengineering/wiki/Vector-Space-Model)
 * Expert Driven
 
-# Sub-Processes
+# Milestones
 
-* [Planning](https://github.com/HestiaProject/abstract-spl-reengineering/wiki/Planning)
-* [Detection](https://github.com/HestiaProject/abstract-spl-reengineering/wiki/Detection)
-  * [Feature Search](https://github.com/HestiaProject/abstract-spl-reengineering/wiki/Feature-Search)
-* [Documentation Analysis](https://github.com/HestiaProject/abstract-spl-reengineering/wiki/Documentation-Analysis)
+* [Prepare](https://github.com/HestiaProject/abstract-spl-reengineering/wiki/Planning)
+* [Assemble](https://github.com/HestiaProject/abstract-spl-reengineering/wiki/Detection)
+* [Execute](https://github.com/HestiaProject/abstract-spl-reengineering/wiki/Documentation-Analysis)
