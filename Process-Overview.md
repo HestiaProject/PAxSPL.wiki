@@ -10,6 +10,8 @@ Luciano Marchezan, Elder de Macedo Rodrigues, Marcelo Laser, Maicon Bernardino d
 
 # Actors/Roles
 
+These are only recommended roles, other roles may be added if the team decides to.
+
 **Domain Engineer:** possesses valid knowledge related to an area of human endeavour, an autonomous computer activity, or other specialized discipline.
  
 **Architect:** has valid knowledge related to software architecture, design and architectural patterns 
@@ -24,7 +26,7 @@ Luciano Marchezan, Elder de Macedo Rodrigues, Marcelo Laser, Maicon Bernardino d
  
 # I/O Artifacts
 
-For each activity/sub-process the inputs are classified as: mandatory (required), optional (can be used or not) or alternative (at least one must be used). Outputs are always mandatory
+For each activity/sub-process the inputs are classified as: mandatory (required), optional (can be used or not) or alternative (at least one must be used). Outputs are always mandatory. Another artifacts may be added as needed, but they have to be categorized as well.
 
 * ## [Input Artifacts](https://github.com/HestiaProject/Generic-SPL-Re-engineering-Process/wiki/Artifacts-Description#input-artifacts):
 
