@@ -74,6 +74,17 @@ For each activity/sub-process the inputs are classified as: mandatory (required)
     * [Heuristics](https://github.com/HestiaProject/abstract-spl-reengineering/wiki/Heuristics)
     * [Rule-Based](https://github.com/HestiaProject/abstract-spl-reengineering/wiki/Rule-Based)
 
+# Generic Process
+![Generic Process](https://raw.githubusercontent.com/HestiaProject/Generic-SPL-Re-engineering-Process/master/process/Process/genericProcess.png)
+
+The generic process is used as base to assemble techniques and create the assembled process. Each technique contains a priority order that indicates in which activity of the generic process they most fit in.
+
+* Extract: Features are identified and extracted from the product artifacts.
+* Categorize: Features are categorized as mandatory, alternative or optional.
+* Group: Features are grouped according to their similarity and dependencies.
+* Create Feature Model: The feature model of the SPL is created.
+
+
 # Phases
 
 * [Prepare](https://github.com/HestiaProject/abstract-spl-reengineering/wiki/Prepare)
