@@ -8,13 +8,6 @@ According to [(Assunção et al. 2017)](https://github.com/HestiaProject/Generic
 
 We briefly describe each strategy and highlight recommended scenarios for them:
 
-## Expert Driven 
-This strategy is based on knowledge and experiences of specialists, such as domain engineers, software engineers, stakeholders, etc.
-
-### Recommended Situations 
-To apply the expert driven strategy is highly recommended to have a team with skills and knowledge involving the re-engineering process of SPL. We also recommend to use Expert Driven as a support strategy along Static Analysis and Information Retrieval. 
-
-
 ## Static Analysis
 Static analysis is done by analyzing a program without its execution. Information analyze may include structural, static artifacts and so on.
 
@@ -27,14 +20,19 @@ This strategy collect and analyze information in artifacts considering text stru
 ### Recommended Situations 
 Information retrieval techniques are generally used in [requirements](https://github.com/HestiaProject/Generic-SPL-Re-engineering-Process/wiki/Artifacts-Description#requirements) artifacts. However, they can also be used in [source code](https://github.com/HestiaProject/Generic-SPL-Re-engineering-Process/wiki/Artifacts-Description#source-code), but to do that the both the code and the requirements must have meaningful names. We also recommend to use information retrieval techniques along at least one [static analysis](https://github.com/HestiaProject/Generic-SPL-Re-engineering-Process/wiki/Guidelines#static-analysis-techniques) technique such as [clustering](https://github.com/HestiaProject/Generic-SPL-Re-engineering-Process/wiki/Clustering).
 
+## Support Techniques
+These techniques are used along side information retrieval or static analysis techniques. Their goal is to improve the results of some techniques.
+
+### Recommended Situations 
+Support techniques may never be performed alone. Their use is recommended according to the other techniques selected, such as [Formal Concept Analysis](https://github.com/HestiaProject/abstract-spl-reengineering/wiki/Formal-Concept-Analysis).
+
+
 # Feature Retrieval Techniques 
 ## Static Analysis Techniques
 
 * [Clustering](https://github.com/HestiaProject/abstract-spl-reengineering/wiki/Clustering)
-* [Heuristics](https://github.com/HestiaProject/abstract-spl-reengineering/wiki/Heuristics)
 * [Overlaps](https://github.com/HestiaProject/abstract-spl-reengineering/wiki/Overlaps)
 * [Dependency Analysis](https://github.com/HestiaProject/abstract-spl-reengineering/wiki/Dependency-Analysis)
-* [Rule-Based](https://github.com/HestiaProject/abstract-spl-reengineering/wiki/Rule-Based)
 * [Data Flow Analysis](https://github.com/HestiaProject/abstract-spl-reengineering/wiki/Data-Flow-Analysis)
 
 ## Information Retrieval Techniques
@@ -43,3 +41,7 @@ Information retrieval techniques are generally used in [requirements](https://gi
 * [Latent Semantic Indexing](https://github.com/HestiaProject/abstract-spl-reengineering/wiki/Latent-Semantic-Indexing)
 * [Vector Space Model](https://github.com/HestiaProject/abstract-spl-reengineering/wiki/Vector-Space-Model)
 
+## Support Techniques
+* [Expert Driven](https://github.com/HestiaProject/abstract-spl-reengineering/wiki/Expert-Driven)
+* [Heuristics](https://github.com/HestiaProject/abstract-spl-reengineering/wiki/Heuristics)
+* [Rule-Based](https://github.com/HestiaProject/abstract-spl-reengineering/wiki/Rule-Based)
