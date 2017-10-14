@@ -37,10 +37,3 @@ All
 
 ## Outputs
 * Assembled Process
-
-
-# Phases
-
-* [Planning](https://github.com/HestiaProject/abstract-spl-reengineering/wiki/Planning)
-* ### [Assemble](https://github.com/HestiaProject/abstract-spl-reengineering/wiki/Assemble)
-* [Execute](https://github.com/HestiaProject/abstract-spl-reengineering/wiki/Execute)
