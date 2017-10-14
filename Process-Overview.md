@@ -84,9 +84,3 @@ The generic process is used as base to assemble techniques and create the assemb
 * **Group**: Features are grouped according to their similarity and dependencies.
 * **Create **Feature Model: The feature model of the SPL is created.
 
-
-# Phases
-
-* [Prepare](https://github.com/HestiaProject/abstract-spl-reengineering/wiki/Prepare)
-* [Assemble](https://github.com/HestiaProject/abstract-spl-reengineering/wiki/Assemble)
-* [Execute](https://github.com/HestiaProject/abstract-spl-reengineering/wiki/Execute)
