@@ -1,4 +1,4 @@
-![Documentation Analysis Sub-process](https://raw.githubusercontent.com/HestiaProject/abstract-spl-reengineering/master/process/Process/3%20-%20Documentation%20Analysis.png)
+![Perform Documentation Analysis Sub-process](https://raw.githubusercontent.com/HestiaProject/abstract-spl-reengineering/master/process/Process/3%20-%20Documentation%20Analysis.png)
 
 
 During this sub-process the re-engineering documentation is collected and compiled. All the activities of this subprocess are optional and they can be performed at the same time of any activity from Detection.
