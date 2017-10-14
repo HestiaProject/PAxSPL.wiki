@@ -74,7 +74,7 @@ For each activity/sub-process the inputs are classified as: mandatory (required)
     * [Heuristics](https://github.com/HestiaProject/abstract-spl-reengineering/wiki/Heuristics)
     * [Rule-Based](https://github.com/HestiaProject/abstract-spl-reengineering/wiki/Rule-Based)
 
-# Milestones
+# Phases
 
 * [Prepare](https://github.com/HestiaProject/abstract-spl-reengineering/wiki/Prepare)
 * [Assemble](https://github.com/HestiaProject/abstract-spl-reengineering/wiki/Assemble)
