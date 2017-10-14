@@ -4,7 +4,7 @@ We design our process to allow adaptation according to different scenarios and r
 
 # Artifacts
 
-Artifacts are derailed in [here](https://github.com/HestiaProject/Generic-SPL-Re-engineering-Process/wiki/Artifacts-Description)
+Artifacts are detailed in [here](https://github.com/HestiaProject/Generic-SPL-Re-engineering-Process/wiki/Artifacts-Description)
 
 # [Guidelines](https://github.com/HestiaProject/Generic-SPL-Re-engineering-Process/wiki/Guidelines)
 
