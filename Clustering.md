@@ -33,7 +33,10 @@ Group > Extraction > Categorize
 * [(Alves et al. 2008)](https://github.com/HestiaProject/Generic-SPL-Re-engineering-Process/wiki/Bibliography#alves-v-schwanninger-c-barbosa-l-rashid-a-sawyer-p-rayson-p-pohl-c--rummler-a-an-exploratory-study-of-information-retrieval-techniques-in-domain-analysis-in---software-product-line-conference-2008-splc08-12th-international-2008-s-67--76)
 
 # **Tools**: 
-Cluster 3.0; Pycluster; C Clustering Library; Access [here](http://bonsai.hgc.jp/~mdehoon/software/cluster/software.htm). 
+* Cluster 3.0; 
+* Pycluster; 
+* C Clustering Library; 
+More information [here](http://bonsai.hgc.jp/~mdehoon/software/cluster/software.htm)
 
 # **Related Techniques**:
 * [Formal Concept Analysis](https://github.com/HestiaProject/abstract-spl-reengineering/wiki/Formal-Concept-Analysis)
