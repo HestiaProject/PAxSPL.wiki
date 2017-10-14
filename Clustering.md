@@ -9,6 +9,9 @@ A "bottom up" approach where each observation starts in its own cluster, and pai
 ## Divisive Hierarchical Clustering (DHC): 
 A "top down" approach where all observations start in one cluster, and splits are performed recursively as one moves down the hierarchy.
 
+# **Priority Order**: 
+Group > Extraction > Categorize
+
 # **Inputs**: 
 * [Source Code](https://github.com/HestiaProject/Generic-SPL-Re-engineering-Process/wiki/Artifacts-Description#source-code)
 
@@ -29,7 +32,8 @@ A "top down" approach where all observations start in one cluster, and splits ar
 * [(Eyal-Salman et al. 2014)](https://github.com/HestiaProject/Generic-SPL-Re-engineering-Process/wiki/Bibliography#eyal-salman-h-seriai-a-d--dony-c-feature-location-in-a-collection-of-product-variants-combining-information-retrieval-and-hierarchical-clustering-in---seke-software-engineering-and-knowledge-engineering-2014-s-426--430)
 * [(Alves et al. 2008)](https://github.com/HestiaProject/Generic-SPL-Re-engineering-Process/wiki/Bibliography#alves-v-schwanninger-c-barbosa-l-rashid-a-sawyer-p-rayson-p-pohl-c--rummler-a-an-exploratory-study-of-information-retrieval-techniques-in-domain-analysis-in---software-product-line-conference-2008-splc08-12th-international-2008-s-67--76)
 
-
+# **Tools**: 
+Cluster 3.0; Pycluster; C Clustering Library; Access [here](http://bonsai.hgc.jp/~mdehoon/software/cluster/software.htm). 
 
 # **Related Techniques**:
 * [Formal Concept Analysis](https://github.com/HestiaProject/abstract-spl-reengineering/wiki/Formal-Concept-Analysis)
