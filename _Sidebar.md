@@ -19,46 +19,31 @@
     * [Collect Team Information](https://github.com/HestiaProject/abstract-spl-reengineering/wiki/Prepare#collect-team-information)
     * [Define Roles and Tasks](https://github.com/HestiaProject/abstract-spl-reengineering/wiki/Prepare#define-roles-and-tasks)
     * [Perform Documentation Analysis](https://github.com/HestiaProject/Generic-SPL-Re-engineering-Process/wiki/Prepare#perform-documentation-analysis)
+       * [Collect Domain Information](https://github.com/HestiaProject/abstract-spl-reengineering/wiki/Documentation-Analysis#collect-domain-information) 
+       * [Create Vocabulary](https://github.com/HestiaProject/abstract-spl-reengineering/wiki/Documentation-Analysis#create-vocabulary)
+       * [Register Domain Constraints](https://github.com/HestiaProject/abstract-spl-reengineering/wiki/Documentation-Analysis#register-domain-constraints)
+       * [Collect Requirements Information](https://github.com/HestiaProject/abstract-spl-reengineering/wiki/Documentation-Analysis#collect-requirements-information)
+       * [Register Architectural Information](https://github.com/HestiaProject/abstract-spl-reengineering/wiki/Documentation-Analysis#register-architectural-information)
+       * [Collect Artifact Information](https://github.com/HestiaProject/abstract-spl-reengineering/wiki/Documentation-Analysis#collect-artifact-information)
+       * [Register Development Information](https://github.com/HestiaProject/abstract-spl-reengineering/wiki/Documentation-Analysis#register-development-information)
+       * [Register Technological Information](https://github.com/HestiaProject/abstract-spl-reengineering/wiki/Documentation-Analysis#register-technological-information)
 
   * [Assemble](https://github.com/HestiaProject/abstract-spl-reengineering/wiki/Assemble)
-    * [Feature Search](https://github.com/HestiaProject/abstract-spl-reengineering/wiki/Detection#feature-search)
-    * [Categorize Features](https://github.com/HestiaProject/abstract-spl-reengineering/wiki/Detection#categorize-features)
-    * [Group Features](https://github.com/HestiaProject/abstract-spl-reengineering/wiki/Detection#group-features)
-    * [Check Feature Artifacts](https://github.com/HestiaProject/abstract-spl-reengineering/wiki/Detection#check-feature-artifacts)
-    * [Edit Features](https://github.com/HestiaProject/abstract-spl-reengineering/wiki/Detection#edit-features)
-    * [Create Features](https://github.com/HestiaProject/abstract-spl-reengineering/wiki/Detection#create-features)
+    * [Select Strategies and Techniques](https://github.com/HestiaProject/Generic-SPL-Re-engineering-Process/wiki/Assemble#select-strategies-and-techniques)
+    * [Assign Tasks](https://github.com/HestiaProject/Generic-SPL-Re-engineering-Process/wiki/Assemble#assign-tasks)
+    * [Assemble Techniques](https://github.com/HestiaProject/Generic-SPL-Re-engineering-Process/wiki/Assemble#assemble-techniques)
 
-  * [Feature Search](https://github.com/HestiaProject/abstract-spl-reengineering/wiki/Feature-Search)
-    * [Apply Static Analysis Techniques](https://github.com/HestiaProject/abstract-spl-reengineering/wiki/Feature-Search#apply-static-analysis-techniques-apply-feature-retrieval-techniques-group)
-    * [Use Expert Driven Strategy](https://github.com/HestiaProject/abstract-spl-reengineering/wiki/Feature-Search#use-expert-driven-strategy-apply-feature-retrieval-techniques-group)
-    * [Apply Information Retrieval Techniques](https://github.com/HestiaProject/abstract-spl-reengineering/wiki/Feature-Search#apply-information-retrieval-techniques-apply-feature-retrieval-techniques-group)
-
-  * [Documentation Analysis](https://github.com/HestiaProject/abstract-spl-reengineering/wiki/Documentation-Analysis)
-    * [Collect Domain Information](https://github.com/HestiaProject/abstract-spl-reengineering/wiki/Documentation-Analysis#collect-domain-information) 
-    * [Create Vocabulary](https://github.com/HestiaProject/abstract-spl-reengineering/wiki/Documentation-Analysis#create-vocabulary)
-    * [Register Domain Constraints](https://github.com/HestiaProject/abstract-spl-reengineering/wiki/Documentation-Analysis#register-domain-constraints)
-    * [Collect Requirements Information](https://github.com/HestiaProject/abstract-spl-reengineering/wiki/Documentation-Analysis#collect-requirements-information)
-    * [Register Architectural Information](https://github.com/HestiaProject/abstract-spl-reengineering/wiki/Documentation-Analysis#register-architectural-information)
-    * [Collect Artifact Information](https://github.com/HestiaProject/abstract-spl-reengineering/wiki/Documentation-Analysis#collect-artifact-information)
-    * [Register Development Information](https://github.com/HestiaProject/abstract-spl-reengineering/wiki/Documentation-Analysis#register-development-information)
-    * [Register Technological Information](https://github.com/HestiaProject/abstract-spl-reengineering/wiki/Documentation-Analysis#register-technological-information)
-
-* [Diagrams](https://github.com/HestiaProject/abstract-spl-reengineering/wiki/Diagrams)
-
-  * [Process Overview](https://github.com/HestiaProject/abstract-spl-reengineering/wiki/Diagrams#process-overview)
-  * [Planning](https://github.com/HestiaProject/abstract-spl-reengineering/wiki/Diagrams#planning)
-  * [Detection](https://github.com/HestiaProject/abstract-spl-reengineering/wiki/Diagrams#detection)
-    * [Feature Search](https://github.com/HestiaProject/abstract-spl-reengineering/wiki/Diagrams#feature-search)
-  * [Documentation Analysis](https://github.com/HestiaProject/abstract-spl-reengineering/wiki/Diagrams#documentation-analysis)
+  * [Execute](https://github.com/HestiaProject/abstract-spl-reengineering/wiki/Execute)
+    * [Execute Assembled Process](https://github.com/HestiaProject/Generic-SPL-Re-engineering-Process/wiki/Execute#execute-assembled-process) 
+    * [Document Feature Artifacts](https://github.com/HestiaProject/Generic-SPL-Re-engineering-Process/wiki/Execute#document-feature-artifacts)
+    * [Document Process Experience](https://github.com/HestiaProject/Generic-SPL-Re-engineering-Process/wiki/Execute#document-process-experience)
 
 * [Guidelines](https://github.com/HestiaProject/abstract-spl-reengineering/wiki/Guidelines)
 
   * Static Analysis Techniques 
 
     * [Clustering](https://github.com/HestiaProject/abstract-spl-reengineering/wiki/Clustering)
-    * [Heuristics](https://github.com/HestiaProject/abstract-spl-reengineering/wiki/Heuristics)
     * [Dependency Analysis](https://github.com/HestiaProject/abstract-spl-reengineering/wiki/Dependency-Analysis)
-    * [Rule-Based](https://github.com/HestiaProject/abstract-spl-reengineering/wiki/Rule-Based)
     * [Data Flow Analysis](https://github.com/HestiaProject/abstract-spl-reengineering/wiki/Data-Flow-Analysis)
 
   * Information Retrieval Techniques
@@ -66,5 +51,12 @@
     * [Formal Concept Analysis](https://github.com/HestiaProject/abstract-spl-reengineering/wiki/Formal-Concept-Analysis)
     * [Latent Semantic Indexing](https://github.com/HestiaProject/abstract-spl-reengineering/wiki/Latent-Semantic-Indexing)
     * [Vector Space Model](https://github.com/HestiaProject/abstract-spl-reengineering/wiki/Vector-Space-Model)
+
+  * Support Techniques
+
+    * [Expert Driven](https://github.com/HestiaProject/abstract-spl-reengineering/wiki/Expert-Driven)
+    * [Heuristics](https://github.com/HestiaProject/abstract-spl-reengineering/wiki/Heuristics)
+    * [Rule-Based](https://github.com/HestiaProject/abstract-spl-reengineering/wiki/Rule-Based)
+    
 
 * [Bibliography](https://github.com/HestiaProject/Generic-SPL-Re-engineering-Process/wiki/Bibliography)
