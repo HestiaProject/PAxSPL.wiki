@@ -1,7 +1,6 @@
 ![Perform Documentation Analysis Sub-process](https://raw.githubusercontent.com/HestiaProject/abstract-spl-reengineering/master/process/Process/3%20-%20Documentation%20Analysis.png)
 
-
-During this sub-process the re-engineering documentation is collected and compiled. All the activities of this subprocess are optional and they can be performed at the same time of any activity from Detection.
+During this sub-process the re-engineering documentation is collected and compiled. All the activities of this sub-process are optional and they can be performed at the same time. The final output of this process is the Documentation Set.
 
 # Collect Domain Information
 
@@ -160,7 +159,6 @@ This is an optional activity and will or will not be performed based on the need
 
 # Sub-Processes
 
-* [Planning](https://github.com/HestiaProject/abstract-spl-reengineering/wiki/Planning)
-* [Detection](https://github.com/HestiaProject/abstract-spl-reengineering/wiki/Detection)
-  * [Feature Search](https://github.com/HestiaProject/abstract-spl-reengineering/wiki/Feature-Search)
-* ### [Documentation Analysis](https://github.com/HestiaProject/abstract-spl-reengineering/wiki/Documentation-Analysis)
+* ### [Prepare](https://github.com/HestiaProject/abstract-spl-reengineering/wiki/Prepare)
+* [Assemble](https://github.com/HestiaProject/abstract-spl-reengineering/wiki/Assemble)
+* [Execute](https://github.com/HestiaProject/abstract-spl-reengineering/wiki/Execute)
