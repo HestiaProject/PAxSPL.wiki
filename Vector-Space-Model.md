@@ -4,6 +4,9 @@ An algebraic model for representing text documents in a way where the objects re
 # **Variations:**
 N/A
  
+# **Variations:**
+
+Extraction > Categorize > Group
 
 # **Inputs:** 
 * [Source Code](https://github.com/HestiaProject/Generic-SPL-Re-engineering-Process/wiki/Artifacts-Description#source-code)
