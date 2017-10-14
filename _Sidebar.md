@@ -11,7 +11,7 @@
   * [Authors](https://github.com/HestiaProject/abstract-spl-reengineering/wiki/Process-Overview#authors)
   * [Actors/Roles](https://github.com/HestiaProject/abstract-spl-reengineering/wiki/Process-Overview#actorsroles)
   * [I/O Artifacts](https://github.com/HestiaProject/abstract-spl-reengineering/wiki/Process-Overview#io-artifacts)
-  * [Utilized Resources](https://github.com/HestiaProject/abstract-spl-reengineering/wiki/Process-Overview#utilized-resources)
+  * [Generic Process](https://github.com/HestiaProject/Generic-SPL-Re-engineering-Process/wiki/Process-Overview#generic-process)
 
 * [Phases](https://github.com/HestiaProject/abstract-spl-reengineering/wiki/Process-Overview#phases)
 
