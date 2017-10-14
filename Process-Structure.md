@@ -4,6 +4,8 @@ We design our process to allow adaptation according to different scenarios and r
 
 # Artifacts
 
+They can be of two types: input or output. Input artifacts can be categorized as mandatory, optional or alternative. Mandatory are artifacts that must be used in an activity, optional are those that do not have to be used, and an alternative group is one in which at least one artifact must be used. 
+
 Artifacts are detailed in [here](https://github.com/HestiaProject/Generic-SPL-Re-engineering-Process/wiki/Artifacts-Description)
 
 # [Guidelines](https://github.com/HestiaProject/Generic-SPL-Re-engineering-Process/wiki/Guidelines)
