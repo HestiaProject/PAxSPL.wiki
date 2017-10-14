@@ -79,10 +79,10 @@ For each activity/sub-process the inputs are classified as: mandatory (required)
 
 The generic process is used as base to assemble techniques and create the assembled process. Each technique contains a priority order that indicates in which activity of the generic process they most fit in.
 
-* Extract: Features are identified and extracted from the product artifacts.
-* Categorize: Features are categorized as mandatory, alternative or optional.
-* Group: Features are grouped according to their similarity and dependencies.
-* Create Feature Model: The feature model of the SPL is created.
+* **Extract**: Features are identified and extracted from the product artifacts.
+* **Categorize**: Features are categorized as mandatory, alternative or optional.
+* **Group**: Features are grouped according to their similarity and dependencies.
+* **Create **Feature Model: The feature model of the SPL is created.
 
 
 # Phases
