@@ -8,4 +8,4 @@ Artifacts are detailed in [here](https://github.com/HestiaProject/Generic-SPL-Re
 
 # [Guidelines](https://github.com/HestiaProject/Generic-SPL-Re-engineering-Process/wiki/Guidelines)
 
-[Guidelines](https://github.com/HestiaProject/Generic-SPL-Re-engineering-Process/wiki/Guidelines) describe each technique which we recommended to apply during the [Feature Search](https://github.com/HestiaProject/abstract-spl-reengineering/wiki/Feature-Search) sub-process.
+[Guidelines](https://github.com/HestiaProject/Generic-SPL-Re-engineering-Process/wiki/Guidelines) describe each technique which we recommend to be assembled during Assemble phase.
