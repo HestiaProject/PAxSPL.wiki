@@ -41,6 +41,13 @@ All
 
 Domain information is collected, requirements information of the products is gathered, and information about architecture, technologies and artifacts is registered. This sub-process is detailed [here](https://github.com/HestiaProject/Generic-SPL-Re-engineering-Process/wiki/Perform-Documentation-Analysis).
 
+## Actor
+All
+
+## Outputs
+
+*  [Documentation Set](https://github.com/HestiaProject/Generic-SPL-Re-engineering-Process/wiki/Documentation-Set) 
+
 # Phases
 
 * ### [Prepare](https://github.com/HestiaProject/abstract-spl-reengineering/wiki/Prepare)
