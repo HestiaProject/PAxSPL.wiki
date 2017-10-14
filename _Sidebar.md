@@ -1,9 +1,8 @@
 * [Process Structure](https://github.com/HestiaProject/abstract-spl-reengineering/wiki/Process-Structure)
 
   * [Introduction](https://github.com/HestiaProject/abstract-spl-reengineering/wiki/Process-Structure#introduction)
-  * [Structure](https://github.com/HestiaProject/abstract-spl-reengineering/wiki/Process-Structure#structure)
-  * [Roles](https://github.com/HestiaProject/abstract-spl-reengineering/wiki/Process-Structure#roles)
   * [Artifacts](https://github.com/HestiaProject/abstract-spl-reengineering/wiki/Process-Structure#artifacts)
+  * [Guidelines](https://github.com/HestiaProject/abstract-spl-reengineering/wiki/Process-Structure#guidelines)
 
 * [Process Overview](https://github.com/HestiaProject/abstract-spl-reengineering/wiki/Process-Overview)
 
