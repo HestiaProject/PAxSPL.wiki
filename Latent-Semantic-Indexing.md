@@ -12,6 +12,10 @@ Different name for the same technique;
 Documents are mapped to memory addresses by means of a neural network in such a way that semantically 
 similar documents are located at nearby addresses.
 
+# **Priority Order:**
+
+Extraction > Categorize > Group
+
 # **Inputs:** 
 * [Source Code](https://github.com/HestiaProject/Generic-SPL-Re-engineering-Process/wiki/Artifacts-Description#source-code)
 * [Requirements](https://github.com/HestiaProject/Generic-SPL-Re-engineering-Process/wiki/Artifacts-Description#requirements)
@@ -32,6 +36,10 @@ similar documents are located at nearby addresses.
 * [(Maazoun et al. 2014b)](https://github.com/HestiaProject/Generic-SPL-Re-engineering-Process/wiki/Bibliography#ma%C3%82zoun-j-bouassida-n--ben-abdallah-h-feature-model-recovery-from-product-variants-based-on-a-cloning-technique-in---seke-2014-s-431--436)
 * [(Alves et al. 2008)](https://github.com/HestiaProject/Generic-SPL-Re-engineering-Process/wiki/Bibliography#alves-v-schwanninger-c-barbosa-l-rashid-a-sawyer-p-rayson-p-pohl-c--rummler-a-an-exploratory-study-of-information-retrieval-techniques-in-domain-analysis-in---software-product-line-conference-2008-splc08-12th-international-2008-s-67--76)
 
+# **Tools:** 
+* [Ultimate Keyword Hunter](http://ultimatekeywordhunter.com/)
+* [Infomap NLP Software](http://infomap-nlp.sourceforge.net/)
+* [LSA of Colorado University](http://lsa.colorado.edu/)
 
 # **Related Techniques:** 
 * [Clustering](https://github.com/HestiaProject/abstract-spl-reengineering/wiki/Clustering)
