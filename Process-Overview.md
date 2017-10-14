@@ -82,5 +82,5 @@ The generic process is used as base to assemble techniques and create the assemb
 * **Extract**: Features are identified and extracted from the product artifacts.
 * **Categorize**: Features are categorized as mandatory, alternative or optional.
 * **Group**: Features are grouped according to their similarity and dependencies.
-* **Create **Feature Model: The feature model of the SPL is created.
+* **Create Feature Model**: The feature model of the SPL is created.
 
