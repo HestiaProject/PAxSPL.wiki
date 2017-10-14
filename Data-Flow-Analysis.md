@@ -8,6 +8,10 @@ Calculates for each program point the set of definitions that may potentially re
 ## Backward Analysis: 
 Calculates for each program point the variables that may be potentially read afterwards before their next write update. 
 
+# Priority Order
+
+Extraction > Categorize > Group
+
 # Inputs:
 * [Source Code](https://github.com/HestiaProject/Generic-SPL-Re-engineering-Process/wiki/Artifacts-Description#source-code)
 
@@ -18,6 +22,7 @@ Calculates for each program point the variables that may be potentially read aft
 
 * [(Bayer et al. 2014)](https://github.com/HestiaProject/Generic-SPL-Re-engineering-Process/wiki/Bibliography#bayer-j-forster-t-ganesan-d-girard-j-f-john-i-knodel-j-kolb-r--muthig-d-definition-of-reference-architectures-based-on-existing-systems-in-iese-report-2004)
 
+# Tools
 
 # Related Techniques 
 
