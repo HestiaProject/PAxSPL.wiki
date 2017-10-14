@@ -1,6 +1,4 @@
-![Planning Sub-Process](https://raw.githubusercontent.com/HestiaProject/abstract-spl-reengineering/master/process/Process/2%20-%20Planning.png)
-
-During this sub-process team information is gathered. This information will be used during Documentation Analysis to make choices about artifacts collection. 
+In the first phase of our process, information is collected in order to prepare the process assembly.
   
 # Collect Team Information
 
@@ -19,7 +17,7 @@ Any
 * [Team Information Reports](https://github.com/HestiaProject/Generic-SPL-Re-engineering-Process/wiki/Artifacts-Description#team-information-report)
 
 
-# Define Roles and Tasks
+# Assign Roles and Tasks
 
 Roles and Tasks are defined based on the information collected on the previous activity. The possible roles are: Domain Engineer, Architect, Analyst, Developer, Feature Tester and Feature Retriever; All those roles must be assigned to at least one team members and a team member can have more than one role. However, a person cannot be Feature Retriever and Feature Tester. Also, a role can be performed by more than one person.  
 
@@ -39,9 +37,12 @@ All
 
 *  [Team Information Reports](https://github.com/HestiaProject/Generic-SPL-Re-engineering-Process/wiki/Artifacts-Description#team-information-report) Updated
 
-# Sub-Processes
+# Perform Documentation Analysis
 
-* ### [Planning](https://github.com/HestiaProject/abstract-spl-reengineering/wiki/Planning)
-* [Detection](https://github.com/HestiaProject/abstract-spl-reengineering/wiki/Detection)
-  * [Feature Search](https://github.com/HestiaProject/abstract-spl-reengineering/wiki/Feature-Search)
-* [Documentation Analysis](https://github.com/HestiaProject/abstract-spl-reengineering/wiki/Documentation-Analysis)
+Domain information is collected, requirements information of the products is gathered, and information about architecture, technologies and artifacts is registered. This sub-process is detailed [here](https://github.com/HestiaProject/Generic-SPL-Re-engineering-Process/wiki/Perform-Documentation-Analysis).
+
+# Phases
+
+* ### [Prepare](https://github.com/HestiaProject/abstract-spl-reengineering/wiki/Prepare)
+* [Assemble](https://github.com/HestiaProject/abstract-spl-reengineering/wiki/Assemble)
+* [Execute](https://github.com/HestiaProject/abstract-spl-reengineering/wiki/Execute)
