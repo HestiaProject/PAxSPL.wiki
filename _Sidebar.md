@@ -15,11 +15,12 @@
 
 * [Expanded Sub-Process](https://github.com/HestiaProject/abstract-spl-reengineering/wiki/Process-Overview#sub-processes)
 
-  * [Planning](https://github.com/HestiaProject/abstract-spl-reengineering/wiki/Planning)
-    * [Collect Team Information](https://github.com/HestiaProject/abstract-spl-reengineering/wiki/Planning#collect-team-information)
-    * [Define Roles and Tasks](https://github.com/HestiaProject/abstract-spl-reengineering/wiki/Planning#define-roles-and-tasks)
+  * [Prepare](https://github.com/HestiaProject/abstract-spl-reengineering/wiki/Prepare)
+    * [Collect Team Information](https://github.com/HestiaProject/abstract-spl-reengineering/wiki/Prepare#collect-team-information)
+    * [Define Roles and Tasks](https://github.com/HestiaProject/abstract-spl-reengineering/wiki/Prepare#define-roles-and-tasks)
+    * [Perform Documentation Analysis](https://github.com/HestiaProject/abstract-spl-reengineering/wiki/Prepare#perform-documentation-anaysis)
 
-  * [Detection](https://github.com/HestiaProject/abstract-spl-reengineering/wiki/Detection)
+  * [Assemble](https://github.com/HestiaProject/abstract-spl-reengineering/wiki/Assemble)
     * [Feature Search](https://github.com/HestiaProject/abstract-spl-reengineering/wiki/Detection#feature-search)
     * [Categorize Features](https://github.com/HestiaProject/abstract-spl-reengineering/wiki/Detection#categorize-features)
     * [Group Features](https://github.com/HestiaProject/abstract-spl-reengineering/wiki/Detection#group-features)
