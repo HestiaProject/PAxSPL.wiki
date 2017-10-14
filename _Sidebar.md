@@ -13,12 +13,12 @@
   * [I/O Artifacts](https://github.com/HestiaProject/abstract-spl-reengineering/wiki/Process-Overview#io-artifacts)
   * [Utilized Resources](https://github.com/HestiaProject/abstract-spl-reengineering/wiki/Process-Overview#utilized-resources)
 
-* [Expanded Sub-Process](https://github.com/HestiaProject/abstract-spl-reengineering/wiki/Process-Overview#sub-processes)
+* [Phases](https://github.com/HestiaProject/abstract-spl-reengineering/wiki/Process-Overview#phases)
 
   * [Prepare](https://github.com/HestiaProject/abstract-spl-reengineering/wiki/Prepare)
     * [Collect Team Information](https://github.com/HestiaProject/abstract-spl-reengineering/wiki/Prepare#collect-team-information)
     * [Define Roles and Tasks](https://github.com/HestiaProject/abstract-spl-reengineering/wiki/Prepare#define-roles-and-tasks)
-    * [Perform Documentation Analysis](https://github.com/HestiaProject/abstract-spl-reengineering/wiki/Prepare#perform-documentation-anaysis)
+    * [Perform Documentation Analysis](https://github.com/HestiaProject/Generic-SPL-Re-engineering-Process/wiki/Prepare#perform-documentation-analysis)
 
   * [Assemble](https://github.com/HestiaProject/abstract-spl-reengineering/wiki/Assemble)
     * [Feature Search](https://github.com/HestiaProject/abstract-spl-reengineering/wiki/Detection#feature-search)
