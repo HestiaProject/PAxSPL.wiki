@@ -14,6 +14,10 @@ The context does not have duplicate rows or columns
 No context rows can be expressed as intersection of other rows. The lattice of such context is meet-reduced. No 
 context columns can be expressed as intersection of other columns. The lattice of such context is join-reduced
 
+# **Priority Order:** 
+
+Extraction > Categorize > Group
+
 # **Inputs:** 
 * [Source Code](https://github.com/HestiaProject/Generic-SPL-Re-engineering-Process/wiki/Artifacts-Description#source-code)
 
@@ -31,6 +35,11 @@ context columns can be expressed as intersection of other columns. The lattice o
 * [(Maazoun et al. 2014a)](https://github.com/HestiaProject/Generic-SPL-Re-engineering-Process/wiki/Bibliography#maazoun-j-bouassida-n--ben-abdallah-h-a-bottom-up-spl-design-method-in---model-driven-engineering-and-software-development-modelsward-2014-2nd-international-conference-on-2014-s-309--316)
 * [(Maazoun et al. 2014b)](https://github.com/HestiaProject/Generic-SPL-Re-engineering-Process/wiki/Bibliography#ma%C3%82zoun-j-bouassida-n--ben-abdallah-h-feature-model-recovery-from-product-variants-based-on-a-cloning-technique-in---seke-2014-s-431--436)
 * [(Mefteh et al. 2014)](https://github.com/HestiaProject/Generic-SPL-Re-engineering-Process/wiki/Bibliography#mefteh-m-bouassida-n--ben-abdallah-h-feature-model-extraction-from-documented-uml-use-case-diagrams-in-ada-user-35-2014-nr-2-s-107)
+
+#**Tools:**
+
+There are a lot of different tools and plugins for FCA that can be found in [here](http://www.upriss.org.uk/fca/fcasoftware.html)
+
 
 # **Related Techniques:** 
 * [Clustering](https://github.com/HestiaProject/abstract-spl-reengineering/wiki/Clustering)
