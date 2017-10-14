@@ -48,8 +48,4 @@ All
 
 *  [Documentation Set](https://github.com/HestiaProject/Generic-SPL-Re-engineering-Process/wiki/Documentation-Set) 
 
-# Phases
 
-* ### [Prepare](https://github.com/HestiaProject/abstract-spl-reengineering/wiki/Prepare)
-* [Assemble](https://github.com/HestiaProject/abstract-spl-reengineering/wiki/Assemble)
-* [Execute](https://github.com/HestiaProject/abstract-spl-reengineering/wiki/Execute)
