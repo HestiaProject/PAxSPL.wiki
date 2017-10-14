@@ -61,9 +61,7 @@ For each activity/sub-process the inputs are classified as: mandatory (required)
  * Static Analysis Techniques 
 
     * [Clustering](https://github.com/HestiaProject/abstract-spl-reengineering/wiki/Clustering)
-    * [Heuristics](https://github.com/HestiaProject/abstract-spl-reengineering/wiki/Heuristics)
     * [Dependency Analysis](https://github.com/HestiaProject/abstract-spl-reengineering/wiki/Dependency-Analysis)
-    * [Rule-Based](https://github.com/HestiaProject/abstract-spl-reengineering/wiki/Rule-Based)
     * [Data Flow Analysis](https://github.com/HestiaProject/abstract-spl-reengineering/wiki/Data-Flow-Analysis)
 
   * Information Retrieval Techniques
@@ -71,10 +69,13 @@ For each activity/sub-process the inputs are classified as: mandatory (required)
     * [Formal Concept Analysis](https://github.com/HestiaProject/abstract-spl-reengineering/wiki/Formal-Concept-Analysis)
     * [Latent Semantic Indexing](https://github.com/HestiaProject/abstract-spl-reengineering/wiki/Latent-Semantic-Indexing)
     * [Vector Space Model](https://github.com/HestiaProject/abstract-spl-reengineering/wiki/Vector-Space-Model)
-* Expert Driven
+  * Support Techniques
+    * [Expert Driven](https://github.com/HestiaProject/abstract-spl-reengineering/wiki/Expert-Driven)
+    * [Heuristics](https://github.com/HestiaProject/abstract-spl-reengineering/wiki/Heuristics)
+    * [Rule-Based](https://github.com/HestiaProject/abstract-spl-reengineering/wiki/Rule-Based)
 
 # Milestones
 
-* [Prepare](https://github.com/HestiaProject/abstract-spl-reengineering/wiki/Planning)
-* [Assemble](https://github.com/HestiaProject/abstract-spl-reengineering/wiki/Detection)
-* [Execute](https://github.com/HestiaProject/abstract-spl-reengineering/wiki/Documentation-Analysis)
+* [Prepare](https://github.com/HestiaProject/abstract-spl-reengineering/wiki/Prepare)
+* [Assemble](https://github.com/HestiaProject/abstract-spl-reengineering/wiki/Assemble)
+* [Execute](https://github.com/HestiaProject/abstract-spl-reengineering/wiki/Execute)
