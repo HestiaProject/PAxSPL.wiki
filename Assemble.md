@@ -1,5 +1,3 @@
-![Detection Sub-process](https://raw.githubusercontent.com/HestiaProject/abstract-spl-reengineering/master/process/Process/3%20-%20Detection.png)
-
 # Select Strategies and Techniques
 
 During this activity the information collected previously is analyzed to help the selection of strategies and techniques for feature retrieval. To help this selection, we created a feature model of Feature Retrieval Techniques and a set of Guidelines.
