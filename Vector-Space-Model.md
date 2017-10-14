@@ -4,7 +4,7 @@ An algebraic model for representing text documents in a way where the objects re
 # **Variations:**
 N/A
  
-# **Variations:**
+# **Priority Order:**
 
 Extraction > Categorize > Group
 
