@@ -84,3 +84,5 @@ The generic process is used as base to assemble techniques and create the assemb
 * **Group**: Features are grouped according to their similarity and dependencies.
 * **Create Feature Model**: The feature model of the SPL is created.
 
+After the execution of each activity, a check is made. This check goal is to verify the generated artifact with a artifact from the product looking for problems or errors. If none of those problems are found, the next activity is performed.
+
