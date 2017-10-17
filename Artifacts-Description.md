@@ -10,7 +10,6 @@ Requirements of the software products used. Requirements can be described using 
 ### Requirements List
 A list that contains the functional and non functional requirements of the system. They can be ordered by priority, cost or preference by the stakeholder.   
 
-
 ### Use Cases
 Use cases are represented in form of a diagram and a text description. Each use case represents a functionality of a system been performed by someone in a determined context.   
 
@@ -41,22 +40,22 @@ It is the product line architecture. It describes, in general, a solution for th
 ### Reference Requirements
 They are the requirements created for the reference architecture and its implementation.
 
-## Output Artifacts:
+# Output Artifacts:
 Output artifacts are the artifacts generated during the process execution. They can also be used as input.
 
-### Feature Artifacts
+## Feature Artifacts
 Feature Artifacts are generated from the application of the [feature retrieval techniques](https://github.com/HestiaProject/Generic-SPL-Re-engineering-Process/wiki/Guidelines#feature-retrieval-techniques). Each technique can generated different artifacts such as graphs representation of features or feature descriptions.
 
-### Reports
+## Reports
 Reports written in natural language containing information such as the variability among the systems.
 
 ### Modified Product Artifacts
 Product artifacts modified to include feature entry points. Can include source code, requirements lists, etc.
 
-### Team information Report
+## Team information Report
 Report containing information such as team experiences, skills, knowledge. This document must have one section for each interviewed team member and must contain identification information such as: Name, email, company role, etc.  
 
-### Domain Artifacts
+## Domain Artifacts
 Products description, user comments, documentation of systems in specific domain, and domain analysis. 
 
 ### Domain Glossary
@@ -65,12 +64,12 @@ Contains names, terms, synonyms and any kind of terminology specific for the sys
 ### Domain Constraints List
 List of constraints related to the system domain. This constraints can be collected in the system business rules or even non-functional requirements.
 
-### Requirements Specification
+## Requirements Specification
 Requirement information collected and registered during the execution of this process. Requirements artifacts may be Requirements List, Use Cases, User Stories or any kind of requirements specification.
 
 
-### Artifacts Type Specification
+## Artifacts Type Specification
 Information about artifacts types such as extensions, formats and templates used. 
 
-### Development Information
+## Development Information
 Design patterns, architectural patterns, programming patterns, programming and development paradigms and even  technological information can be included.
