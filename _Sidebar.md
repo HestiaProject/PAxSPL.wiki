@@ -29,8 +29,9 @@
 
   * [Assemble](https://github.com/HestiaProject/abstract-spl-reengineering/wiki/Assemble)
     * [Select Strategies and Techniques](https://github.com/HestiaProject/Generic-SPL-Re-engineering-Process/wiki/Assemble#select-strategies-and-techniques)
-    * [Assign Tasks](https://github.com/HestiaProject/Generic-SPL-Re-engineering-Process/wiki/Assemble#assign-tasks)
     * [Assemble Techniques](https://github.com/HestiaProject/Generic-SPL-Re-engineering-Process/wiki/Assemble#assemble-techniques)
+    * [Assign Tasks](https://github.com/HestiaProject/Generic-SPL-Re-engineering-Process/wiki/Assemble#assign-tasks)
+    
 
   * [Execute](https://github.com/HestiaProject/abstract-spl-reengineering/wiki/Execute)
     * [Execute Assembled Process](https://github.com/HestiaProject/Generic-SPL-Re-engineering-Process/wiki/Execute#execute-assembled-process) 
