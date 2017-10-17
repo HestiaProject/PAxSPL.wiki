@@ -15,3 +15,5 @@ This artifact is composed by artifacts and information that are used during Asse
   * [Domain Information](https://github.com/HestiaProject/Generic-SPL-Re-engineering-Process/wiki/Artifacts-Description#domain-information)
     * [Reference Architecture](https://github.com/HestiaProject/Generic-SPL-Re-engineering-Process/wiki/Artifacts-Description#reference-architecture)
     * [Reference Requirements](https://github.com/HestiaProject/Generic-SPL-Re-engineering-Process/wiki/Artifacts-Description#reference-requirements)
+* [Artifacts Type Specification](https://github.com/HestiaProject/Generic-SPL-Re-engineering-Process/wiki/Artifacts-Description#artifacts-type-specification)
+* [Development Information](https://github.com/HestiaProject/Generic-SPL-Re-engineering-Process/wiki/Artifacts-Description#development-information) 
