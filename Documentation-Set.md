@@ -17,3 +17,4 @@ This artifact is composed by artifacts and information that are used during Asse
     * [Reference Requirements](https://github.com/HestiaProject/Generic-SPL-Re-engineering-Process/wiki/Artifacts-Description#reference-requirements)
 * [Artifacts Type Specification](https://github.com/HestiaProject/Generic-SPL-Re-engineering-Process/wiki/Artifacts-Description#artifacts-type-specification)
 * [Development Information](https://github.com/HestiaProject/Generic-SPL-Re-engineering-Process/wiki/Artifacts-Description#development-information) 
+* [Team Skills, Team knowledge and Team experience (Team Information Reports)](https://github.com/HestiaProject/Generic-SPL-Re-engineering-Process/wiki/Artifacts-Description#team-information-report)
