@@ -156,9 +156,3 @@ This is an optional activity and will or will not be performed based on the need
 ## Outputs
 
 * [Development Information](https://github.com/HestiaProject/Generic-SPL-Re-engineering-Process/wiki/Artifacts-Description#development-information)  
-
-# Sub-Processes
-
-* ### [Prepare](https://github.com/HestiaProject/abstract-spl-reengineering/wiki/Prepare)
-* [Assemble](https://github.com/HestiaProject/abstract-spl-reengineering/wiki/Assemble)
-* [Execute](https://github.com/HestiaProject/abstract-spl-reengineering/wiki/Execute)
