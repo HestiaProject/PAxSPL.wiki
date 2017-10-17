@@ -11,19 +11,6 @@ Any
 ## Outputs
 * Feature Model of Techniques Configured
 
-# Assign Tasks
-
-Each member of the team will receive a task to perform during the process execution. One member can perform more than one task and a task can be performed by multiple members.
-
-## Actor
-All
-
-## Mandatory Inputs
-* Feature Model of Techniques Configured
-
-## Outputs
-* First Draft of the Assembled Process
-
 # Assemble Techniques
 
 The techniques chosen are assembled inside our generic process. The assembled process will be customized according to the scenario where our process has been applied, giving our process flexibility to be applied in different situations.
@@ -37,3 +24,17 @@ All
 
 ## Outputs
 * Assembled Process
+
+# Assign Tasks
+
+Each member of the team will receive a task to perform during the process execution. One member can perform more than one task and a task can be performed by multiple members.
+
+## Actor
+All
+
+## Mandatory Inputs
+* Feature Model of Techniques Configured
+
+## Outputs
+* First Draft of the Assembled Process
+
