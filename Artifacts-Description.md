@@ -68,7 +68,7 @@ List of constraints related to the system domain. This constraints can be collec
 Requirement information collected and registered during the execution of this process. Requirements artifacts may be Requirements List, Use Cases, User Stories or any kind of requirements specification.
 
 
-## Artifacts Type Specification
+## Artifacts Type Information
 Information about artifacts types such as extensions, formats and templates used. 
 
 ## Development Information
