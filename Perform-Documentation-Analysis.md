@@ -19,26 +19,9 @@ This is an optional activity and will or will not be performed based on the need
 
 * [Domain Artifacts](https://github.com/HestiaProject/Generic-SPL-Re-engineering-Process/wiki/Artifacts-Description#domain-artifacts)
 
-# Create Vocabulary
+# Register Domain Constraints and Vocabulary
 
-This is an optional activity and will or will not be performed based on the need of its outputs artifacts. During this activity a domain glossary is created. This domain glossary will contain names, terms, synonyms and any kind of terminology specific for the system domain.  
-
-## Actor
-
-[Domain Engineer](https://github.com/HestiaProject/Generic-SPL-Re-engineering-Process/wiki/Process-Overview/#actorsroles)
-
-## Alternative Inputs
-
-* [Reference Architecture](https://github.com/HestiaProject/Generic-SPL-Re-engineering-Process/wiki/Artifacts-Description#reference-architecture)
-* [Reference Requirements](https://github.com/HestiaProject/Generic-SPL-Re-engineering-Process/wiki/Artifacts-Description#reference-requirements)
-
-## Outputs
-
-* [Domain Glossary](https://github.com/HestiaProject/Generic-SPL-Re-engineering-Process/wiki/Artifacts-Description#domain-glossary)
-
-# Register Domain Constraints
-
-This is an optional activity and will or will not be performed based on the need of its outputs artifacts. During this activity a list of constraints related to the system domain. This constraints can be collected in the system business rules or even non-functional requirements.
+This is an optional activity and will or will not be performed based on the need of its outputs artifacts. During this activity a list of constraints and terms related to the system domain is collected and registered. This constraints may be collected in the system business rules or even non-functional requirements.
 
 ## Actor
 
@@ -52,7 +35,7 @@ This is an optional activity and will or will not be performed based on the need
 ## Outputs
 
 * [Domain Constraints List](https://github.com/HestiaProject/Generic-SPL-Re-engineering-Process/wiki/Artifacts-Description#domain-constraints-list)
-* [Requirements Specification](https://github.com/HestiaProject/Generic-SPL-Re-engineering-Process/wiki/Artifacts-Description#requirements-specification)
+* [Domain Glossary](https://github.com/HestiaProject/Generic-SPL-Re-engineering-Process/wiki/Artifacts-Description#domain-glossary)
 
 # Collect Requirements Information
 
