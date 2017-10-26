@@ -17,9 +17,9 @@ Any
 * [Team Information Reports](https://github.com/HestiaProject/Generic-SPL-Re-engineering-Process/wiki/Artifacts-Description#team-information-report)
 
 
-# Assign Roles and Tasks
+# Assign Roles
 
-Roles and Tasks are defined based on the information collected on the previous activity. The possible roles are: Domain Engineer, Architect, Analyst, Developer, Feature Tester and Feature Retriever; All those roles must be assigned to at least one team members and a team member can have more than one role. However, a person cannot be Feature Retriever and Feature Tester. Also, a role can be performed by more than one person.  
+Roles are defined based on the information collected on the previous activity. The possible roles are: Domain Engineer, Architect, Analyst, Developer, Feature Tester and Feature Retriever; All those roles must be assigned to at least one team members and a team member can have more than one role. However, a person cannot be Feature Retriever and Feature Tester. Also, a role can be performed by more than one person.  
 
 ## Actor
 All
