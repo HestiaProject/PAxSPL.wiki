@@ -8,7 +8,7 @@ This is an optional activity and will or will not be performed based on the need
 
 ## Actor
 
-[Domain Engineering](https://github.com/HestiaProject/Generic-SPL-Re-engineering-Process/wiki/Process-Overview/#actorsroles)
+[Domain Engineer](https://github.com/HestiaProject/Generic-SPL-Re-engineering-Process/wiki/Process-Overview/#actorsroles)
 
 ## Alternative Inputs
 
@@ -25,7 +25,7 @@ This is an optional activity and will or will not be performed based on the need
 
 ## Actor
 
-[Domain Engineering](https://github.com/HestiaProject/Generic-SPL-Re-engineering-Process/wiki/Process-Overview/#actorsroles)
+[Domain Engineer](https://github.com/HestiaProject/Generic-SPL-Re-engineering-Process/wiki/Process-Overview/#actorsroles)
 
 ## Alternative Inputs
 
@@ -42,7 +42,7 @@ This is an optional activity and will or will not be performed based on the need
 
 ## Actor
 
-[Domain Engineering](https://github.com/HestiaProject/Generic-SPL-Re-engineering-Process/wiki/Process-Overview/#actorsroles)
+[Domain Engineer](https://github.com/HestiaProject/Generic-SPL-Re-engineering-Process/wiki/Process-Overview/#actorsroles)
 
 ## Alternative Inputs
 
