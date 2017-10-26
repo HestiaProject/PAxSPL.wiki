@@ -21,7 +21,7 @@ This is an optional activity and will or will not be performed based on the need
 
 # Register Domain Constraints and Vocabulary
 
-This is an optional activity and will or will not be performed based on the need of its outputs artifacts. During this activity a list of constraints and terms related to the system domain is collected and registered. This constraints may be collected in the system business rules or even non-functional requirements.
+This is an optional activity and will or will not be performed based on the need of its outputs artifacts. During this activity a list of constraints and terms related to the system domain is collected and registered. These constraints may be collected in the system business rules or even non-functional requirements.
 
 ## Actor
 
