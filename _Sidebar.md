@@ -11,6 +11,7 @@
   * [Actors/Roles](https://github.com/HestiaProject/abstract-spl-reengineering/wiki/Process-Overview#actorsroles)
   * [I/O Artifacts](https://github.com/HestiaProject/abstract-spl-reengineering/wiki/Process-Overview#io-artifacts)
   * [Documentation Set](https://github.com/HestiaProject/Generic-SPL-Re-engineering-Process/wiki/Process-Overview#documentation-set)
+  * [Assembled Process](https://github.com/HestiaProject/PAxSPL/wiki/Process-Overview#assembled-process)
   * [Generic Process](https://github.com/HestiaProject/Generic-SPL-Re-engineering-Process/wiki/Process-Overview#generic-process)
 
 
