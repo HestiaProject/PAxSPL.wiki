@@ -33,8 +33,8 @@ Each member of the team will receive a task to perform during the process execut
 All
 
 ## Mandatory Inputs
-* Feature Model of Techniques Configured
+* Assembled Process
 
 ## Outputs
-* First Draft of the Assembled Process
+* Assembled Process Updated
 
