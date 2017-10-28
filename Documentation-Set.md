@@ -1,4 +1,4 @@
-![Documentation Set](https://raw.githubusercontent.com/HestiaProject/Generic-SPL-Re-engineering-Process/master/process/Process/documentation%20set.PNG)
+![Documentation Set](https://raw.githubusercontent.com/HestiaProject/Generic-SPL-Re-engineering-Process/master/process/img/documentation%20set.PNG)
 
 This artifact is composed by artifacts and information that are used during Assemble. As the above figure shows, the artifacts/information are divided in 7 groups. Each group possess a certain level of impact when choosing a strategy. The groups are:
 
