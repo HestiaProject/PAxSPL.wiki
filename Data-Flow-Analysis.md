@@ -24,7 +24,11 @@ Extraction > Categorize > Group
 
 # Tools
 
+* [InputTracer](http://ieeexplore.ieee.org/document/6392112/)
+
 # Related Techniques 
+
+* [Clustering](https://github.com/HestiaProject/PAxSPL/wiki/Clustering)
 
 # Recommended Situations: 
 To apply this technique in a satisfactory way, source code must be well written. Better results can be reached when source code possesses high level of dependencies between feature implementations.  Besides that, a good documentation is not required when applying this technique.
