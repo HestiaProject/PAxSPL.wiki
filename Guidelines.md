@@ -32,8 +32,7 @@ Support techniques may never be performed alone. Their use is recommended accord
 # Feature Retrieval Techniques 
 ## Static Analysis Techniques
 
-* [Clustering](https://github.com/HestiaProject/abstract-spl-reengineering/wiki/Clustering)
-* [Overlaps](https://github.com/HestiaProject/abstract-spl-reengineering/wiki/Overlaps)
+* [Clustering](https://github.com/HestiaProject/abstract-spl-reengineering/wiki/Clustering) 
 * [Dependency Analysis](https://github.com/HestiaProject/abstract-spl-reengineering/wiki/Dependency-Analysis)
 * [Data Flow Analysis](https://github.com/HestiaProject/abstract-spl-reengineering/wiki/Data-Flow-Analysis)
 
