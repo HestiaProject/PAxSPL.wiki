@@ -11,7 +11,7 @@ Based on the information analysed from the SMS performed by (Assunção et al. 2
 ![Feature Model of Techniques](https://raw.githubusercontent.com/HestiaProject/Generic-SPL-Re-engineering-Process/master/process/Process/fm.png)
 
 ## Static Analysis
-Static analysis is done by analyzing a program without its execution. Information analyze may include structural, static artifacts and so on.
+Static analysis is done by analyzing a program without its execution. Information analyzed may include structure, static artifacts and so on.
 
 ### Recommended Situations 
 Static analysis techniques are recommended when analyzing [source code](https://github.com/HestiaProject/Generic-SPL-Re-engineering-Process/wiki/Artifacts-Description#source-code). Furthermore, is recommended that the used code possesses low coupling and high cohesion. We also recommend to use static analysis techniques along side at least one [information retrieval](https://github.com/HestiaProject/Generic-SPL-Re-engineering-Process/wiki/Guidelines#information-retrieval-techniques) technique such as [formal concept analysis](https://github.com/HestiaProject/Generic-SPL-Re-engineering-Process/wiki/Formal-Concept-Analysis).
