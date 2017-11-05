@@ -20,6 +20,9 @@ Extraction > Categorize > Group
 
 # **Inputs:** 
 * [Source Code](https://github.com/HestiaProject/Generic-SPL-Re-engineering-Process/wiki/Artifacts-Description#source-code)
+* [Requirements List](https://github.com/HestiaProject/Generic-SPL-Re-engineering-Process/wiki/Artifacts-Description#requirements)
+* [Design Models](https://github.com/HestiaProject/Generic-SPL-Re-engineering-Process/wiki/Artifacts-Description#design-models)
+* Any textual artifact
 
 # **Outputs:** 
 * Concept lattice.
