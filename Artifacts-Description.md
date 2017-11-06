@@ -53,7 +53,7 @@ Reports written in natural language containing information such as the variabili
 Product artifacts modified to include feature entry points. These entry points are the location where the feature was discovered in the artifacts. They may be source code comments, use case annotations, etc.
 
 ## Team information Report
-report(s) containing information such as team experience, team skills and team knowledge. This document should contain the information of all team members.
+report(s) containing information such as team experience, team skills and team knowledge. This document should contain the information of all team members. [Download Template](https://github.com/HestiaProject/PAxSPL/blob/master/process/templates/Team%20Information%20Report.docx?raw=true)
 
 ## Domain Artifacts
 Products description, user comments, documentation of systems in specific domain, and domain analysis. 
@@ -68,8 +68,8 @@ List of constraints related to the system domain. This constraints can be collec
 Requirement information collected and registered during the execution of this process. Requirements artifacts may be Requirements List, Use Cases, User Stories or any kind of requirements specification.
 
 
-## Artifacts Type Information
-Information about artifacts types such as extensions, formats and templates used. 
+## Artifacts Type Specification
+Information about artifacts types such as extensions, formats and templates used. [Download Template](https://github.com/HestiaProject/PAxSPL/blob/master/process/templates/Artifacts%20Type%20Specification.docx?raw=true)
 
 ## Development Information
 Design patterns, architectural patterns, programming patterns, programming and development paradigms and even  technological information can be included.
