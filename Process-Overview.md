@@ -1,4 +1,4 @@
-![Process Overview](https://raw.githubusercontent.com/HestiaProject/Generic-SPL-Re-engineering-Process/master/process/img/Processo_Art.png)
+![Process Overview](https://raw.githubusercontent.com/HestiaProject/PAxSPL/master/process/img/Processo_Art.png)
 
 # Description
 
