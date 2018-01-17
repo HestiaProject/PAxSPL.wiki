@@ -2,6 +2,10 @@
 
 The main goal of this section is to describe each technique which we recommended to apply during the [Feature Search](https://github.com/HestiaProject/Generic-SPL-Re-engineering-Process/wiki/Feature-Search) sub-process. Furthermore, we intend to help whoever is applying this process to choose the best combination of techniques for their needs.
 
+# SPL adoption benefits
+
+As [(Pohl et al. 2005)](https://github.com/HestiaProject/PAxSPL/wiki/Bibliography#pohl-k-b%C3%96ckle-g--van-der-linden-f-j-software-product-line-engineering-foundations-principles-and-techniques-springer-science--business-media-2005)  highlighted with clarity, the benefits and motivation for implementing a \ac{SPL} are many: reduced maintenance effort, reduced complexity, increased reusability and better cost estimatives are only a few examples of the benefits.
+
 # How to choose a strategy?
 
 According to [(Assunção et al. 2017)](https://github.com/HestiaProject/Generic-SPL-Re-engineering-Process/wiki/Bibliography#assunc%C3%83o-w-k-g-lopez-herrejon-r-e-linsbauer-l-vergilio-s-r--egyed-a-reengineering-legacy-applications-into-software-product-lines-a-systematic-mapping-in-empirical-software-engineering-2017-s-1--45), the most used strategies when performing a re-engineering process for SPL are: [Expert Driven](https://github.com/HestiaProject/Generic-SPL-Re-engineering-Process/wiki/Expert-Driven), [Static Analysis](https://github.com/HestiaProject/Generic-SPL-Re-engineering-Process/wiki/Guidelines#expert-driven), [Information Retrieval](https://github.com/HestiaProject/Generic-SPL-Re-engineering-Process/wiki/Guidelines#information-retrieval), Dynamic Analysis and Search-based. However, we decided to not include search-based and dynamic analysis because not many works make use of these techniques, also they are generally used as a supporting technique. 
