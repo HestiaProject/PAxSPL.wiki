@@ -1,7 +1,7 @@
 **P**repare, **A**ssemble and E**x**ecute Process for **SPL** (PAxSPL)
 
 
-![Process Overview](https://raw.githubusercontent.com/HestiaProject/PAxSPL/master/process/img/Processo_Art.png)
+![Process Overview](https://raw.githubusercontent.com/HestiaProject/PAxSPL/master/process/img/Processo_Art.jpg)
 
 * [Process Structure](https://github.com/HestiaProject/abstract-spl-reengineering/wiki/Process-Structure)
 
