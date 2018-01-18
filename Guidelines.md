@@ -8,6 +8,7 @@ The main goal of this section is to describe each technique which we recommended
 * [Benefits for adopting SPLs](https://github.com/HestiaProject/PAxSPL/wiki/SPL-Main-Concepts#benefits-for-adopting-spls)
 * [SPL development strategies](https://github.com/HestiaProject/PAxSPL/wiki/SPL-Main-Concepts#spl-development-strategies)
 * [The SPL re-engineering process](https://github.com/HestiaProject/PAxSPL/wiki/SPL-Main-Concepts#the-spl-re-engineering-process)
+* [ Variability Management](https://github.com/HestiaProject/PAxSPL/wiki/SPL-Main-Concepts#variability-management)
 
 
 # How to choose a strategy?
