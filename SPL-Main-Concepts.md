@@ -14,6 +14,14 @@ A model for SPLE, illustrated in below was proposed by  [(Pohl et al. 2005)](htt
 
 ![The two-life-cycle model of SPLE](https://github.com/HestiaProject/PAxSPL/blob/master/process/img/figure2.PNG)
 
+## Domain Engineering
+
+Domain Engineering focus on the definition of the SPL scope and common assets generation, from requirements to testing, that compose the SPL platform.
+
+## Application Engineering
+
+Common and variable assets developed in the Domain Engineering are combined with specific assets to create a SPL product.
+
 # The SPL re-engineering process
 
 # Variability Management
