@@ -9,3 +9,5 @@ As [(Pohl et al. 2005)](https://github.com/HestiaProject/PAxSPL/wiki/Bibliograph
 # SPL development strategies
 
 # The SPL re-engineering process
+
+# Variability Management
