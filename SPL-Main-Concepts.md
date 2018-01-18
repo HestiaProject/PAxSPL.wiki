@@ -26,6 +26,7 @@ Common and variable assets developed in the Domain Engineering are combined with
 
 In the SPL context, re-engineering is used to transform a system, system family, or system variants into a software product line as illustrated in the figure below. According to [Assunção et al. 2017](https://github.com/HestiaProject/PAxSPL/wiki/Bibliography#assunc%C3%83o-w-k-g-lopez-herrejon-r-e-linsbauer-l-vergilio-s-r--egyed-a-reengineering-legacy-applications-into-software-product-lines-a-systematic-mapping-in-empirical-software-engineering-2017-s-1--45), the SPL re-engineering process is composed of three main phases:
 
+![SPL re-engineering process](https://github.com/HestiaProject/PAxSPL/blob/master/process/img/re-engineering%20process.PNG)
 
 * Detection: during the detection phase, the variabilities and commonalities of the products are identified and extracted through the use of feature retrieval techniques. These characteristics are represented in the form of features. Techniques and methods used during this phase aim to extract data from artifacts, such as class diagrams and source code. 
 
