@@ -8,6 +8,12 @@ As [(Pohl et al. 2005)](https://github.com/HestiaProject/PAxSPL/wiki/Bibliograph
 
 # SPL development strategies
 
+The Software Product Line Engineering (SPLE) is the paradigm responsible for the development and study of SPL. Plenty of technologies are used in SPLE as facilitators, making the SPL creation process easier. From these technologies, we can highlight: component-based architecture, software project patterns and the object-oriented paradigm [(Van der Linden et al. 2007)](https://github.com/HestiaProject/PAxSPL/wiki/Bibliography#van-der-linden-f-j-schmid-k--rommes-e-software-product-lines-in-action-the-best-industrial-practice-in-product-line-engineering-springer-science--business-media-2007).
+
+A model for SPLE, illustrated in below was proposed by  [(Pohl et al. 2005)](https://github.com/HestiaProject/PAxSPL/wiki/Bibliography#pohl-k-b%C3%96ckle-g--van-der-linden-f-j-software-product-line-engineering-foundations-principles-and-techniques-springer-science--business-media-2005); this model is divided between domain engineering and application engineering, which are described below. 
+
+![The two-life-cycle model of SPLE](https://github.com/HestiaProject/PAxSPL/blob/master/process/img/figure2.PNG)
+
 # The SPL re-engineering process
 
 # Variability Management
