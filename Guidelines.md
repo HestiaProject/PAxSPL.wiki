@@ -12,7 +12,7 @@ According to [(Assunção et al. 2017)](https://github.com/HestiaProject/Generic
 
 Based on the information analysed from the SMS performed by (Assunção et al. 2017), we have categorized a set of recommended techniques and created a feature model to represent them:
 
-![Feature Model of Techniques](https://raw.githubusercontent.com/HestiaProject/Generic-SPL-Re-engineering-Process/master/process/Process/fm.png)
+![Feature Model of Techniques](https://github.com/HestiaProject/PAxSPL/blob/master/process/img/fm.png)
 
 ## Static Analysis
 Static analysis is done by analyzing a program without its execution. Information analyzed may include structure, static artifacts and so on.
