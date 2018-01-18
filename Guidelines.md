@@ -1,10 +1,14 @@
 # Introduction
 
-The main goal of this section is to describe each technique which we recommended to apply during the [Feature Search](https://github.com/HestiaProject/Generic-SPL-Re-engineering-Process/wiki/Feature-Search) sub-process. Furthermore, we intend to help whoever is applying this process to choose the best combination of techniques for their needs.
+The main goal of this section is to describe each technique which we recommended to apply during the [Feature Search](https://github.com/HestiaProject/Generic-SPL-Re-engineering-Process/wiki/Feature-Search) sub-process. Furthermore, we intend to help whoever is applying this process to choose the best combination of techniques for their needs. 
 
-# SPL adoption benefits
+# SPL Concepts
 
-As [(Pohl et al. 2005)](https://github.com/HestiaProject/PAxSPL/wiki/Bibliography#pohl-k-b%C3%96ckle-g--van-der-linden-f-j-software-product-line-engineering-foundations-principles-and-techniques-springer-science--business-media-2005)  highlighted with clarity, the benefits and motivation for implementing a \ac{SPL} are many: reduced maintenance effort, reduced complexity, increased reusability and better cost estimatives are only a few examples of the benefits.
+* [What is a software product line (SPL)? ](https://github.com/HestiaProject/PAxSPL/wiki/SPL-Main-Concepts#what-is-a-software-product-line-spl)
+* [Benefits for adopting SPLs](https://github.com/HestiaProject/PAxSPL/wiki/SPL-Main-Concepts#benefits-for-adopting-spls)
+* [SPL development strategies](https://github.com/HestiaProject/PAxSPL/wiki/SPL-Main-Concepts#spl-development-strategies)
+* [The SPL re-engineering process](https://github.com/HestiaProject/PAxSPL/wiki/SPL-Main-Concepts#the-spl-re-engineering-process)
+
 
 # How to choose a strategy?
 
