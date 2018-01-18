@@ -4,7 +4,7 @@ To the best of our knowledge, the product line concept and its characteristics c
 
 # Benefits for adoption of SPL
 
-As [(Pohl et al. 2005)](https://github.com/HestiaProject/PAxSPL/wiki/Bibliography#pohl-k-b%C3%96ckle-g--van-der-linden-f-j-software-product-line-engineering-foundations-principles-and-techniques-springer-science--business-media-2005)  highlighted with clarity, the benefits and motivation for implementing a \ac{SPL} are many: reduced maintenance effort, reduced complexity, increased reusability and better cost estimatives are only a few examples of the benefits.
+As [(Pohl et al. 2005)](https://github.com/HestiaProject/PAxSPL/wiki/Bibliography#pohl-k-b%C3%96ckle-g--van-der-linden-f-j-software-product-line-engineering-foundations-principles-and-techniques-springer-science--business-media-2005)  highlighted with clarity, the benefits and motivation for implementing a SPL are many: reduced maintenance effort, reduced complexity, increased reusability and better cost estimatives are only a few examples of the benefits.
 
 # SPL development strategies
 
