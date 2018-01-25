@@ -53,4 +53,4 @@ In this example, the mandatory features must be present in the final product, op
 
 [Czarnecki et al, 2000](https://github.com/HestiaProject/PAxSPL/wiki/Bibliography#czarnecki-k-and-eisenecker-u-w-2000-generative-programming-methods-tools-and-applications-addison-wesley-boston-ma) proposed a notation for modeling features called Generative Programming. The main difference from the FODA notation was the introduction of the Or-Features. Or-Features are similar to alternatives, the only difference is the possibility to select more than one Or-feature from each Or-Group to be present in the final product. The image below represents two Or-Group of the GP notation.
 
-[Or-groups of the GP notation](https://github.com/HestiaProject/PAxSPL/blob/master/process/img/or-groups.PNG)
+![Or-groups of the GP notation](https://github.com/HestiaProject/PAxSPL/blob/master/process/img/or-groups.PNG)
