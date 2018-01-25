@@ -36,3 +36,9 @@ In the SPL context, re-engineering is used to transform a system, system family,
 
 
 # Variability Management
+
+Regarding the management of SPL variability, there a few strategies that may be adopted. We find however, that using feature models/diagrams allows a good description and understanding of the SPL being re-engineered. 
+
+A feature may be defined as an aspect, quality or characteristic of one or more softwares which are visible to the end user [(Kang et al. 1990)](https://github.com/HestiaProject/PAxSPL/wiki/Bibliography#kang-kyo-c-et-al-feature-or%C4%B1ented-doma%C4%B1n-analys%C4%B1s-foda-feas%C4%B1b%C4%B1l%C4%B1ty-study-no-cmusei-90-tr-21-carnegie-mellon-univ-pittsburgh-pa-software-engineering-inst-1990).
+
+The first known feature notation, the Feature Oriented Domain Analysis (FODA) was proposed by [Kang et al. 1990](https://github.com/HestiaProject/PAxSPL/wiki/Bibliography#kang-kyo-c-et-al-feature-or%C4%B1ented-doma%C4%B1n-analys%C4%B1s-foda-feas%C4%B1b%C4%B1l%C4%B1ty-study-no-cmusei-90-tr-21-carnegie-mellon-univ-pittsburgh-pa-software-engineering-inst-1990). This notation introduced some concepts that were extended in future notations. Those concepts include: mandatory, alternative and optional features. These three types of features are illustrated in the figure below which represents the feature model of a car.
