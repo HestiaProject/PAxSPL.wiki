@@ -166,3 +166,7 @@
 1. ### ZIADI, T.; FRIAS, L.; DA SILVA, M. A. A. & ZIANE, M.: Feature identification from the source code of product variants. In:: . : Software Maintenance and Reengineering (CSMR), 2012 16th European Conference on., 2012, S. 417--422
 
 1. ### ZIADI, T.; HENARD, C.; PAPADAKIS, M.; ZIANE, M. & LE TRAON, Y.: Towards a language-independent approach for reverse-engineering of software product lines. In:: . : Proceedings of the 29th Annual ACM Symposium on Applied Computing., 2014, S. 1064--1071
+
+1. ### KANG, Kyo C., et al. Feature-orıented domaın analysıs (FODA) feasıbılıty study.
+No. CMU/SEI-90-TR-21. Carnegie-Mellon Univ Pittsburgh Pa Software
+Engineering Inst, 1990.
