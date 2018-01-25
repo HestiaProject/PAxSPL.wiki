@@ -41,4 +41,16 @@ Regarding the management of SPL variability, there a few strategies that may be 
 
 A feature may be defined as an aspect, quality or characteristic of one or more softwares which are visible to the end user [(Kang et al. 1990)](https://github.com/HestiaProject/PAxSPL/wiki/Bibliography#kang-kyo-c-et-al-feature-or%C4%B1ented-doma%C4%B1n-analys%C4%B1s-foda-feas%C4%B1b%C4%B1l%C4%B1ty-study-no-cmusei-90-tr-21-carnegie-mellon-univ-pittsburgh-pa-software-engineering-inst-1990).
 
+## FODA
+
 The first known feature notation, the Feature Oriented Domain Analysis (FODA) was proposed by [Kang et al. 1990](https://github.com/HestiaProject/PAxSPL/wiki/Bibliography#kang-kyo-c-et-al-feature-or%C4%B1ented-doma%C4%B1n-analys%C4%B1s-foda-feas%C4%B1b%C4%B1l%C4%B1ty-study-no-cmusei-90-tr-21-carnegie-mellon-univ-pittsburgh-pa-software-engineering-inst-1990). This notation introduced some concepts that were extended in future notations. Those concepts include: mandatory, alternative and optional features. These three types of features are illustrated in the figure below which represents the feature model of a car.
+
+![Feature Model of a Car](https://github.com/HestiaProject/PAxSPL/blob/master/process/img/foda.PNG)
+
+In this example, the mandatory features must be present in the final product, optional features may be selected or not based on the user desires, and only one alternative feature must be selected from each alternative group.
+
+## Generative Programming
+
+[Czarnecki et al, 2000](https://github.com/HestiaProject/PAxSPL/wiki/Bibliography#czarnecki-k-and-eisenecker-u-w-2000-generative-programming-methods-tools-and-applications-addison-wesley-boston-ma) proposed a notation for modeling features called Generative Programming. The main difference from the FODA notation was the introduction of the Or-Features. Or-Features are similar to alternatives, the only difference is the possibility to select more than one Or-feature from each Or-Group to be present in the final product. The image below represents two Or-Group of the GP notation.
+
+[Or-groups of the GP notation](https://github.com/HestiaProject/PAxSPL/blob/master/process/img/or-groups.PNG)
