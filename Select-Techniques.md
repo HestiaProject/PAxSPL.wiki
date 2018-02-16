@@ -1,5 +1,7 @@
 The data collected previously is analyzed to help the selection of techniques for feature retrieval. This sub-process repeats for each technique considered to be included.
 
+![Select Techniques Sub-Process](https://github.com/HestiaProject/PAxSPL/blob/master/process/img/Select%20Techniques.png)
+
 # Select Candidate Technique 
 
 A retrieval technique is selected to be analyzed. This selection is made based on artifacts from the documentation set, (e.g., team members experience with the technique) 
