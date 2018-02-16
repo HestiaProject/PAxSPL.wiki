@@ -31,7 +31,7 @@
        * [Register Technological Information](https://github.com/HestiaProject/abstract-spl-reengineering/wiki/Perform-Documentation-Analysis#register-technological-information)
 
   * [Assemble](https://github.com/HestiaProject/abstract-spl-reengineering/wiki/Assemble)
-    * [Select Strategies and Techniques](https://github.com/HestiaProject/Generic-SPL-Re-engineering-Process/wiki/Assemble#select-strategies-and-techniques)
+    * [Select Techniques](https://github.com/HestiaProject/Generic-SPL-Re-engineering-Process/wiki/Assemble#select-techniques)
     * [Assemble Techniques](https://github.com/HestiaProject/Generic-SPL-Re-engineering-Process/wiki/Assemble#assemble-techniques)
     * [Assign Tasks](https://github.com/HestiaProject/Generic-SPL-Re-engineering-Process/wiki/Assemble#assign-tasks)
     
