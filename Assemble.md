@@ -1,6 +1,6 @@
-# Select Strategies and Techniques
+# Select Techniques
 
-During this activity the information collected previously is analyzed to help the selection of strategies and techniques for feature retrieval. To help this selection, we created a feature model of Feature Retrieval Techniques and a set of Guidelines.
+During this Sub-Process the information collected previously is analyzed to help the selection of strategies and techniques for feature retrieval. This sub-process is detailed [here](https://github.com/HestiaProject/PAxSPL/wiki/Select-Techniques).To help this selection, we created a feature model of Feature Retrieval Techniques and a set of Guidelines.
 
 ## Actor
 Any
