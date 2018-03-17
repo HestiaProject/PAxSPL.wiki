@@ -55,3 +55,7 @@ Support techniques may never be performed alone. Their use is recommended accord
 * [Expert Driven](https://github.com/HestiaProject/abstract-spl-reengineering/wiki/Expert-Driven)
 * [Heuristics](https://github.com/HestiaProject/abstract-spl-reengineering/wiki/Heuristics)
 * [Rule-Based](https://github.com/HestiaProject/abstract-spl-reengineering/wiki/Rule-Based)
+
+# Support Checklist
+
+We created a checklist to help the execution of PAxSPL. The checklist contains items for every activity of the process. The checklist is available [here](https://github.com/HestiaProject/PAxSPL/wiki/Support-Checklist).
