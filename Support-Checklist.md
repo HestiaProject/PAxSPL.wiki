@@ -31,4 +31,9 @@
     * Can the techniques be combined for one activity (extract, categorize or group)? 
     * Are there techniques assembled for the three first activities (extract, categorize or group) of the generic process?
   * Are all activities of the assembled process assigned to at least one team member?
-
+* **Execute Phase**
+  * Was the assembled process executed without major problems?
+  * Were the retrieved features verified by the feature tester? 
+  * Are the feature artifacts well documented?
+  * Was a feature diagram of the retrieved features created?
+  * Was the process experience documented?
