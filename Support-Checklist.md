@@ -14,4 +14,12 @@
     * Is the architectural information well documented?
     * Is the artifacts type information registered in a [document](https://github.com/HestiaProject/PAxSPL/wiki/Artifacts-Description#artifacts-type-specification)?
     * Is the development  and technological information (programming patterns, programming and development paradigms) registered?
-
+* **Assemble Phase**
+  * **Select Techniques**
+    * Is the candidate technique related to some team member skill or experience?
+    * Is the candidate technique related to other selected technique?
+    * Were the technique practical examples analyzed?
+    * Are the practical examples somehow similar to the current scenario(s)?
+    * Is the candidate technique recommended scenarios similar to the current scenario(s)?
+    * Are the candidate technique input artifacts available from the system variants artifacts?
+    * Does the candidate technique have related techniques?
