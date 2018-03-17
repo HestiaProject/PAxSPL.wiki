@@ -10,4 +10,4 @@ Artifacts are detailed in [here](https://github.com/HestiaProject/Generic-SPL-Re
 
 # [Guidelines](https://github.com/HestiaProject/Generic-SPL-Re-engineering-Process/wiki/Guidelines)
 
-[Guidelines](https://github.com/HestiaProject/Generic-SPL-Re-engineering-Process/wiki/Guidelines) describe each technique which we recommend to be assembled during Assemble phase.
+[Guidelines](https://github.com/HestiaProject/Generic-SPL-Re-engineering-Process/wiki/Guidelines) describe each technique which we recommend to be assembled during Assemble phase. Within the guidelines we included a [Support Checklist](https://github.com/HestiaProject/PAxSPL/wiki/Support-Checklist) to give support during the process execution.
