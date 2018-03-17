@@ -23,3 +23,12 @@
     * Is the candidate technique recommended scenarios similar to the current scenario(s)?
     * Are the candidate technique input artifacts available from the system variants artifacts?
     * Does the candidate technique have related techniques?
+    * Is a support technique needed?
+  * **Assemble Techniques**
+    * Is the technique priority to be assembled for extraction?
+    * Is the technique priority to be assembled for categorization?
+    * Is the technique priority to be assembled for group?
+    * Can the techniques be combined for one activity (extract, categorize or group)? 
+    * Are there techniques assembled for the three first activities (extract, categorize or group) of the generic process?
+  * Are all activities of the assembled process assigned to at least one team member?
+
