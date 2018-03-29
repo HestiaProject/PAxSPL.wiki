@@ -38,4 +38,4 @@ This checklist was created to give support during PAxSPL execution. It contains 
   * Were the retrieved features verified by the feature tester? 
   * Are the feature artifacts well documented?
   * Was a feature diagram of the retrieved features created?
-  * Was the process experience documented?
+  * Was the process preparation, assembly and execution experience registered?
