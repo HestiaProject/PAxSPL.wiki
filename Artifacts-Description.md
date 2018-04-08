@@ -73,3 +73,6 @@ Information about artifacts types such as extensions, formats and templates used
 
 ## Development Information
 Design patterns, architectural patterns, programming patterns, programming and development paradigms and even  technological information can be included.
+
+## Process Execution Report
+Document containing the experience about the process execution. Main decisions and difficulties may be registered as well. 
