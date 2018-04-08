@@ -75,4 +75,4 @@ Information about artifacts types such as extensions, formats and templates used
 Design patterns, architectural patterns, programming patterns, programming and development paradigms and even  technological information can be included.
 
 ## Process Execution Report
-Document containing the experience about the process execution. Main decisions and difficulties may be registered as well. 
+Document containing the experience about the process execution. Main decisions and difficulties may be registered as well. [Download Template].(https://github.com/HestiaProject/PAxSPL/blob/master/process/templates/Process%20Execution%20Report.docx?raw=true) 
