@@ -4,9 +4,6 @@
 
 This is a software product line re-engineering process. The main goal of this process is to assemble and execute a feature retrieval process taking a set/family of individual products as input. 
 
- 
-# Authors
-Luciano Marchezan, Elder de Macedo Rodrigues, Marcelo Laser, Maicon Bernardino da Silveira
 
 # Actors/Roles
 
