@@ -47,7 +47,7 @@ Output artifacts are the artifacts generated during the process execution. They 
 Feature Artifacts are generated from the application of the [feature retrieval techniques](https://github.com/HestiaProject/Generic-SPL-Re-engineering-Process/wiki/Guidelines#feature-retrieval-techniques). Each technique can generated different artifacts such as graphs representation of features or feature descriptions.
 
 ## Reports
-Reports written in natural language containing information such as the variability among the systems.  Download a Feature report template [here](https://github.com/HestiaProject/PAxSPL/raw/master/process/templates/Feature%20Report.docx). The template for Feature Retrieval Techniques Report, where the decisions of choosing or not a technique are documented can be downloaded [here](https://github.com/HestiaProject/PAxSPL/raw/master/process/templates/Retrieval%20Techniques%20Report.docx).
+Reports written in natural language containing information such as the variability among the systems.  Download a Feature report template [here](https://github.com/HestiaProject/PAxSPL/raw/master/process/templates/Feature%20Report.docx). The template for Feature Retrieval Techniques Report, where the decisions of choosing or not a technique are documented can be downloaded [here](https://github.com/HestiaProject/PAxSPL/raw/master/process/templates/Retrieval%20Techniques%20Report%20-%20Template.docx).
 
 ### Modified Product Artifacts
 Product artifacts modified to include feature entry points. These entry points are the location where the feature was discovered in the artifacts. They may be source code comments, use case annotations, etc.
