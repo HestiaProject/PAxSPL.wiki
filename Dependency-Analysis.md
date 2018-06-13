@@ -2,6 +2,9 @@
 Leverages static dependencies between program elements. Can be used to validate and describe the interdependence between elements.
 
 # Variations:
+
+## Data Dependency 
+## Control Dependency
 ## Structural Dependency:
 A metric that represents how much of the structural context of a feature can be mapped from a set of program elements.
 
