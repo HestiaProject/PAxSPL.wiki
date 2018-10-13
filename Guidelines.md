@@ -59,3 +59,7 @@ Support techniques may never be performed alone. Their use is recommended accord
 # Support Checklist
 
 We created a checklist to help the execution of PAxSPL. The checklist contains items for every activity of the process. The checklist is available [here](https://github.com/HestiaProject/PAxSPL/wiki/Support-Checklist).
+
+# Tool Support
+
+There is also additional SPL re-engineering tools found in the literature. A summary of these tools can be accessed [here](https://github.com/HestiaProject/PAxSPL/wiki/Tool-Support).
