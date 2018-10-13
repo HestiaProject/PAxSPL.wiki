@@ -1,0 +1,21 @@
+According to [(Assunção et al. 2017)](https://github.com/HestiaProject/PAxSPL/wiki/Bibliography#assunc%C3%83o-w-k-g-lopez-herrejon-r-e-linsbauer-l-vergilio-s-r--egyed-a-reengineering-legacy-applications-into-software-product-lines-a-systematic-mapping-in-empirical-software-engineering-2017-s-1--45) there are many tools/algorithms developed to give support to SPL re-engineering. 
+
+
+# List of supporting tools
+
+## FeatureMapper
+
+Access [repository](https://github.com/ioam/featuremapper).
+
+### Phases Supported
+* Detection
+* Analysis
+
+### Strategies Supported
+
+* [Static Analysis](https://github.com/HestiaProject/PAxSPL/wiki/Guidelines#static-analysis)
+* [Expert Driven](https://github.com/HestiaProject/PAxSPL/wiki/Expert-Driven)
+### Artifacts
+
+* Input: [Design Models](https://github.com/HestiaProject/PAxSPL/wiki/Artifacts-Description#design-models), [Source Code](https://github.com/HestiaProject/PAxSPL/wiki/Artifacts-Description#source-code)
+* Output: [Features Mapped](https://github.com/HestiaProject/PAxSPL/wiki/Artifacts-Description#feature-artifacts)
