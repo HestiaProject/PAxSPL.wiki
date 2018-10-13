@@ -5,7 +5,7 @@ According to [(Assunção et al. 2017)](https://github.com/HestiaProject/PAxSPL/
 
 ## FeatureMapper
 
-Access [repository](https://github.com/ioam/featuremapper).
+A tool that allows defining mappings of features to model elements, specifying feature realisations. Access [repository](https://github.com/ioam/featuremapper).
 
 ### Phases Supported
 * Detection
