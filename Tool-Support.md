@@ -146,7 +146,7 @@ A tool that allows defining mappings of features to model elements, specifying f
 ### Strategies Supported
 
 * [Static Analysis](https://github.com/HestiaProject/PAxSPL/wiki/Guidelines#static-analysis) 
-* * [Expert Driven](https://github.com/HestiaProject/PAxSPL/wiki/Expert-Driven)
+* [Expert Driven](https://github.com/HestiaProject/PAxSPL/wiki/Expert-Driven)
 
 ### Artifacts
 
