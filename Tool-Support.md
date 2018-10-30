@@ -60,13 +60,14 @@ A tool that allows defining mappings of features to model elements, specifying f
 * Input: [Design Models](https://github.com/HestiaProject/PAxSPL/wiki/Artifacts-Description#design-models)
 * Output: [Features Description](https://github.com/HestiaProject/PAxSPL/wiki/Artifacts-Description#feature-artifacts)
 
-## Feature Model Extraction
+## RecFeat
 
 .
 
 ### Phases Supported
 * Detection
 * Analysis
+* Transformation
 
 ### Strategies Supported
 
@@ -74,6 +75,6 @@ A tool that allows defining mappings of features to model elements, specifying f
 
 ### Artifacts
 
-* Input: [Design Models](https://github.com/HestiaProject/PAxSPL/wiki/Artifacts-Description#design-models)
-* Output: [Features Description](https://github.com/HestiaProject/PAxSPL/wiki/Artifacts-Description#feature-artifacts)
+* Input: [Requirements](https://github.com/HestiaProject/PAxSPL/wiki/Artifacts-Description#requirements), [Source Code](https://github.com/HestiaProject/PAxSPL/wiki/Artifacts-Description#source-code)
+* Output: [Source Code Refactored](https://github.com/HestiaProject/PAxSPL/wiki/Artifacts-Description#modified-product-artifacts)
 
