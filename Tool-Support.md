@@ -18,7 +18,28 @@ A tool that allows defining mappings of features to model elements, specifying f
 
 * [Static Analysis](https://github.com/HestiaProject/PAxSPL/wiki/Guidelines#static-analysis)
 * [Expert Driven](https://github.com/HestiaProject/PAxSPL/wiki/Expert-Driven)
+
 ### Artifacts
 
 * Input: [Design Models](https://github.com/HestiaProject/PAxSPL/wiki/Artifacts-Description#design-models), [Source Code](https://github.com/HestiaProject/PAxSPL/wiki/Artifacts-Description#source-code)
 * Output: [Features Mapped](https://github.com/HestiaProject/PAxSPL/wiki/Artifacts-Description#feature-artifacts)
+
+
+## CoDEx Tool
+
+.
+
+### Phases Supported
+* Detection
+* Analysis
+
+### Strategies Supported
+
+* [Static Analysis](https://github.com/HestiaProject/PAxSPL/wiki/Guidelines#static-analysis) 
+
+### Artifacts
+
+* Input: [Requirements](https://github.com/HestiaProject/PAxSPL/wiki/Artifacts-Description#requirements), [Source Code](https://github.com/HestiaProject/PAxSPL/wiki/Artifacts-Description#source-code)
+* Output: [Features Mapped](https://github.com/HestiaProject/PAxSPL/wiki/Artifacts-Description#feature-artifacts)
+
+
