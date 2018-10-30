@@ -1,5 +1,5 @@
 According to [(Assunção et al. 2017)](https://github.com/HestiaProject/PAxSPL/wiki/Bibliography#assunc%C3%83o-w-k-g-lopez-herrejon-r-e-linsbauer-l-vergilio-s-r--egyed-a-reengineering-legacy-applications-into-software-product-lines-a-systematic-mapping-in-empirical-software-engineering-2017-s-1--45) there are many tools/algorithms developed to give support to SPL re-engineering. These tools may be used to execute some feature retrieval techniques during PAxSPL execution. The figure below shows a summary of the tools that may give support during PAxSPL execution. 
-![SPL re-engineering tools](https://raw.githubusercontent.com/HestiaProject/PAxSPL/master/process/img/tools.PNG)
+![SPL re-engineering tools](https://raw.githubusercontent.com/HestiaProject/PAxSPL/master/process/img/tools2.PNG)
 
 Sections below describe each tool.
 
