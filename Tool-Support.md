@@ -115,3 +115,23 @@ A tool that allows defining mappings of features to model elements, specifying f
 * Input: [Requirements](https://github.com/HestiaProject/PAxSPL/wiki/Artifacts-Description#requirements)  
 * Output: [Features Mapped](https://github.com/HestiaProject/PAxSPL/wiki/Artifacts-Description#feature-artifacts)
 
+
+## SPLevo tools
+
+.
+
+### Phases Supported
+* Detection
+* Analysis 
+* Transformation
+
+### Strategies Supported
+
+* [Static Analysis](https://github.com/HestiaProject/PAxSPL/wiki/Guidelines#static-analysis) 
+
+### Artifacts
+
+* Input: [Source Code](https://github.com/HestiaProject/PAxSPL/wiki/Artifacts-Description#source-code)
+* Output: [Source Code Refactored](https://github.com/HestiaProject/PAxSPL/wiki/Artifacts-Description#modified-product-artifacts)
+
+
