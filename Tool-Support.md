@@ -3,7 +3,6 @@ According to [(Assunção et al. 2017)](https://github.com/HestiaProject/PAxSPL/
 
 Sections below describe each tool.
 
-
 # List of supporting tools
 
 ## FeatureMapper
@@ -118,7 +117,7 @@ A tool that allows defining mappings of features to model elements, specifying f
 
 ## SPLevo tools
 
-. SPLevo is a software development tool supporting the consolidation of customized product copies into a Software Product Line. Access the [repository](https://github.com/kopl/SPLevo).
+SPLevo is a software development tool supporting the consolidation of customized product copies into a Software Product Line. Access the [repository](https://github.com/kopl/SPLevo).
 
 ### Phases Supported
 * Detection
@@ -136,7 +135,7 @@ A tool that allows defining mappings of features to model elements, specifying f
 
 ## BUT4Reuse
 
-. BUT4Reuse provides a unified framework for mining software artefact variants. Access the [repository](https://but4reuse.github.io/).
+BUT4Reuse provides a unified framework for mining software artefact variants. Access the [repository](https://but4reuse.github.io/).
 
 ### Phases Supported
 * Detection
@@ -153,4 +152,20 @@ A tool that allows defining mappings of features to model elements, specifying f
 * Input: [Requirements](https://github.com/HestiaProject/PAxSPL/wiki/Artifacts-Description#requirements), [Design Models](https://github.com/HestiaProject/PAxSPL/wiki/Artifacts-Description#design-models), [Source Code](https://github.com/HestiaProject/PAxSPL/wiki/Artifacts-Description#source-code)
 * Output: [Features Mapped](https://github.com/HestiaProject/PAxSPL/wiki/Artifacts-Description#feature-artifacts), [Features Discovered](https://github.com/HestiaProject/PAxSPL/wiki/Artifacts-Description#feature-artifacts), [Reports](https://github.com/HestiaProject/PAxSPL/wiki/Artifacts-Description#reports), [Source Code Refactored](https://github.com/HestiaProject/PAxSPL/wiki/Artifacts-Description#modified-product-artifacts)
 
+## ExtractorPL
+
+Access the [repository](https://pages.lip6.fr/Tewfik.Ziadi/sac14/).
+
+### Phases Supported
+* Detection
+* Analysis 
+
+### Strategies Supported
+
+* [Information Retrieval](https://github.com/HestiaProject/PAxSPL/wiki/Guidelines#information-retrieval) 
+
+### Artifacts
+
+* Input: [Source Code](https://github.com/HestiaProject/PAxSPL/wiki/Artifacts-Description#source-code)
+* Output: [Features Mapped](https://github.com/HestiaProject/PAxSPL/wiki/Artifacts-Description#feature-artifacts) 
 
