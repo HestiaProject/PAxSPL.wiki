@@ -118,7 +118,7 @@ A tool that allows defining mappings of features to model elements, specifying f
 
 ## SPLevo tools
 
-.
+. SPLevo is a software development tool supporting the consolidation of customized product copies into a Software Product Line. Access the [repository](https://github.com/kopl/SPLevo).
 
 ### Phases Supported
 * Detection
