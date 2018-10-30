@@ -26,7 +26,7 @@ A tool that allows defining mappings of features to model elements, specifying f
 
 ## CoDEx Tool
 
-.
+Creates and maintains direct traceability links between functional concerns and their respective implementations in code.
 
 ### Phases Supported
 * Detection
@@ -43,7 +43,7 @@ A tool that allows defining mappings of features to model elements, specifying f
 
 ## ThreeVaMar
 
-.
+This algorithm accepts as input a model with duplications that represent systems and produces the model of a product line.
 
 ### Phases Supported
 * Detection
@@ -61,7 +61,7 @@ A tool that allows defining mappings of features to model elements, specifying f
 
 ## RecFeat
 
-.
+A history-sensitive heuristic for recovering features in code of degenerate program families.
 
 ### Phases Supported
 * Detection
@@ -80,7 +80,7 @@ A tool that allows defining mappings of features to model elements, specifying f
 
 ## Clone-Differentiator Tool
 
-.
+Automatically characterizes clones returned by a clone detector by differentiating Program Dependence Graphs (PDGs) of clones. It is able to provide a precise characterization of semantic differences of clones.
 
 ### Phases Supported
 * Detection
@@ -99,7 +99,7 @@ A tool that allows defining mappings of features to model elements, specifying f
 
 ## MapHist Tool
 
-.
+MapHist tool applies heuristics to explore the evolution history of the family members in order to expand feature mappings in evolving program families.
 
 ### Phases Supported
 * Detection
@@ -154,7 +154,7 @@ BUT4Reuse provides a unified framework for mining software artefact variants. Ac
 
 ## ExtractorPL
 
-Access the [repository](https://pages.lip6.fr/Tewfik.Ziadi/sac14/).
+A language-independent approach which provides a quick automatic front-end to refactor a set of systems into an SPL. Access the [repository](https://pages.lip6.fr/Tewfik.Ziadi/sac14/).
 
 ### Phases Supported
 * Detection
@@ -191,7 +191,7 @@ It is designed for analyzing java source statically, providing lexical analysis,
 
 ## FMr-T
 
-
+FMr-T (Feature Model recovery Tool) is a feature model extraction tool that identifies code variability.
 
 ### Phases Supported
 * Detection
@@ -208,6 +208,8 @@ It is designed for analyzing java source statically, providing lexical analysis,
 * Output: [Features Discovered](https://github.com/HestiaProject/PAxSPL/wiki/Artifacts-Description#feature-artifacts)
 
 ## ArborCraft
+
+This tool suite automatically processes natural-language requirements documents into a candidate feature model.
 
 ### Phases Supported
 * Detection
