@@ -112,6 +112,6 @@ A tool that allows defining mappings of features to model elements, specifying f
 
 ### Artifacts
 
-* Input: [Requirements](https://github.com/HestiaProject/PAxSPL/wiki/Artifacts-Description#requirements) (https://github.com/HestiaProject/PAxSPL/wiki/Artifacts-Description#source-code) 
+* Input: [Requirements](https://github.com/HestiaProject/PAxSPL/wiki/Artifacts-Description#requirements)  
 * Output: [Features Mapped](https://github.com/HestiaProject/PAxSPL/wiki/Artifacts-Description#feature-artifacts)
 
