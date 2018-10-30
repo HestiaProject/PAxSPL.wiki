@@ -78,3 +78,24 @@ A tool that allows defining mappings of features to model elements, specifying f
 * Input: [Requirements](https://github.com/HestiaProject/PAxSPL/wiki/Artifacts-Description#requirements), [Source Code](https://github.com/HestiaProject/PAxSPL/wiki/Artifacts-Description#source-code)
 * Output: [Source Code Refactored](https://github.com/HestiaProject/PAxSPL/wiki/Artifacts-Description#modified-product-artifacts)
 
+
+## Clone-Differentiator Tool
+
+.
+
+### Phases Supported
+* Detection
+* Analysis
+* Transformation
+
+### Strategies Supported
+
+* [Information Retrieval](https://github.com/HestiaProject/PAxSPL/wiki/Guidelines#information-retrieval) 
+
+### Artifacts
+
+* Input: [Requirements](https://github.com/HestiaProject/PAxSPL/wiki/Artifacts-Description#requirements), [Design Models](https://github.com/HestiaProject/PAxSPL/wiki/Artifacts-Description#design-models), [Source Code](https://github.com/HestiaProject/PAxSPL/wiki/Artifacts-Description#source-code)
+* Output: [Source Code Refactored](https://github.com/HestiaProject/PAxSPL/wiki/Artifacts-Description#modified-product-artifacts)
+
+
+
