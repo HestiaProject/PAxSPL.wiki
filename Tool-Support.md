@@ -98,4 +98,20 @@ A tool that allows defining mappings of features to model elements, specifying f
 * Output: [Source Code Refactored](https://github.com/HestiaProject/PAxSPL/wiki/Artifacts-Description#modified-product-artifacts)
 
 
+## MapHist Tool
+
+.
+
+### Phases Supported
+* Detection
+* Analysis 
+
+### Strategies Supported
+
+* [Static Analysis](https://github.com/HestiaProject/PAxSPL/wiki/Guidelines#static-analysis) 
+
+### Artifacts
+
+* Input: [Requirements](https://github.com/HestiaProject/PAxSPL/wiki/Artifacts-Description#requirements) (https://github.com/HestiaProject/PAxSPL/wiki/Artifacts-Description#source-code) 
+* Output: [Features Mapped](https://github.com/HestiaProject/PAxSPL/wiki/Artifacts-Description#feature-artifacts)
 
