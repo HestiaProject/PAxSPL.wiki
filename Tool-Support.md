@@ -169,3 +169,21 @@ Access the [repository](https://pages.lip6.fr/Tewfik.Ziadi/sac14/).
 * Input: [Source Code](https://github.com/HestiaProject/PAxSPL/wiki/Artifacts-Description#source-code)
 * Output: [Features Mapped](https://github.com/HestiaProject/PAxSPL/wiki/Artifacts-Description#feature-artifacts) 
 
+## JfeTkit
+
+It is designed for analyzing java source statically, providing lexical analysis, grammar analysis, call chain graph, control flow graph and feature location analysis in a GUI panel. Access the [repository](https://code.google.com/archive/p/jfetkit/).
+
+### Phases Supported
+* Detection
+* Analysis 
+* Transformation
+
+
+### Strategies Supported
+
+* [Static Analysis](https://github.com/HestiaProject/PAxSPL/wiki/Guidelines#static-analysis) 
+
+### Artifacts
+
+* Input: [Source Code](https://github.com/HestiaProject/PAxSPL/wiki/Artifacts-Description#source-code)
+* Output: [Source Code Refactored](https://github.com/HestiaProject/PAxSPL/wiki/Artifacts-Description#modified-product-artifacts)
