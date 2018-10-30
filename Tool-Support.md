@@ -206,3 +206,21 @@ It is designed for analyzing java source statically, providing lexical analysis,
 
 * Input: [Source Code](https://github.com/HestiaProject/PAxSPL/wiki/Artifacts-Description#source-code) 
 * Output: [Features Discovered](https://github.com/HestiaProject/PAxSPL/wiki/Artifacts-Description#feature-artifacts)
+
+## ArborCraft
+
+### Phases Supported
+* Detection
+* Analysis 
+
+
+### Strategies Supported
+
+* [Static Analysis](https://github.com/HestiaProject/PAxSPL/wiki/Guidelines#static-analysis) 
+* [Expert Driven](https://github.com/HestiaProject/PAxSPL/wiki/Expert-Driven)
+
+### Artifacts
+
+* Input: [Requirements](https://github.com/HestiaProject/PAxSPL/wiki/Artifacts-Description#requirements)
+* Output: [Features Discovered](https://github.com/HestiaProject/PAxSPL/wiki/Artifacts-Description#feature-artifacts)
+
