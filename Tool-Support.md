@@ -42,4 +42,38 @@ A tool that allows defining mappings of features to model elements, specifying f
 * Input: [Requirements](https://github.com/HestiaProject/PAxSPL/wiki/Artifacts-Description#requirements), [Source Code](https://github.com/HestiaProject/PAxSPL/wiki/Artifacts-Description#source-code)
 * Output: [Features Mapped](https://github.com/HestiaProject/PAxSPL/wiki/Artifacts-Description#feature-artifacts)
 
+## ThreeVaMar
+
+.
+
+### Phases Supported
+* Detection
+* Analysis
+* Transformation
+
+### Strategies Supported
+
+* [Static Analysis](https://github.com/HestiaProject/PAxSPL/wiki/Guidelines#static-analysis) 
+
+### Artifacts
+
+* Input: [Design Models](https://github.com/HestiaProject/PAxSPL/wiki/Artifacts-Description#design-models)
+* Output: [Features Description](https://github.com/HestiaProject/PAxSPL/wiki/Artifacts-Description#feature-artifacts)
+
+## Feature Model Extraction
+
+.
+
+### Phases Supported
+* Detection
+* Analysis
+
+### Strategies Supported
+
+* [Static Analysis](https://github.com/HestiaProject/PAxSPL/wiki/Guidelines#static-analysis) 
+
+### Artifacts
+
+* Input: [Design Models](https://github.com/HestiaProject/PAxSPL/wiki/Artifacts-Description#design-models)
+* Output: [Features Description](https://github.com/HestiaProject/PAxSPL/wiki/Artifacts-Description#feature-artifacts)
 
