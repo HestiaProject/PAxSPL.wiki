@@ -58,7 +58,7 @@ A tool that allows defining mappings of features to model elements, specifying f
 ### Artifacts
 
 * Input: [Design Models](https://github.com/HestiaProject/PAxSPL/wiki/Artifacts-Description#design-models)
-* Output: [Features Description](https://github.com/HestiaProject/PAxSPL/wiki/Artifacts-Description#feature-artifacts)
+* Output: [Features Discovered](https://github.com/HestiaProject/PAxSPL/wiki/Artifacts-Description#feature-artifacts)
 
 ## RecFeat
 
@@ -133,5 +133,24 @@ A tool that allows defining mappings of features to model elements, specifying f
 
 * Input: [Source Code](https://github.com/HestiaProject/PAxSPL/wiki/Artifacts-Description#source-code)
 * Output: [Source Code Refactored](https://github.com/HestiaProject/PAxSPL/wiki/Artifacts-Description#modified-product-artifacts)
+
+## BUT4Reuse
+
+. BUT4Reuse provides a unified framework for mining software artefact variants. Access the [repository](https://but4reuse.github.io/).
+
+### Phases Supported
+* Detection
+* Analysis 
+* Transformation
+
+### Strategies Supported
+
+* [Static Analysis](https://github.com/HestiaProject/PAxSPL/wiki/Guidelines#static-analysis) 
+* * [Expert Driven](https://github.com/HestiaProject/PAxSPL/wiki/Expert-Driven)
+
+### Artifacts
+
+* Input: [Requirements](https://github.com/HestiaProject/PAxSPL/wiki/Artifacts-Description#requirements), [Design Models](https://github.com/HestiaProject/PAxSPL/wiki/Artifacts-Description#design-models), [Source Code](https://github.com/HestiaProject/PAxSPL/wiki/Artifacts-Description#source-code)
+* Output: [Features Mapped](https://github.com/HestiaProject/PAxSPL/wiki/Artifacts-Description#feature-artifacts), [Features Discovered](https://github.com/HestiaProject/PAxSPL/wiki/Artifacts-Description#feature-artifacts), [Reports]https://github.com/HestiaProject/PAxSPL/wiki/Artifacts-Description#reports, [Source Code Refactored](https://github.com/HestiaProject/PAxSPL/wiki/Artifacts-Description#modified-product-artifacts)
 
 
