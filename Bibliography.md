@@ -170,3 +170,5 @@
 1. ### KANG, Kyo C., et al. Feature-orıented domaın analysıs (FODA) feasıbılıty study. No. CMU/SEI-90-TR-21. Carnegie-Mellon Univ Pittsburgh Pa Software Engineering Inst, 1990.
 
 1. ### CZARNECKI, K. and Eisenecker, U. W. (2000). Generative Programming: Methods, Tools, and Applications, Addison Wesley, Boston, MA.
+
+1. ### TRIFU, Mircea. Tool-supported identification of functional concerns in object-oriented code. KIT Scientific Publishing, 2010.
