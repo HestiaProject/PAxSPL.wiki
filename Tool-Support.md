@@ -7,7 +7,7 @@ Sections below describe each tool.
 
 ## FeatureMapper
 
-A tool that allows defining mappings of features to model elements, specifying feature realisations. Access [repository](https://github.com/ioam/featuremapper).
+A tool that allows defining mappings of features to model elements, specifying feature realisations. Access [repository](https://github.com/ioam/featuremapper). Used in [(Seidl et al. 2012)](https://github.com/HestiaProject/PAxSPL/wiki/Bibliography#seidl-c-heidenreich-f--a%C3%9Fsmann-u-co-evolution-of-models-and-feature-mapping-in-software-product-lines-in---proceedings-of-the-16th-international-software-product-line-conference-volume-1-2012-s-76--85)
 
 ### Phases Supported
 * Detection
@@ -26,7 +26,7 @@ A tool that allows defining mappings of features to model elements, specifying f
 
 ## CoDEx Tool
 
-Creates and maintains direct traceability links between functional concerns and their respective implementations in code.
+Creates and maintains direct traceability links between functional concerns and their respective implementations in code. Used in [(Trifu 2010)](https://github.com/HestiaProject/PAxSPL/wiki/Bibliography#trifu-mircea-tool-supported-identification-of-functional-concerns-in-object-oriented-code-kit-scientific-publishing-2010)
 
 ### Phases Supported
 * Detection
@@ -43,7 +43,7 @@ Creates and maintains direct traceability links between functional concerns and 
 
 ## ThreeVaMar
 
-This algorithm accepts as input a model with duplications that represent systems and produces the model of a product line.
+This algorithm accepts as input a model with duplications that represent systems and produces the model of a product line. Used in [(Rubin and Chechik 2010)](https://github.com/HestiaProject/PAxSPL/wiki/Bibliography#rubin-j--chechik-m-from-products-to-product-lines-using-model-matching-and-refactoring-in---splc-workshops-2010-s-155--162)
 
 ### Phases Supported
 * Detection
@@ -61,7 +61,7 @@ This algorithm accepts as input a model with duplications that represent systems
 
 ## RecFeat
 
-A history-sensitive heuristic for recovering features in code of degenerate program families.
+A history-sensitive heuristic for recovering features in code of degenerate program families. Used in [(Nunes et al. 2012)](https://github.com/HestiaProject/PAxSPL/wiki/Bibliography#nunes-camila-et-al-history-sensitive-heuristics-for-recovery-of-features-in-code-of-evolving-program-families-in-proceedings-of-the-16th-international-software-product-line-conference-volume-1-acm-2012-p-136-145)
 
 ### Phases Supported
 * Detection
