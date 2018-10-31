@@ -176,3 +176,5 @@
 1. ### NUNES, Camila et al. History-sensitive heuristics for recovery of features in code of evolving program families. In: Proceedings of the 16th International Software Product Line Conference-Volume 1. ACM, 2012. p. 136-145.
 
 1. ### MARTINEZ, Jabier et al. Identifying and visualising commonality and variability in model variants. In: European Conference on Modelling Foundations and Applications. Springer, Cham, 2014. p. 117-131.
+
+1. ### TANG, Yutian; LEUNG, Hareton. Top-down Feature Mining Framework for Software Product Line. In: ICEIS (2). 2015. p. 71-81.
