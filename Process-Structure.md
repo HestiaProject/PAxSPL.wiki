@@ -1,5 +1,5 @@
 # Introduction
-The Prepare, Assemble and Execute (PAEPSPL) is a process that assembles and executes a feature retrieval process for SPL re-engineering.
+The Prepare, Assemble and Execute (PAxSPL) is a process that assembles and executes a feature retrieval process for SPL re-engineering.
 We design our process to allow adaptation and re-applicability according to different scenarios. This may reduce the cost and effort of re-applying this process in different or similar scenarios. Our process analyzes data such as team experience, skills, and products documentation. This information is used to choose most recommended retrieval techniques for that scenario. These techniques are assembled in different activities of our generic process, generating an assembled process.
 
 # Artifacts
