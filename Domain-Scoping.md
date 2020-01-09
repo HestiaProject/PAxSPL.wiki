@@ -6,7 +6,7 @@ When studies discuss domain scoping, they usually do in three different ways: Ma
 
 Analyze the market to obtain information about related products and to scale the size of the domain.
 
-# Cost-Benefit Analysis.
+# Cost-Benefit Analysis
 
 This type of analysis is crucial when developing/migrating a SPL. As complex as it may be, is important to use a set of Cost Models, as well as understand the Customer Needs.
 
