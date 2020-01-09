@@ -8,6 +8,7 @@ This checklist was created to give support during PAxSPL execution. It contains 
   * Do all team members possess at least one role?
   * Are the assigned roles related to team members experience, skills, or role in the company?
   * Are the Feature Retriever and Feature Testes roles assigned to different team members?
+  * Were the [Scoping Concepts](https://github.com/HestiaProject/PAxSPL/wiki/Guidelines#spl-scoping-concepts) assembled into the [Scoping Generic Process](https://github.com/HestiaProject/PAxSPL/wiki/Guidelines#generic-scoping-process)?
   * **Documentation Analysis**
     * Do the system variants possess important domain information?
     * Do the system variants need a [domain glossary](https://github.com/HestiaProject/PAxSPL/wiki/Artifacts-Description#domain-artifacts)?
@@ -38,4 +39,5 @@ This checklist was created to give support during PAxSPL execution. It contains 
   * Were the retrieved features verified by the feature tester? 
   * Are the feature artifacts well documented?
   * Was a feature diagram of the retrieved features created?
+  * Was the assembled scoping process fully executed?
   * Was the process preparation, assembly and execution experience registered?
