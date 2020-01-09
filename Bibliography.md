@@ -180,3 +180,5 @@
 1. ### TANG, Yutian; LEUNG, Hareton. Top-down Feature Mining Framework for Software Product Line. In: ICEIS (2). 2015. p. 71-81.
 
 1. ### BALBINO, Marcela; DE ALMEIDA, Eduardo Santana; DE LEMOS MEIRA, Silvio Romero. An Agile Scoping Process for Software Product Lines. In: SEKE. 2011. p. 717-722.
+
+1. ### GILLAIN, Joseph et al. Product portfolio scope optimization based on features and goals. In: Proceedings of the 16th International Software Product Line Conference-Volume 1. ACM, 2012. p. 161-170.
