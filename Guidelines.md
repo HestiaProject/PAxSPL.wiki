@@ -62,6 +62,8 @@ Support techniques may never be performed alone. Their use is recommended accord
 SPL scoping concepts are applicable when analyzing the SPL viability and planning its development. Such concepts may also be applied to the re engineering strategy. As showed below concepts may be divided in Scoping Types (Domain, Asset and Product) and Supporting concepts.
 ![SPL Scoping Concepts](https://raw.githubusercontent.com/HestiaProject/PAxSPL/master/process/img/fmsco.png)
 
+
+
 ## [Domain Scoping](https://github.com/HestiaProject/PAxSPL/wiki/Domain-Scoping)
 
 * [Market Analysis](https://github.com/HestiaProject/PAxSPL/wiki/Domain-Scoping#market-analysis) 
@@ -84,6 +86,10 @@ SPL scoping concepts are applicable when analyzing the SPL viability and plannin
 * [Metrics Definition](https://github.com/HestiaProject/PAxSPL/wiki/Scoping-Support-Concepts#metrics-definition) 
 * [Scoping Meta-model](https://github.com/HestiaProject/PAxSPL/wiki/Scoping-Support-Concepts#scoping-meta-model)
 * [Evolution Planning](https://github.com/HestiaProject/PAxSPL/wiki/Scoping-Support-Concepts#evolution-planning)
+
+This concepts should be assembled into a generic process, divided according to the scoping types.
+
+![Generic Scoping Process](https://raw.githubusercontent.com/HestiaProject/PAxSPL/master/process/img/scope.png)
 
 # Support Checklist
 
