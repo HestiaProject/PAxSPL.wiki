@@ -87,7 +87,8 @@ SPL scoping concepts are applicable when analyzing the SPL viability and plannin
 * [Scoping Meta-model](https://github.com/HestiaProject/PAxSPL/wiki/Scoping-Support-Concepts#scoping-meta-model)
 * [Evolution Planning](https://github.com/HestiaProject/PAxSPL/wiki/Scoping-Support-Concepts#evolution-planning)
 
-This concepts should be assembled into a generic process, divided according to the scoping types.
+## Generic Scoping Process
+This concepts should be assembled into a generic process, divided according to the scoping types. Support concepts may be used in parallel to the scoping types concepts.
 
 ![Generic Scoping Process](https://raw.githubusercontent.com/HestiaProject/PAxSPL/master/process/img/scope.png)
 
