@@ -56,6 +56,12 @@ Support techniques may never be performed alone. Their use is recommended accord
 * [Heuristics](https://github.com/HestiaProject/abstract-spl-reengineering/wiki/Heuristics)
 * [Rule-Based](https://github.com/HestiaProject/abstract-spl-reengineering/wiki/Rule-Based)
 
+
+# SPL Scoping Concepts
+
+SPL scoping concepts are applicable when analyzing the SPL viability and planning its development. Such concepts may also be applied to the re engineering strategy. As showed below concepts may be divided in Scoping Types (Domain, Asset and Product) and Supporting concepts.
+![SPL Scoping Concepts](https://raw.githubusercontent.com/HestiaProject/PAxSPL/master/process/img/fmsco.png)
+
 # Support Checklist
 
 We created a checklist to help the execution of PAxSPL. The checklist contains items for every activity of the process. The checklist is available [here](https://github.com/HestiaProject/PAxSPL/wiki/Support-Checklist).
