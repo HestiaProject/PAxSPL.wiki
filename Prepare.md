@@ -51,7 +51,7 @@ All
 
 # Assemble Scoping Process
 
-During this activity, the scoping process is assembled based on the [generic scoping process](https://github.com/HestiaProject/PAxSPL/wiki/Guidelines#generic-scoping-process). For assembling the process, the SPL[scoping concepts](https://github.com/HestiaProject/PAxSPL/wiki/Guidelines#spl-scoping-concepts)  must be selected, and assemble in their respective scoping types. Scoping supporting concepts may be assembled in any scoping type.
+During this activity, the scoping process is assembled based on the [generic scoping process](https://github.com/HestiaProject/PAxSPL/wiki/Guidelines#generic-scoping-process). For assembling the process, the SPL [scoping concepts](https://github.com/HestiaProject/PAxSPL/wiki/Guidelines#spl-scoping-concepts)  must be selected, and assemble in their respective scoping types. Scoping supporting concepts may be assembled in any scoping type.
 
 ## Actor
 All
