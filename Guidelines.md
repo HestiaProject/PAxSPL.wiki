@@ -62,11 +62,28 @@ Support techniques may never be performed alone. Their use is recommended accord
 SPL scoping concepts are applicable when analyzing the SPL viability and planning its development. Such concepts may also be applied to the re engineering strategy. As showed below concepts may be divided in Scoping Types (Domain, Asset and Product) and Supporting concepts.
 ![SPL Scoping Concepts](https://raw.githubusercontent.com/HestiaProject/PAxSPL/master/process/img/fmsco.png)
 
-## Domain Scoping
+## [Domain Scoping](https://github.com/HestiaProject/PAxSPL/wiki/Domain-Scoping)
 
 * [Market Analysis](https://github.com/HestiaProject/PAxSPL/wiki/Domain-Scoping#market-analysis) 
 * [Cost-Benefit Analysis](https://github.com/HestiaProject/PAxSPL/wiki/Domain-Scoping#cost-benefit-analysis)
 * [Product RoadMap](https://github.com/HestiaProject/PAxSPL/wiki/Domain-Scoping#product-roadmap)
+
+## [Asset Scoping](https://github.com/HestiaProject/PAxSPL/wiki/Asset-Scoping)
+
+* [Prioritize Products](https://github.com/HestiaProject/PAxSPL/wiki/Asset-Scoping#prioritize-products) 
+* [Architecture Definition](https://github.com/HestiaProject/PAxSPL/wiki/Asset-Scoping#architecture-definition)
+* [Variability Analysis](https://github.com/HestiaProject/PAxSPL/wiki/Asset-Scoping#variability-analysis)
+
+## [Product Scoping](https://github.com/HestiaProject/PAxSPL/wiki/Product-Scoping)
+
+* [Candidate Analysis](https://github.com/HestiaProject/PAxSPL/wiki/Product-Scoping#candidate-analysis) 
+* [Feature Definition](https://github.com/HestiaProject/PAxSPL/wiki/Product-Scoping#feature-definition)
+
+## [Supporting Concepts](https://github.com/HestiaProject/PAxSPL/wiki/Scoping-Support-Concepts)
+
+* [Metrics Definition](https://github.com/HestiaProject/PAxSPL/wiki/Scoping-Support-Concepts#metrics-definition) 
+* [Scoping Meta-model](https://github.com/HestiaProject/PAxSPL/wiki/Scoping-Support-Concepts#scoping-meta-model)
+* [Evolution Planning](https://github.com/HestiaProject/PAxSPL/wiki/Scoping-Support-Concepts#evolution-planning)
 
 # Support Checklist
 
