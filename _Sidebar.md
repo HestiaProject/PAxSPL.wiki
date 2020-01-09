@@ -29,6 +29,7 @@
        * [Collect Artifact Information](https://github.com/HestiaProject/abstract-spl-reengineering/wiki/Perform-Documentation-Analysis#collect-artifact-information)
        * [Register Development Information](https://github.com/HestiaProject/abstract-spl-reengineering/wiki/Perform-Documentation-Analysis#register-development-information)
        * [Register Technological Information](https://github.com/HestiaProject/abstract-spl-reengineering/wiki/Perform-Documentation-Analysis#register-technological-information)
+    * [Assemble Scoping Process](https://github.com/HestiaProject/PAxSPL/wiki/Prepare#assemble-scoping-process)
 
   * [Assemble](https://github.com/HestiaProject/abstract-spl-reengineering/wiki/Assemble)
     * [Select Techniques](https://github.com/HestiaProject/Generic-SPL-Re-engineering-Process/wiki/Assemble#select-techniques)
@@ -40,6 +41,7 @@
     * [Execute Assembled Process](https://github.com/HestiaProject/Generic-SPL-Re-engineering-Process/wiki/Execute#execute-assembled-process) 
     * [Document Feature Artifacts](https://github.com/HestiaProject/Generic-SPL-Re-engineering-Process/wiki/Execute#document-feature-artifacts)
     * [Document Process Experience](https://github.com/HestiaProject/Generic-SPL-Re-engineering-Process/wiki/Execute#document-process-experience)
+    * [Execute Scoping Process](https://github.com/HestiaProject/PAxSPL/wiki/Execute#execute-scoping-process)
 
 * [Guidelines](https://github.com/HestiaProject/abstract-spl-reengineering/wiki/Guidelines)
 
