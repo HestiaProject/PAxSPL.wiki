@@ -44,3 +44,15 @@ Any
 ## Outputs
 
 * Process Execution Report
+
+# Execute Scoping Process
+
+The Scoping process assembled earlier is executed in parallel to the feature retrieval.
+
+## Actor
+Any
+
+
+## Outputs
+
+* Depends on Scoping Concepts Assembled
