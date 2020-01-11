@@ -1,4 +1,4 @@
-* [Process Structure](https://github.com/HestiaProject/abstract-spl-reengineering/wiki/Process-Structure)
+:arrows_counterclockwise: * [Process Structure](https://github.com/HestiaProject/abstract-spl-reengineering/wiki/Process-Structure)
 
   * [Introduction](https://github.com/HestiaProject/abstract-spl-reengineering/wiki/Process-Structure#introduction)
   * [Artifacts](https://github.com/HestiaProject/abstract-spl-reengineering/wiki/Process-Structure#artifacts)
