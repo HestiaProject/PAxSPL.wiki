@@ -182,3 +182,5 @@
 1. ### BALBINO, Marcela; DE ALMEIDA, Eduardo Santana; DE LEMOS MEIRA, Silvio Romero. An Agile Scoping Process for Software Product Lines. In: SEKE. 2011. p. 717-722.
 
 1. ### GILLAIN, Joseph et al. Product portfolio scope optimization based on features and goals. In: Proceedings of the 16th International Software Product Line Conference-Volume 1. ACM, 2012. p. 161-170.
+
+1. ### PARK, Shin Young; KIM, Soo Dong. A systematic method for scoping core assets in product line engineering. In: 12th Asia-Pacific Software Engineering Conference (APSEC'05). IEEE, 2005. p. 8 pp.
