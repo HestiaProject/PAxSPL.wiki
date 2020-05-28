@@ -1,3 +1,9 @@
+# ⚙️ PAxSPL Framework
+
+The PAxSPL framework is composed of PAxSPL [process](https://github.com/HestiaProject/PAxSPL/wiki/Process-Structure), [guidelines](https://github.com/HestiaProject/PAxSPL/wiki/Guidelines)and [tool](https://github.com/HestiaProject/PAxSPL/tree/master/Tool/paxspl-tool).
+
+![PAxSPL Framework](https://github.com/HestiaProject/PAxSPL/blob/master/process/img/framework.png)
+
 :arrows_counterclockwise: **P**repare, **A**ssemble and E**x**ecute Process for **SPL** (PAxSPL)
 
 ![Process Overview](https://github.com/HestiaProject/PAxSPL/blob/master/process/img/Processo_Art.png)
