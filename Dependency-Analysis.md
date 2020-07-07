@@ -27,7 +27,7 @@ Extraction > Categorize > Group
 
 # Tools 
 
-* [Dependency Finder] (http://depfind.sourceforge.net/)
+* [Dependency Finder](http://depfind.sourceforge.net/)
 * [Java Dependency Analysis Tool](https://wiki.openjdk.java.net/display/JDK8/Java+Dependency+Analysis+Tool)
 * [eDepend](https://marketplace.eclipse.org/content/edepend-graphical-dependency-analysis-tool)
 
