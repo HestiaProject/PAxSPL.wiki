@@ -80,7 +80,7 @@ The assembled process is the main output of the Assemble phase. It is the result
     * [Rule-Based](https://github.com/HestiaProject/abstract-spl-reengineering/wiki/Rule-Based)
 
 # Generic Process
-![Generic Process](https://raw.githubusercontent.com/HestiaProject/Generic-SPL-Re-engineering-Process/master/process/img/genericProcess.png)
+![Generic Process](https://raw.githubusercontent.com/HestiaProject/PAxSPL/master/process/img/genericProcess.png)
 
 The generic process is used as base to assemble techniques and create the assembled process. Each technique contains a priority order that indicates in which activity of the generic process they most fit in.
 
