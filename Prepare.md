@@ -39,7 +39,7 @@ All
 
 # Perform Documentation Analysis
 
-The documentation analysis is a optional sub-process which will be only performed if the system's documentation is available. Domain information is collected, requirements information of the products is gathered, and information about architecture, technologies and artifacts is registered. This sub-process is detailed [here](https://github.com/HestiaProject/Generic-SPL-Re-engineering-Process/wiki/Perform-Documentation-Analysis).
+The documentation analysis is an optional sub-process which will be only performed if the system's documentation is available. Domain information is collected, requirements information of the products is gathered, and information about architecture, technologies and artifacts is registered. This sub-process is detailed [here](https://github.com/HestiaProject/Generic-SPL-Re-engineering-Process/wiki/Perform-Documentation-Analysis).
 
 ## Actor
 All
