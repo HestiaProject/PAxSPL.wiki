@@ -1,3 +1,5 @@
+# To suggest the addition of new techniques please fill up our [form](https://forms.gle/Br2BjR56QhEpm2g4A).
+
 # Introduction
 
 The main goal of this section is to describe each technique which we recommended to apply during the [Feature Search](https://github.com/HestiaProject/Generic-SPL-Re-engineering-Process/wiki/Feature-Search) sub-process. Furthermore, we intend to help whoever is applying this process to choose the best combination of techniques for their needs. 
