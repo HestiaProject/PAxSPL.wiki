@@ -13,7 +13,7 @@ Any
 
 # Assemble Techniques
 
-The techniques chosen are assembled inside our generic process. The assembled process will be customized according to the scenario where our process has been applied, giving our process flexibility to be applied in different situations. The user may choose to add and modify the activities in the [generic process](https://github.com/HestiaProject/PAxSPL/wiki/Process-Overview#generic-process). For each activity added to the generic process, the user may choose to assemble a retrieval technique from our [guidelines](https://github.com/HestiaProject/PAxSPL/wiki/Guidelines) into them.
+The techniques chosen are assembled inside our generic process. The assembled process will be customized according to the scenario where our process has been applied, giving our process flexibility to be applied in different situations. The user may choose to add and modify the activities in the [generic process](https://github.com/HestiaProject/PAxSPL/wiki/Process-Overview#generic-process). For each activity added to the generic process, the user may choose to assemble a retrieval technique from our [guidelines](https://github.com/HestiaProject/PAxSPL/wiki/Guidelines) into it.
 
 retrieval techniques 
 
