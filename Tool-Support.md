@@ -1,6 +1,6 @@
 # PAxSPL tool
 
-We are currently developing a [tool](https://github.com/HestiaProject/PAxSPL/tree/master/Tool/paxspl-tool) to support the PAxSPL process. 
+[SPLReePlan](https://github.com/HestiaProject/PAxSPL/tree/master/Tool/paxspl-tool) is PAxSPL official supporting tool.
 
 # Tools to Support Retrieval Techniques
 
